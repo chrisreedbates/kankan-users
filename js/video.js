@@ -31,7 +31,7 @@
 
     function render() {
       btn.classList.toggle('is-paused', !wantPlay);
-      label.textContent = wantPlay ? 'Pause video' : 'Play video';
+      label.textContent = wantPlay ? (btn.getAttribute('data-pause') || 'Pause video') : (btn.getAttribute('data-play') || 'Play video');
     }
 
     // Keep the <picture> poster visible until a clip has really started, so a
