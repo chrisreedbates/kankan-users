@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a problem privately
+    url: https://getkankan.com/contact.html
+    about: Use this if your report contains personal data.
+  - name: KanKan on X
+    url: https://x.com/kankan_app
+    about: Follow new releases.
