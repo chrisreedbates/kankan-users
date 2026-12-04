@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KanKan Updates</title>
+    <link>https://getkankan.com/updates/</link>
+    <atom:link href="https://getkankan.com/updates/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>What's new in each release of KanKan, the personal project manager on a Kanban board for iPhone and Mac.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 21 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>KanKan 1.0: a personal project manager on a Kanban board</title>
+      <link>https://getkankan.com/updates/kankan-1-0/</link>
+      <guid isPermaLink="true">https://getkankan.com/updates/kankan-1-0/</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The first release, on iPhone and Mac. Boards with To Do, Doing and Done, an activity log on every card, checklists, due dates and reminders, boards inside cards, optional iCloud sync and Agent Access on Mac.</description>
+    </item>
+  </channel>
+</rss>

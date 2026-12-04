@@ -292,3 +292,13 @@ html:not(.js) .screen video{display:none}
 }
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- Updates (updates/) ---------- */
+.crumbs{font-size:.86rem;color:var(--muted);margin:0}
+.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.3rem}
+.crumbs li{margin:0}
+.crumbs li+li::before{content:"/";margin-right:.3rem;color:var(--faint)}
+.update-list{list-style:none;padding:0;margin:2rem 0}
+.update-list li{margin:0;padding:1.4rem 0;border-top:1px solid var(--rule)}
+.update-list h2{margin:.2rem 0 .4rem;font-size:1.25rem}
+.update-list p{margin:.3rem 0}
