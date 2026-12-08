@@ -6,7 +6,14 @@
     <atom:link href="https://getkankan.com/updates/feed.xml" rel="self" type="application/rss+xml"/>
     <description>What's new in each release of KanKan, the personal project manager on a Kanban board for iPhone and Mac.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>KanKan 1.1.1: a clearer App Store page - project planner and work log</title>
+      <link>https://getkankan.com/updates/kankan-1-1-1/</link>
+      <guid isPermaLink="true">https://getkankan.com/updates/kankan-1-1-1/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Submitted to Apple, in review, for iPhone and Mac. The app is the same as 1.1. The App Store subtitle is now "Project planner &amp; work log", and the page is easier to find when you search for a project planner, a work log, a task tracker, a checklist app, MCP or AI agent tools.</description>
+    </item>
     <item>
       <title>KanKan 1.1: clearer AI agent access, a checklist "N done" row, and the App Store in 11 languages</title>
       <link>https://getkankan.com/updates/kankan-1-1/</link>
