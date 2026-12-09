@@ -15,8 +15,8 @@
 <header><nav aria-label="Main"><a href="index.html"><strong>KanKan</strong></a> <a href="support.html">Support</a> <a href="contact.html">Report a problem</a> <a href="privacy.html">Privacy</a></nav></header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 2026-11-16</p>
-<p class="note"><strong>Short version:</strong> The app collects nothing automatically. Your boards stay on your devices and in your own iCloud. DECEMBER CAPITAL does not receive, see or store them. There is no account, no analytics, no tracking and no ads.</p>
+<p class="meta">Last updated: 2026-12-09</p>
+<p class="note"><strong>Short version:</strong> The app collects nothing automatically. Your boards stay on your devices and in your own iCloud. DECEMBER CAPITAL does not receive, see or store them. There is no account, no analytics, no tracking and no ads. One exception: if you turn on the KanKan connector for AI assistants, our relay server reads your boards and passes on the changes you ask for, for the assistants you connect. See <a href="#connector">AI assistants and the KanKan connector</a>.</p>
 
 <h2>Who is responsible (controller)</h2>
 <p>The controller is DECEMBER CAPITAL, SARL (EURL) with share capital of &euro;1,000, head office 14 rue de la Source, 75016 Paris, France, SIREN 898 168 497, RCS Paris. Contact: <a href="mailto:support@getkankan.com">support@getkankan.com</a>. In this policy, "we", "us" and "our" mean DECEMBER CAPITAL.</p>
@@ -26,8 +26,8 @@
 <p>The app also keeps diagnostics on your device: a trail of recent actions, a record of the last session and a log of hangs. They are in the app's Application Support folder. They stay on your device unless you send a report.</p>
 
 <h2>What we collect</h2>
-<p>From the app: nothing. DECEMBER CAPITAL does not receive your board content, your device details or your usage. KanKan has no analytics, no tracking, no advertising and no third-party SDKs. The app and this website do not use cookies.</p>
-<p>The only data DECEMBER CAPITAL receives is what you choose to send by email (see "Support and problem reports").</p>
+<p>From the app: nothing. DECEMBER CAPITAL does not receive your board content, your device details or your usage. KanKan has no analytics, no tracking, no advertising and no third-party SDKs. The app and this website do not use cookies. (The optional connector's sign-in page uses one strictly necessary cookie; see <a href="#connector-cookie">Cookie</a>.)</p>
+<p>The only data DECEMBER CAPITAL receives is what you choose to send by email (see "Support and problem reports"), and, only if you turn it on, the data our connector relay handles for your AI assistants (see <a href="#connector">AI assistants and the KanKan connector</a>).</p>
 
 <h2>iCloud sync</h2>
 <p>Sync is optional and off until you turn it on. When on, KanKan stores your data in the private database of your own iCloud account. That data belongs to you and is handled by Apple under your Apple Account. DECEMBER CAPITAL has no access to it. Apple's own privacy policy applies to iCloud.</p>
@@ -36,10 +36,83 @@
 <p>KanKan Unlimited is an auto-renewing subscription. Apple processes the payment. DECEMBER CAPITAL does not receive your payment details or your Apple Account details. DECEMBER CAPITAL sees only aggregate sales and subscription reports that Apple provides. KanKan checks your subscription status with Apple, on your device, to unlock features.</p>
 
 <h2>Agent Access (Mac only)</h2>
-<p>Agent Access is optional. It is a local server that runs on your Mac only, while the app is open. It lets AI assistants on that same Mac read and change your boards, for example Claude, ChatGPT and Grok, or coding tools like Claude Code, Codex and Cursor. Assistants cannot connect from your iPhone or from the internet. It uses access tokens that you create, each one read-only or read and write. You can revoke them at any time. KanKan accepts these connections from that Mac only.</p>
+<p>Agent Access is optional. It is a local server that runs on your Mac only, while the app is open. It lets AI assistants on that same Mac read and change your boards, for example Claude, ChatGPT and Grok, or coding tools like Claude Code, Codex and Cursor. Agent Access itself does not accept connections from your iPhone or from the internet. (To use assistants from anywhere, there is a separate, optional connector; see <a href="#connector">AI assistants and the KanKan connector</a>.) It uses access tokens that you create, each one read-only or read and write. You can revoke them at any time. KanKan accepts these connections from that Mac only.</p>
 <p>By default, an assistant must ask you in its chat before it deletes anything or changes many cards at once. When an assistant changes a card, the card's activity log shows the assistant's name. The audit log on your Mac records what each assistant did.</p>
-<p>Agent Access sends nothing to DECEMBER CAPITAL or to any server. If iCloud sync is on, your token names and the agent activity log (which includes card titles the agent touched) sync to your own private iCloud like your boards.</p>
+<p>Agent Access sends nothing to DECEMBER CAPITAL or to any server of ours. (The separate connector below does.) If iCloud sync is on, your token names and the agent activity log (which includes card titles the agent touched) sync to your own private iCloud like your boards.</p>
 <p>If you give a token to an assistant, that assistant can read the board content the token allows. What it does with that content is governed by that assistant's provider and settings, not by KanKan. Give a token only to software you trust.</p>
+
+<h2 id="connector">AI assistants and the KanKan connector</h2>
+<p>The KanKan connector is optional and off until you turn it on. It lets AI assistants on the internet (for example Claude, ChatGPT, Gemini and Grok) read your boards and, if you allow it, change them. Today it exists only in connector test builds (TestFlight), not in the App Store version. If you never turn it on, nothing in this section applies to you. How to connect: <a href="connect.html">Connect AI assistants to KanKan</a>.</p>
+
+<h3>How it works</h3>
+<p>When you turn on "Connect to AI assistants" in the app, the app puts a copy of your boards for the connector in your own private iCloud. You then sign in with your Apple Account from the assistant. The assistant talks to our relay server, relay.getkankan.com. The relay reads that copy from your iCloud with an iCloud access key that Apple gives for your sign-in. When the assistant asks for a change, the relay puts the change request in your iCloud, and one of your devices makes the change. If you also turn on "Let assistants use iCloud directly", the relay reads your KanKan data in your iCloud itself, so assistants can read your boards while your devices are off. Today, changes still go through your devices: the relay puts the change request in your iCloud, and one of your devices makes the change when it is on.</p>
+
+<h3>What data is involved</h3>
+<ul>
+<li><strong>Your KanKan data</strong>, when an assistant asks for it: boards, cards, notes, checklists, tags, due dates and activity log.</li>
+<li><strong>Some device settings</strong>, so dates read right: time zone, language and region, and the 12/24-hour setting.</li>
+<li><strong>Connector settings in your iCloud</strong>: the choices in the connector section of the app, the app's data and rules version, and, while "Allow changes", direct access and iCloud Sync are all on, Apple's signed record of your subscription (its transaction numbers, product, store country, price and dates). The relay uses the subscription record only to check which plan you have.</li>
+<li><strong>Connection records on the relay</strong>: a KanKan-only iCloud user identifier (it is not your name or email address), the assistant's name, the access level you gave (read only, or read and write), and when the connection was made and last used. Access tokens are stored only as one-way hashes. The iCloud access key is stored encrypted.</li>
+<li><strong>Technical logs</strong> (see "How long we keep it").</li>
+</ul>
+<p>The relay does not see your Apple Account password. It does not read anything outside KanKan's own iCloud data.</p>
+
+<h3>Who gets what</h3>
+<ul>
+<li><strong>The assistant you connect</strong> gets what you ask it to read, and sends the changes you ask it to make. Its provider (for example Anthropic, OpenAI, Google or xAI) is a separate controller. That provider's own privacy policy and your settings with it govern what it does with that data, including whether it keeps it or uses it for training. KanKan has no control over that.</li>
+<li><strong>DECEMBER CAPITAL</strong> runs the relay. The relay processes your data only to carry out your assistant's requests for you. We do not look at your board content, sell it, use it for ads, or use it to train AI models.</li>
+</ul>
+
+<h3>Legal basis</h3>
+<p>For the connector itself, the basis is the performance of our contract with you, our <a href="terms.html">Terms of Service</a> (GDPR Article 6(1)(b)). For security logs, the basis is our legitimate interest in keeping the service safe and working (Article 6(1)(f)).</p>
+<p>The connection data listed above is needed to provide the connector. Without it, the connector cannot work. You do not have to use the connector: the app works without it.</p>
+<p class="note" id="connector-object"><strong>Your right to object.</strong> You can object at any time, for reasons that relate to your situation, to our use of the security logs that we keep on the basis of our legitimate interest (GDPR Article 21). Write to <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+<h3 id="connector-cookie">Cookie</h3>
+<p>The relay's sign-in page sets one cookie, <code>__Host-kk_ck_signin</code>, while you connect an assistant. It links the steps of your sign-in. It lasts 5 minutes, scripts cannot read it, and it is not used for tracking or ads. It is strictly necessary for the sign-in you ask for, so it needs no consent.</p>
+
+<h3>Where it is stored</h3>
+<ul>
+<li>Your KanKan data, the connector copy, change requests and connector settings stay in your own private iCloud (Apple).</li>
+<li>The relay runs on a server rented from Hetzner Online GmbH in a data centre in Germany (EU). Its connection records and logs are stored there. We do not move them outside the EU.</li>
+<li>The relay does not write your board content to files or to a database. It holds it only in the server's working memory. Swap is turned off for the relay, so this memory is not written to the server's disk as swap.</li>
+</ul>
+
+<h3>How long we keep it</h3>
+<ul>
+<li><strong>Board content on the relay</strong>: normally only for the request. With direct access on, the relay keeps a working copy in memory for at most 30 minutes after an assistant last read it. It is deleted sooner if the connection is revoked or memory is needed. A restart clears it.</li>
+<li><strong>Connection records</strong>: until the connection is revoked; then they are deleted at once. A connection not used for 30 days stops working and is then deleted.</li>
+<li><strong>Sign-in data in progress</strong>: at most 11 minutes.</li>
+<li><strong>Web server access logs</strong> (time, IP address, address requested, result): 30 days. The part of the address that can carry codes is removed before it is logged, and request headers are not logged.</li>
+<li><strong>Relay logs</strong>: at most 30 days. They hold event names, error codes, counts and shortened identifiers. They never hold board content, tokens or keys.</li>
+<li>We keep no backups or disk images of the relay server.</li>
+<li><strong>In your iCloud</strong>: the connector copy, change requests and their results, connector settings and records of revoked connections stay in your iCloud until you delete them. Turning off the connector does not delete them, and "Reset iCloud Data" in the app does not delete them either. See "Deletion" for how to delete them. Revoked-connection records are kept on purpose, so a disconnected assistant cannot come back by itself. Each change request expires 24 hours after it is made.</li>
+</ul>
+
+<h3>Security</h3>
+<ul>
+<li>All traffic uses HTTPS (TLS).</li>
+<li>Sign-in uses OAuth 2.1. Access tokens last 1 hour. Refresh tokens change on every use. If an old refresh token is used again, the whole connection is revoked.</li>
+<li>The relay's stored data is encrypted (AES-GCM). Keys are kept apart from the data.</li>
+<li>The server is hardened: firewall, only the needed ports open, automatic security updates, and the relay runs as a restricted system user.</li>
+<li>Before an assistant deletes or archives anything or changes many cards at once, KanKan refuses the action until the assistant confirms the effect it showed you, unless you turn this off for that assistant. KanKan cannot check that it was really you who said yes in the chat. It relies on the assistant to ask you. Every change by an assistant shows the assistant's name in the card's activity log or in the app's assistant activity list.</li>
+<li>Read-only connections cannot change anything. Changes also need "Allow changes" on your devices.</li>
+</ul>
+<p>Please note: while a connection is active, the relay holds an iCloud access key that can read and change your KanKan data only. Apple limits this key to KanKan's own iCloud storage: it cannot reach your photos, mail, other apps or anything else in your iCloud. The key is stored encrypted. When you disconnect, the relay deletes its copy of the key. Apple also ends the key after a period of no use. If someone stole the key from our server before that, the stolen key could keep working until Apple ends it, or until we cut off the relay's access at Apple, which we do if we suspect a breach. If you think a connection was misused, turn the connector off and write to us.</p>
+
+<h3>How to disconnect and delete</h3>
+<ul>
+<li><strong>One assistant</strong>: remove or disconnect KanKan in that assistant's settings. If the assistant tells the relay, the connection is deleted at once. If not, it stops working after 30 days without use and is then deleted.</li>
+<li><strong>All assistants at once</strong>: turn off "Connect to AI assistants" in the app. The relay then refuses every request for your account, usually within one minute.</li>
+<li><strong>The relay's records about you</strong>: write to <a href="mailto:support@getkankan.com">support@getkankan.com</a>. We will delete your connection records and confirm. Your assistants will need to connect again.</li>
+<li><strong>Data in your iCloud</strong>: see "Deletion" below. "Reset iCloud Data" in the app does not delete the connector's data; use your iCloud settings.</li>
+</ul>
+
+<h3>Other parties involved in the connector</h3>
+<ul>
+<li><strong>Hetzner Online GmbH</strong>, Industriestr. 25, 91710 Gunzenhausen, Germany: hosts the relay server in Germany, under a data processing agreement (GDPR Article 28).</li>
+<li><strong>Apple</strong>: iCloud, where your KanKan data and the connector records are stored, and Apple Account sign-in. Your private iCloud is under your own Apple Account with Apple.</li>
+</ul>
+<p>The assistant providers are not our processors. You choose them, and they act under their own terms. See also our <a href="terms.html">Terms of Service</a>.</p>
 
 <h2>Siri and Shortcuts</h2>
 <p>KanKan's Siri and Shortcuts actions run on your device, on your local KanKan data. KanKan does not send this data to DECEMBER CAPITAL. Apple's own privacy policy applies to Siri.</p>
@@ -70,12 +143,13 @@
 <li><strong>Google</strong> (Gmail): our email inbox, if you email support.</li>
 <li><strong>Squarespace</strong> and its forwarding provider <strong>Mailgun</strong>: they forward email sent to support@getkankan.com to our inbox.</li>
 <li><strong>GitHub</strong> (GitHub Pages): hosts this website. It logs visitor IP addresses for security.</li>
+<li><strong>Hetzner Online GmbH</strong> (Germany): hosts the connector relay, only if you use the connector.</li>
 </ul>
 <p><strong>International transfers (Article 13(1)(f)).</strong> Several of these providers are in the United States. Transfers rely on the EU-US Data Privacy Framework where the provider is certified, and on standard contractual clauses otherwise.</p>
 <p>The page <a href="contact.html">Report a problem</a> runs only in your browser. It has no server and sends nothing.</p>
 
 <h2>Legal basis (GDPR)</h2>
-<p>For support emails, the basis is our legitimate interest in answering you and fixing problems (GDPR Article 6(1)(f)), or your request (Article 6(1)(b)) where it relates to your use of the app. For the app itself, we process no personal data.</p>
+<p>For support emails, the basis is our legitimate interest in answering you and fixing problems (GDPR Article 6(1)(f)), or your request (Article 6(1)(b)) where it relates to your use of the app. For the app itself, we process no personal data. For the optional connector, see <a href="#connector">AI assistants and the KanKan connector</a>.</p>
 
 <h2>Children</h2>
 <p>KanKan is a general productivity app. It is not directed at children, and DECEMBER CAPITAL does not knowingly collect data from anyone, including children.</p>
@@ -83,12 +157,13 @@
 <h2>Deletion</h2>
 <ul>
 <li>On iPhone, deleting the app removes its data from the device. On Mac, moving the app to the Trash does not remove its data. To remove it, delete the folder <code>~/Library/Containers/com.chrisbates.kankan</code> (in Finder: Go, Go to Folder). Export a backup first if you want to keep your data.</li>
-<li>Turning off iCloud sync stops syncing. To delete the app's data from iCloud: Turn off iCloud Sync on all your devices and reopen KanKan. Then choose Settings &rarr; Reset iCloud Data&hellip;. You can also manage it in your Apple Account and iCloud settings.</li>
+<li>Turning off iCloud sync stops syncing. To delete your synced boards from iCloud: Turn off iCloud Sync on all your devices and reopen KanKan. Then choose Settings &rarr; Reset iCloud Data&hellip;. This does not delete the connector's data in your iCloud.</li>
+<li>To delete all of KanKan's data in your iCloud, also the connector's data: on iPhone, open Settings &rarr; your name &rarr; iCloud &rarr; Storage (or Manage Account Storage) &rarr; KanKan, and choose to delete its data. The menu names can differ between system versions. This deletion cannot be undone. Export a backup first. If you cannot find it, write to <a href="mailto:support@getkankan.com">support@getkankan.com</a> and we will help you.</li>
 <li>Support emails are deleted 12 months after the last message in the conversation. To delete one sooner, write to <a href="mailto:support@getkankan.com">support@getkankan.com</a>. We will delete it and confirm.</li>
 </ul>
 
 <h2>Your rights</h2>
-<p>Under the EU GDPR you have the right to access, correct, delete and move your data, and to object to or restrict its use. Because DECEMBER CAPITAL holds no copy of your board data, you use most of these rights directly in the app and in your iCloud settings. For emails you sent us, write to <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+<p>Under the EU GDPR you have the right to access, correct, delete and move your data, and to object to or restrict its use. Because DECEMBER CAPITAL holds no copy of your board data, you use most of these rights directly in the app and in your iCloud settings. For emails you sent us and for the connector's records on our relay, write to <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
 <p>You have the right to complain to a supervisory authority. In France this is the CNIL (Commission Nationale de l'Informatique et des Libert&eacute;s): <a href="https://www.cnil.fr/">cnil.fr</a>. You may also complain to the authority in the EU country where you live or work.</p>
 
 <h2>Changes to this policy</h2>
