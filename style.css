@@ -248,6 +248,7 @@ html:not(.js) .screen video{display:none}
 .closing-icon{margin:0 auto 1.4rem;width:6rem;height:6rem;border-radius:1.4rem;box-shadow:0 18px 40px -16px rgba(11,94,90,.6),0 0 0 1px var(--rule)}
 .home .closing h2{margin:0 auto .4rem;max-width:none}
 .closing-lead{font-size:1.1rem;color:var(--muted);margin:0 0 1.2rem}
+.ph-badge{margin:0 0 1.4rem;line-height:0}.ph-badge a{display:inline-block;border-radius:10px}.ph-badge img{width:210px;max-width:100%;height:auto}
 .home footer{padding-top:2rem}
 
 /* Responsive */
