@@ -78,7 +78,7 @@
 <ul>
 <li>Vos données KanKan, la copie destinée au connecteur, les demandes de modification et les réglages du connecteur restent dans votre propre iCloud privé (Apple).</li>
 <li>Le relais fonctionne sur un serveur loué auprès de Hetzner Online GmbH, dans un centre de données situé en Allemagne (UE). Ses enregistrements de connexion et ses journaux y sont stockés. Nous ne les transférons pas hors de l’UE.</li>
-<li>Le relais n’écrit pas le contenu de vos tableaux dans des fichiers ni dans une base de données. Il le garde uniquement dans la mémoire de travail du serveur. Le système d’exploitation du serveur peut déplacer pour un temps une partie de cette mémoire vers une zone d’échange (swap) sur le disque du même serveur. Nous ne sauvegardons ni ne copions cette zone.</li>
+<li>Le relais n’écrit pas le contenu de vos tableaux dans des fichiers ni dans une base de données. Il le garde uniquement dans la mémoire de travail du serveur. Le swap (zone d’échange) est désactivé pour le relais ; cette mémoire n’est donc pas écrite sur le disque du serveur sous forme de swap.</li>
 </ul>
 
 <h3>Durée de conservation</h3>
