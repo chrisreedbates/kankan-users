@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) settings.
+# directory-kit/ holds listing assets for AI assistant directories. It is not part of the site.
+exclude:
+  - directory-kit
