@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Connect AI assistants to KanKan</title>
+<meta name="description" content="How to connect Claude, ChatGPT, Gemini and Grok to your KanKan boards with the KanKan connector, what assistants can do, and how to disconnect.">
+<link rel="canonical" href="https://getkankan.com/connect.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header><nav aria-label="Main"><a href="index.html"><strong>KanKan</strong></a> <a href="support.html">Support</a> <a href="contact.html">Report a problem</a> <a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>Connect AI assistants to KanKan</h1>
+<p class="meta">Last updated: 2026-12-09</p>
+<p class="lead">The KanKan connector lets an AI assistant, such as Claude, ChatGPT, Gemini or Grok, read your boards and, if you allow it, change them. You ask in plain words, for example "What do I have to do today?" or "Add a card &lsquo;Call the plumber&rsquo; to my Home board".</p>
+
+<!-- AVAILABILITY: this is the one line to change when the connector ships in the App Store version. Replace the whole <p> with:
+<p class="note" id="availability"><strong>Available in KanKan for iPhone and Mac.</strong> Update KanKan from the App Store. In KanKan, open Settings &rarr; AI Assistants.</p>
+-->
+<p class="note" id="availability"><strong>In testing.</strong> Today the connector works only with the KanKan connector test build from Apple's TestFlight (the test is by invitation). It is not in the App Store version of KanKan yet. In the test build, open Settings &rarr; Support and tap the word <strong>Version</strong> 7 times (on the Mac, click the word, not the number). The section <strong>AI Assistants (TestFlight)</strong> appears.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+<li>KanKan on your iPhone or Mac, signed in to iCloud with your Apple Account. Use the same Apple Account when you connect the assistant.</li>
+<li>In KanKan Settings, in <strong>AI Assistants</strong>, turn on <strong>Connect to AI assistants</strong>.</li>
+<li>To let assistants change your boards, also turn on <strong>Allow changes</strong>. This switch is set on each device. Leave it off if you want assistants to read only.</li>
+<li>An account with an assistant that supports custom connectors (also called custom apps or MCP servers).</li>
+</ul>
+<p>The connector address for every assistant is:</p>
+<p><code>https://relay.getkankan.com/mcp</code></p>
+
+<h2 id="claude">Claude</h2>
+<p class="meta">Status: tested.</p>
+<ol>
+<li>On claude.ai, open <strong>Settings &rarr; Connectors</strong>.</li>
+<li>Choose <strong>Add custom connector</strong>. Name: <code>KanKan</code>. URL: <code>https://relay.getkankan.com/mcp</code>. Choose <strong>Add</strong>.</li>
+<li>Next to KanKan, choose <strong>Connect</strong>. Then follow <a href="#sign-in">Sign in and choose the access</a> below.</li>
+<li>Start a new chat and ask: "What's on my KanKan board?"</li>
+</ol>
+<p>Claude can ask you before it uses a KanKan tool. Choose <strong>Allow once</strong>, or <strong>Always allow</strong> for tools you trust.</p>
+
+<h2 id="chatgpt">ChatGPT</h2>
+<p class="meta">Status: not tested by us yet.</p>
+<ol>
+<li>On chatgpt.com, open <strong>Settings &rarr; Apps &amp; Connectors &rarr; Advanced settings</strong> and turn on <strong>Developer mode</strong>. Your ChatGPT plan must allow it.</li>
+<li>In <strong>Apps &amp; Connectors</strong>, choose <strong>Create</strong>. Name: <code>KanKan</code>. MCP server URL: <code>https://relay.getkankan.com/mcp</code>. Authentication: <strong>OAuth</strong>. Choose <strong>Create</strong>.</li>
+<li>Follow <a href="#sign-in">Sign in and choose the access</a> below.</li>
+<li>In a new chat, turn on KanKan for the chat and ask: "What do I have to do today in KanKan?"</li>
+</ol>
+
+<h2 id="gemini">Gemini</h2>
+<p class="meta">Status: not tested by us yet. Google allows custom apps only in the United States, for personal Google accounts, for people 18 or older.</p>
+<ol>
+<li>On gemini.google.com, open <strong>Settings &rarr; Connected Apps</strong>.</li>
+<li>Choose <strong>Add a custom app</strong>. MCP URL: <code>https://relay.getkankan.com/mcp</code>.</li>
+<li>Follow <a href="#sign-in">Sign in and choose the access</a> below.</li>
+</ol>
+
+<h2 id="grok">Grok</h2>
+<p class="meta">Status: not tested by us yet.</p>
+<ol>
+<li>On grok.com, open <strong>Connectors</strong> and choose <strong>New Connector &rarr; Custom</strong>.</li>
+<li>Server URL: <code>https://relay.getkankan.com/mcp</code>. Choose OAuth sign-in if Grok asks.</li>
+<li>Follow <a href="#sign-in">Sign in and choose the access</a> below.</li>
+</ol>
+<p class="meta">Menu names in assistants change often. If a step does not match, look for "connectors", "apps" or "MCP" in the assistant's settings.</p>
+
+<h2 id="sign-in">Sign in and choose the access</h2>
+<ol>
+<li>The KanKan page "Connect &hellip; to KanKan" opens. Choose <strong>Read my boards</strong> or <strong>Read and change my boards</strong>. You can change the name of the connection. This name shows in the activity log. Choose <strong>Allow</strong>.</li>
+<li>Apple's sign-in page opens. Sign in with your Apple Account and its password, and approve the code on your device if Apple asks. Tick <strong>Keep me signed in</strong>. Do this at once: Apple's page stops after a few idle minutes.</li>
+<li>If KanKan asks "Connect &hellip; to this iCloud account?", choose <strong>Connect</strong>. Choose Cancel if you did not just sign in yourself.</li>
+<li>The assistant shows that KanKan is connected.</li>
+</ol>
+<p>KanKan never sees your Apple Account password. Apple's page handles it.</p>
+
+<h2 id="what">What assistants can do</h2>
+<ul>
+<li><strong>Read</strong> (both access choices): your boards, cards, checklists, tags, due dates and activity logs, the Today list (overdue, due today, forgotten, coming up) and search.</li>
+<li><strong>Change</strong> (only with "Read and change my boards" and "Allow changes" on): add, edit, move, archive and restore cards; change checklists, due dates and reminders; add lines to a card's activity log; create and arrange boards, columns and tags.</li>
+<li><strong>Never:</strong> change your KanKan settings, your subscription, iCloud sync, backups or access; edit or delete activity log lines.</li>
+</ul>
+<p>Assistants follow the same rules as the app. For example, a card with open work on its own board cannot be marked Done by hand, and the free plan's card limit applies.</p>
+
+<h2 id="ask-first">"Ask before deleting or archiving"</h2>
+<p>This setting is <strong>on</strong> by default for each connected assistant. While it is on, the assistant must ask you in its chat before it:</p>
+<ul>
+<li>deletes or archives anything;</li>
+<li>clears or replaces a card's notes;</li>
+<li>changes a board's Done column;</li>
+<li>finishes more than 10 cards at once.</li>
+</ul>
+<p>The assistant shows you exactly what will change. Nothing changes until you say yes. If the board changes before you answer, the assistant asks again.</p>
+<p>To change it, open KanKan Settings &rarr; <strong>Connected Assistants</strong>. The setting is per assistant connection. Off means full permissions: the assistant does these things without asking. Only you can change this setting. No assistant can.</p>
+<p>Deletes cannot be undone, and iCloud sync sends them to all your devices. Keep a backup: Settings &rarr; Export Backup.</p>
+
+<h2 id="log">Activity log</h2>
+<ul>
+<li>Every change an assistant makes shows in the card's activity log with the assistant's name, for example "Claude &mdash; Moved: To Do &rarr; Doing".</li>
+<li>A change with no card (the main board's title and columns, tags) shows in Settings &rarr; <strong>Assistant Activity</strong>.</li>
+<li>A change you confirmed in the chat says "(confirmed in chat)". A change made with full permissions says "(without asking)".</li>
+<li>Assistants cannot edit or delete log lines.</li>
+</ul>
+
+<h2 id="disconnect">Disconnect</h2>
+<ul>
+<li><strong>One assistant:</strong> remove or disconnect KanKan in that assistant's connector or app settings.</li>
+<li><strong>All assistants at once:</strong> in KanKan Settings, turn off <strong>Connect to AI assistants</strong>. Your devices then apply no change from any assistant, also changes that were already waiting.</li>
+<li><strong>Read only again:</strong> turn off <strong>Allow changes</strong> on every device that has the connector on.</li>
+</ul>
+<p>Disconnecting does not change your boards.</p>
+
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3>Apple's page says "Your session has timed out"</h3>
+<p>Start again from the assistant's <strong>Connect</strong> button. Sign in on Apple's page at once.</p>
+<h3>The connection stops after a short time</h3>
+<p>Connect again. On Apple's page, sign in with your Apple Account password and tick <strong>Keep me signed in</strong>. Without it, Apple ends the sign-in after a short time.</p>
+<h3>A page says the connector is off, or "Cannot connect"</h3>
+<p>Turn on <strong>Connect to AI assistants</strong> in KanKan on a device signed in to the same Apple Account you used on Apple's page. Then connect again.</p>
+<h3>The assistant connects, but sees no boards</h3>
+<p>Open KanKan once on a device that has <strong>Connect to AI assistants</strong> on, so it can share your boards. Check that the device is signed in to iCloud.</p>
+<h3>The assistant says KanKan is read-only</h3>
+<p>Turn on <strong>Allow changes</strong> on your devices. If you chose "Read my boards" when you connected, disconnect and connect again with <strong>Read and change my boards</strong>.</p>
+<h3>A change did not happen</h3>
+<p>One of your devices applies each change. If no device picks it up within 24 hours, it is not applied. Open KanKan on a device with the connector on, then ask the assistant to check its change.</p>
+<h3>Still stuck?</h3>
+<p>Email <a href="mailto:support@getkankan.com">support@getkankan.com</a>. Say which assistant you use and what you see. Do not send passwords or tokens.</p>
+
+<p>See also the <a href="terms.html">Terms of Service</a>, the <a href="privacy.html">Privacy Policy</a> and <a href="support.html#agent-access">Agent Access on Mac</a> (for assistants on the same Mac).</p>
+</main>
+<footer><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="updates/">Updates</a><a href="contact.html">Report a problem</a><a href="mentions-legales.html">Legal notice</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><p>KanKan is published by DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>
