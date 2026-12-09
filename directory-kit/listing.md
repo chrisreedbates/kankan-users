@@ -46,9 +46,9 @@ With this connector, Claude works on your real KanKan boards:
 You stay in control:
 
 - You choose "Read my boards" or "Read and change my boards" when you connect.
-- "Ask before deleting or archiving" is on by default. Claude must show you the exact effect and get your yes in the chat before it deletes or archives anything, clears a card's notes, changes a board's Done column or finishes more than 10 cards at once.
+- "Ask before deleting or archiving" is on by default. KanKan refuses to delete or archive anything, clear a card's notes, change a board's Done column or finish more than 10 cards at once until Claude confirms the exact effect it showed you. Claude must ask you in the chat first.
 - Every change shows in the card's activity log with the assistant's name. Assistants cannot edit or delete log lines, and cannot change your settings.
-- You sign in with your Apple Account on Apple's own page. Your boards stay in your own private iCloud. The connector keeps no copy of them.
+- You sign in with your Apple Account on Apple's own page. Your boards stay in your own private iCloud. The connector does not save a copy of them.
 
 Setup guide: https://getkankan.com/connect.html
 ```
@@ -76,7 +76,7 @@ Second choice if the portal offers it: "Project management". Pick from the porta
 - Data the connector touches: the user's own KanKan content (boards, cards, notes, checklists, tags, due dates, activity log) plus the device's time zone, language, region and 12/24-hour setting.
 - First-party data only. No health data, no payment data, no sponsored content, no advertising.
 - Read and write. Writes are applied by the user's own device with the app's rules. Destructive actions need the user's yes in the chat by default.
-- The relay stores no board content. It stores connection records, hashes of tokens and the sealed iCloud web token, and technical logs with masked identifiers (no board content, no tokens). See the privacy policy.
+- The relay saves no board content in files or in a database. It handles board content in memory to answer a request; with "Let assistants use iCloud directly" on, it can keep a working copy in memory for up to 30 minutes after the last read. It stores connection records, hashes of tokens and the sealed iCloud web token, and technical logs with masked identifiers (no board content, no tokens). See the privacy policy.
 
 ## ChatGPT directory (OpenAI Platform)
 
@@ -121,9 +121,9 @@ What ChatGPT can do with your permission:
 
 How you stay in control:
 - When you connect, you choose "Read my boards" or "Read and change my boards".
-- "Ask before deleting or archiving" is on by default. ChatGPT must show you the exact effect and get your yes in the chat before it deletes or archives anything, clears or replaces a card's notes, changes a board's Done column or finishes more than 10 cards at once.
+- "Ask before deleting or archiving" is on by default. KanKan refuses to delete or archive anything, clear or replace a card's notes, change a board's Done column or finish more than 10 cards at once until ChatGPT confirms the exact effect it showed you. ChatGPT must ask you in the chat first.
 - Every change shows in the card's activity log with the assistant's name. Assistants cannot edit or delete log lines and cannot change your KanKan settings.
-- You sign in with your Apple Account on Apple's own page. Your boards stay on your devices and in your own private iCloud. The connector keeps no copy of them.
+- You sign in with your Apple Account on Apple's own page. Your boards stay on your devices and in your own private iCloud. The connector does not save a copy of them.
 
 Setup guide: https://getkankan.com/connect.html
 ```
