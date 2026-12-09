@@ -305,3 +305,10 @@ html:not(.js) .screen video{display:none}
 
 /* Q&A pages */
 .qa-shot{margin:2rem auto}
+.qa-updated{margin:.4rem 0 1.2rem}
+.qa-toc ul{list-style:none;padding:0;margin:1.5rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.95rem}
+.qa-toc li{margin:0}
+.qa-list{list-style:none;padding:0;margin:.6rem 0 0}
+.qa-list li{margin:0;padding:.9rem 0;border-top:1px solid var(--rule)}
+.qa-list a{font-weight:620}
+.qa-list p{margin:.25rem 0 0;color:var(--muted)}

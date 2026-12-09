@@ -35,7 +35,42 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Article",
+      "@id": "https://getkankan.com/questions/filter-kanban-board-by-tag/#article",
+      "headline": "How do I filter a Kanban board by tag?",
+      "description": "In KanKan, tag cards work, home or family, then filter by one tag or several. Every board, including boards inside cards, shows only the matching cards.",
+      "url": "https://getkankan.com/questions/filter-kanban-board-by-tag/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
       "@type": "FAQPage",
+      "@id": "https://getkankan.com/questions/filter-kanban-board-by-tag/#faq",
       "url": "https://getkankan.com/questions/filter-kanban-board-by-tag/",
       "inLanguage": "en",
       "mainEntity": [
@@ -44,7 +79,15 @@
           "name": "How do I filter a Kanban board by tag?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tag your cards, then filter by tag. In KanKan, a card can have any number of tags, such as work, home or family. Tick one tag or several in the filter menu in the toolbar. Every board then shows only the cards with one of those tags, including the boards inside cards."
+            "text": "Tag your cards, then filter by tag. In KanKan, a card can have any number of tags, such as work, home or family. Tick one tag or several in the filter menu. Every board then shows only the cards with one of those tags, including the boards inside cards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I filter a board in KanKan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add tags to your cards. Open the filter menu in the toolbar of any board. In the app, this menu is called Focus. Tick one tag or several. You can also tick “No Tags” or “Select All”. To see every card again, clear the filter."
           }
         },
         {
@@ -61,14 +104,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A chip stays at the top of the board until you clear it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I see cards that have no tags?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The filter menu lists your tags, plus “No Tags” and “Select All”."
           }
         },
         {
@@ -132,10 +167,13 @@
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/questions/">Questions</a></li><li><a href="/questions/filter-kanban-board-by-tag/" aria-current="page">Filter a Kanban board by tag</a></li></ol></nav>
 <article>
 <h1>How do I filter a Kanban board by tag?</h1>
-<p class="lead">Tag your cards, then filter by tag. In KanKan, a card can have any number of tags, such as work, home or family. Tick one tag or several in the filter menu in the toolbar. Every board then shows only the cards with one of those tags, including the boards inside cards.</p>
+<p class="lead">Tag your cards, then filter by tag. In KanKan, a card can have any number of tags, such as work, home or family. Tick one tag or several in the filter menu. Every board then shows only the cards with one of those tags, including the boards inside cards.</p>
+<p class="meta qa-updated">Last updated: <time datetime="2026-12-09">9 December 2026</time></p>
 <!-- TODO(verify): campaign link. Replace with https://apps.apple.com/app/apple-store/id6819729136?pt=&lt;PROVIDER_TOKEN&gt;&amp;ct=qa-filter&amp;mt=8 once Chris has the provider token from App Store Connect. -->
 <p><a class="soon" href="https://apps.apple.com/app/id6819729136"><span class="dot" aria-hidden="true"></span>Get KanKan on the App Store</a></p>
-<!-- TODO(verify): The app labels this menu and chip with a different word than filter. This page says filter per the copy rule; confirm readers can still find it in the app. -->
+
+<h2>How do I filter a board in KanKan?</h2>
+<ol><li>Add tags to your cards.</li><li>Open the filter menu in the toolbar of any board. In the app, this menu is called Focus.</li><li>Tick one tag or several. You can also tick “No Tags” or “Select All”.</li><li>To see every card again, clear the filter.</li></ol>
 
 <h2>Can tags have sub-tags?</h2>
 <p>Yes. Tags can nest up to 4 levels, for example work/marketing. Tick work, and cards tagged work/marketing show too.</p>
@@ -143,11 +181,8 @@
 <h2>How do I know the filter is on?</h2>
 <p>A chip stays at the top of the board until you clear it.</p>
 
-<h2>Can I see cards that have no tags?</h2>
-<p>Yes. The filter menu lists your tags, plus &ldquo;No Tags&rdquo; and &ldquo;Select All&rdquo;.</p>
-
 <h2>What about the cards inside a tagged card?</h2>
-<p>The cards on a card&rsquo;s own board count as having that card&rsquo;s tags. So if Plan the garden is tagged home, the cards on its board show when you filter by home.</p>
+<p>The cards on a card’s own board count as having that card’s tags. So if Plan the garden is tagged home, the cards on its board show when you filter by home.</p>
 
 <h2>Does the filter change my progress or Done status?</h2>
 <p>No. The filter changes only what you see. Progress, Done status and reminders still count every card.</p>
@@ -155,9 +190,10 @@
 <h2>Do new cards get a tag?</h2>
 <p>If exactly one tag is ticked, a card you add gets that tag. If several tags are ticked, or No Tags, it gets none.</p>
 
-<h2>More questions</h2>
+<h2>Related questions</h2>
 <ul>
-<li><a href="/questions/personal-kanban-app-iphone-mac/">Is there a personal Kanban app for iPhone and Mac with no account?</a></li>
+<li><a href="/questions/create-nest-rename-delete-tags/">How do I create, nest, rename or delete tags in KanKan?</a></li>
+<li><a href="/questions/show-which-tasks-are-urgent/">How do I show which tasks are most urgent in KanKan?</a></li>
 <li><a href="/questions/kanban-board-inside-a-card/">Can a Kanban card have its own board inside it?</a></li>
 <li><a href="/questions/">All questions</a></li>
 </ul>
