@@ -302,3 +302,6 @@ html:not(.js) .screen video{display:none}
 .update-list li{margin:0;padding:1.4rem 0;border-top:1px solid var(--rule)}
 .update-list h2{margin:.2rem 0 .4rem;font-size:1.25rem}
 .update-list p{margin:.3rem 0}
+
+/* Q&A pages */
+.qa-shot{margin:2rem auto}
