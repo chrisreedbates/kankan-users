@@ -6,7 +6,14 @@
     <atom:link href="https://getkankan.com/updates/feed.xml" rel="self" type="application/rss+xml"/>
     <description>What's new in each release of KanKan, the personal project manager on a Kanban board for iPhone and Mac.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>A Kanban board Claude Code can work on, through MCP</title>
+      <link>https://getkankan.com/updates/kanban-board-for-claude-code-mcp/</link>
+      <guid isPermaLink="true">https://getkankan.com/updates/kanban-board-for-claude-code-mcp/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A devlog note. What works today on Mac with KanKan's MCP server: Claude Code can read and change your board, and its changes to cards are written to the card's activity log with the agent's name. Also: what an agent cannot do, and what we are working on next.</description>
+    </item>
     <item>
       <title>KanKan 1.1.1: a clearer App Store page - project planner and work log</title>
       <link>https://getkankan.com/updates/kankan-1-1-1/</link>
