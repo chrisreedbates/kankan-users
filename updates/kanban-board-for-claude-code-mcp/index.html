@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6819729136">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>A Kanban board Claude Code can work on, through MCP</title>
+<meta name="description" content="KanKan for Mac has a local MCP server. Claude Code can read your Kanban board and change cards, and every change goes in the card&rsquo;s activity log.">
+<link rel="canonical" href="https://getkankan.com/updates/kanban-board-for-claude-code-mcp/">
+<link rel="alternate" type="application/rss+xml" title="KanKan Devlog" href="https://getkankan.com/updates/feed.xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/updates/kanban-board-for-claude-code-mcp/">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="A Kanban board Claude Code can work on, through MCP">
+<meta property="og:description" content="KanKan for Mac has a local MCP server. Claude Code can read your Kanban board and change cards, and every change goes in the card&rsquo;s activity log.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The KanKan app icon, the headline &ldquo;Pick up exactly where you left off.&rdquo; and the line: Personal project manager for iPhone and Mac.">
+<meta property="article:published_time" content="2026-12-10">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="A Kanban board Claude Code can work on, through MCP">
+<meta name="twitter:description" content="KanKan for Mac has a local MCP server. Claude Code can read your Kanban board and change cards, and every change goes in the card&rsquo;s activity log.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="The KanKan app icon, the headline &ldquo;Pick up exactly where you left off.&rdquo; and the line: Personal project manager for iPhone and Mac.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "A Kanban board Claude Code can work on, through MCP",
+      "description": "KanKan for Mac has a local MCP server. Claude Code can read your Kanban board and change cards, and every change goes in the card's activity log.",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "inLanguage": "en",
+      "url": "https://getkankan.com/updates/kanban-board-for-claude-code-mcp/",
+      "mainEntityOfPage": "https://getkankan.com/updates/kanban-board-for-claude-code-mcp/",
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "author": {"@type": "Organization", "name": "KanKan", "url": "https://getkankan.com/"},
+      "publisher": {"@type": "Organization", "name": "KanKan", "url": "https://getkankan.com/", "logo": {"@type": "ImageObject", "url": "https://getkankan.com/img/kankan-icon-192.png"}},
+      "isPartOf": {"@type": "Blog", "name": "KanKan Devlog", "url": "https://getkankan.com/updates/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://getkankan.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Devlog", "item": "https://getkankan.com/updates/"},
+        {"@type": "ListItem", "position": 3, "name": "Kanban board for Claude Code", "item": "https://getkankan.com/updates/kanban-board-for-claude-code-mcp/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header><nav aria-label="Main"><a href="/"><strong>KanKan</strong></a> <a href="/updates/">Devlog</a> <a href="/guide/">Guide</a> <a href="/support.html">Support</a> <a href="/contact.html">Report a problem</a> <a href="/privacy.html">Privacy</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/updates/">Devlog</a></li><li><a href="/updates/kanban-board-for-claude-code-mcp/" aria-current="page">Kanban board for Claude Code</a></li></ol></nav>
+<article>
+<h1>A Kanban board Claude Code can work on, through MCP</h1>
+<p class="meta">Devlog note &middot; <time datetime="2026-12-10">10 December 2026</time> &middot; Mac</p>
+<p class="lead">KanKan is a personal project manager on a Kanban board, for iPhone and Mac. Each card is a task, or a whole project with its tasks inside, and every card keeps an activity log of what was done. On Mac, you can let Claude Code work on the same board through MCP (Model Context Protocol): this is KanKan MCP, called Agent Access in the app. This note says what works today in KanKan 1.1.1, what an AI agent can and cannot do, and what we are working on next.</p>
+<p><a class="soon" href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-other&amp;mt=8"><span class="dot" aria-hidden="true"></span>See KanKan on the App Store</a></p>
+
+<h2>What works today</h2>
+<p>Agent Access is in the KanKan Mac app. It is not in the iPhone app. It is optional: KanKan works without any AI. Nothing can connect until you create an access token in KanKan&rsquo;s Settings on the Mac.</p>
+<p>Agent Access is a local MCP server inside the Mac app. An AI app can reach it only from the same Mac, and only while KanKan is open. Agent Access works with AI apps on the same Mac that support MCP over HTTP, such as Claude Code. Nothing leaves your Mac through KanKan: no KanKan server is involved.</p>
+
+<h2>How it works</h2>
+<ol>
+<li>On your Mac, open Settings in KanKan and find the Agent Access section.</li>
+<li>Create an access token for one assistant. For each token, you choose Read-only or Read &amp; write.</li>
+<li>In the MCP settings of Claude Code, add the endpoint that KanKan shows, and the token.</li>
+<li>While KanKan is open, Claude Code can read your boards. With a Read &amp; write token, it can also change them for you.</li>
+<li>Every change the agent makes goes into the activity log of the card, with the agent&rsquo;s name.</li>
+<li>When you no longer want an assistant to have access, revoke its token.</li>
+</ol>
+<p>The steps with every button name are in the guide: <a href="/guide/ai-agent-access-mac/">AI agent access on Mac</a>. The short version is in <a href="/support.html#agent-access">Support: What is Agent Access on Mac?</a></p>
+
+<h2>What an agent can and cannot do</h2>
+<p>With a Read-only token, an agent can read your boards. It cannot change them.</p>
+<p>With a Read &amp; write token, an agent can also change cards, checklists, due dates and tags. For example, you can ask Claude Code &ldquo;What is on my plate today?&rdquo;, &ldquo;Add a card to call the bank on Friday&rdquo; or &ldquo;Move the cards I finished to the Done column&rdquo;. You see the result on the same board, and you see in each card&rsquo;s log what the agent did.</p>
+<p>An agent cannot:</p>
+<ul>
+<li>reach KanKan when the app is closed, or from another device;</li>
+<li>connect without a token that you created;</li>
+<li>edit or delete lines in the activity log;</li>
+<li>change your settings.</li>
+</ul>
+
+<!-- IN-PROGRESS-SECTION start -->
+<section aria-labelledby="next-h">
+<h2 id="next-h">What we are working on next: in development, not in the App Store version</h2>
+<p>This part is in development. It is not in the App Store version of KanKan. We are building a way for AI assistants to work with your board when your Mac is off, and from the assistant apps you already use. It is in private testing.</p>
+<p>It will keep the same rules as the Mac feature above:</p>
+<ul>
+<li>Nothing can connect until you give access, and you can take access away at any time.</li>
+<li>Every change an assistant makes is logged on the card.</li>
+<li>Deleting or archiving asks you first.</li>
+</ul>
+<p>We will write about it on this devlog when it is ready.</p>
+</section>
+<!-- IN-PROGRESS-SECTION end -->
+
+<h2>Questions</h2>
+<h3>Is there a Kanban board for Claude Code?</h3>
+<p>Yes. KanKan for Mac lets Claude Code read your Kanban board and change cards, checklists, due dates and tags, after you give it a token in KanKan&rsquo;s Settings. Every change is written to the card&rsquo;s activity log with the agent&rsquo;s name.</p>
+<h3>Does KanKan have an MCP server?</h3>
+<p>Yes. The KanKan Mac app has a local MCP server called Agent Access. Claude Code on the same Mac can connect to it while KanKan is open, with a token that you create.</p>
+<h3>Can an AI agent use KanKan on iPhone?</h3>
+<p>No. Agent Access is only in the Mac app. You can use KanKan on iPhone without any AI.</p>
+<h3>Do I need AI to use KanKan?</h3>
+<p>No. Agent Access is optional, and KanKan works the same without it. Read <a href="/questions/do-i-need-ai-to-use-kankan/">Do I need to use AI to use KanKan?</a> KanKan is free for up to 10 cards; then a subscription, price shown in the App Store. If you are still choosing an app, read <a href="/questions/best-kanban-app-for-iphone-and-mac/">Best Kanban app for iPhone and Mac</a>.</p>
+
+<p><a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-other&amp;mt=8">KanKan on the App Store</a> &middot; <a href="/updates/">All updates</a> &middot; <a href="/updates/kankan-1-1-1/">KanKan 1.1.1</a> &middot; <a href="/support.html">Support</a></p>
+<section class="feedback" aria-labelledby="feedback-h">
+<h2 id="feedback-h">Tell us what you think</h2>
+<p>Found a bug, or have an idea for KanKan? <a href="https://github.com/chrisreedbates/kankan-users/issues/new/choose" rel="noopener">Open an issue on GitHub</a>. Issues there are public, so please do not include personal data. To report privately, use <a href="/contact.html">Report a problem</a>.</p>
+<p>Follow new releases on X: <a href="https://x.com/kankan_app" rel="me noopener">@kankan_app</a>.</p>
+</section>
+</article>
+</main>
+<footer><a href="/privacy.html">Privacy Policy</a><a href="/support.html">Support</a><a href="/updates/">Updates</a><a href="/contact.html">Report a problem</a><a href="/mentions-legales.html">Legal notice</a><a href="/about/">About</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><p>KanKan is published by DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>
