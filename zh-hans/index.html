@@ -45,7 +45,7 @@
 <meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
 <meta name="twitter:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
 <link rel="stylesheet" href="/style.css">
-<script src="/js/video.js" defer></script>
+<script src="/js/hero-video.js" defer></script>
 </head>
 <body class="home">
 <a class="skip" href="#main">跳到正文</a>
@@ -71,20 +71,40 @@
 <li>应用界面为英文</li>
 </ul>
 </div>
-<figure class="device">
+<figure class="device hv" id="hv">
 <div class="phone">
-<div class="screen">
-<picture><source srcset="/media/kankan-preview-poster-dark.png" media="(prefers-color-scheme: dark)"><img class="poster" src="/media/kankan-preview-poster.png" width="1320" height="2868" alt="KanKan 的 App 图标。"></picture>
-<video id="hero-video" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1">
-<source src="/media/kankan-preview-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
-<source src="/media/kankan-preview-dark.webm" type="video/webm" media="(prefers-color-scheme: dark)">
-<source src="/media/kankan-preview.mp4" type="video/mp4">
-<source src="/media/kankan-preview.webm" type="video/webm">
+<div class="hv-screen">
+<!-- Hero video files: same as the English home page. To ship a re-cut, bump ?v= here too. Narration is English on purpose. -->
+<video id="hero-video" class="hv-video" controls muted playsinline preload="metadata" width="540" height="1170" poster="/media/kankan-app-video-b-hero-poster-explain.webp?v=4" disablepictureinpicture disableremoteplayback aria-describedby="hv-desc">
+<source src="/media/kankan-app-video-b-hero-540.webm?v=4" type='video/webm; codecs="vp9, opus"'>
+<source src="/media/kankan-app-video-b-hero-540.mp4?v=4" type="video/mp4">
+<track kind="captions" srclang="en" label="英语" src="/media/kankan-app-video-b.en.vtt?v=4">
 </video>
+<svg class="hv-big" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31"/><path class="hv-big-play" d="M26 20v24l19-12z"/></svg>
 </div>
 </div>
-<figcaption class="vh">一段 35 秒的 KanKan iPhone 录屏，没有声音。开头是 iPhone 主屏幕，上面有 KanKan 的每日摘要通知：“2 overdue. Overdue: Return library books, 2 days late. Coming up: 4 in the next 7 days.”。轻点通知后，KanKan 打开“Today”列表：2 张逾期卡片“Return library books”和“Book a flu shot”，以及 4 张即将到期的卡片。轻点“Done”关闭列表。“My Board”上的“To Do”列很长。卡片“Plan a birthday party”从“To Do”被拖到“Doing”。长长的“To Do”列向下滚动，又滚回顶部。打开这张卡片，勾选清单项“Order the cake”，它移到清单底部；然后在活动日志中输入一行“Ordered the cake: lemon, for 12”。回到“My Board”，打开卡片“Plan the garden”，卡片里显示它自己的看板。视频最后停在 KanKan 图标和一句话上：“Kanban for your life.”。</figcaption>
-<button type="button" class="vbtn" id="vbtn" data-pause="暂停视频" data-play="播放视频" hidden><span class="vbtn-icon" aria-hidden="true"></span><span class="vbtn-label">暂停视频</span></button>
+<p class="hv-cap" id="hv-cap" lang="en" aria-live="off" hidden></p>
+<div class="hv-controls" id="hv-controls" hidden>
+<button type="button" class="vbtn hv-play" id="hv-play" data-pause="暂停" data-play="播放" data-replay="重新播放"><svg class="hv-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="hv-i-pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="hv-i-play" d="M4.5 2.5v11l9-5.5z"/><g class="hv-i-replay" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a5 5 0 1 0 1.6-3.7"/><path d="M4.4 1.6v2.9h2.9"/></g></svg><span class="hv-label">暂停</span></button>
+<button type="button" class="vbtn hv-sound" id="hv-sound" aria-pressed="false" data-off="有声播放" data-on="声音已打开"><svg class="hv-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 6h2.5L8 3v10L4.5 10H2z"/><path class="hv-i-waves" d="M10.2 5.4a3.6 3.6 0 0 1 0 5.2M12 3.6a6.1 6.1 0 0 1 0 8.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path class="hv-i-x" d="M10.5 6l4 4m0-4l-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="hv-label">有声播放</span></button>
+</div>
+<p class="hv-ai">视频为英文，配有英文字幕。<br>旁白由 AI 生成。</p>
+<figcaption class="vh" id="hv-desc">一段 60 秒的 KanKan iPhone 视频，带英文旁白、音乐和字幕。一张卡片被添加到“To Do”，另一张卡片被移到“Doing”。“Doing”保持简短，完成的卡片移到“Done”。卡片“Fix the dishwasher”打开：显示截止日期、写有零件编号和电话号码的备注，以及清单。勾选一个清单项，并在卡片的活动日志中写下一行“Ordered the pump. Arrives Friday.”。卡片“Plan the garden”打开，显示它自己的“To Do”、“Doing”和“Done”。视频最后是 KanKan 图标和文字“Kanban for your life.”</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="explainer" class="bigger explainer" aria-labelledby="explainer-title">
+<div class="inner">
+<h2 id="explainer-title">为什么选择 KanKan</h2>
+<p class="section-lead">你很忙，要做的事情也很多。你手上的很多事情，都没法一次做完。KanKan 帮你记下所有需要处理的事情。它帮你在现有的时间里选择先做什么。它还帮你记住已经做过的细节，等你有时间再继续这些项目时就能用上。</p>
+<figure class="ev">
+<video class="ev-video" controls preload="none" playsinline width="1280" height="720" poster="/media/kankan-explainer-poster.webp?v=1">
+<source src="/media/kankan-explainer-720.webm?v=1" type='video/webm; codecs="vp9, opus"'>
+<source src="/media/kankan-explainer-720.mp4?v=1" type="video/mp4">
+<track kind="captions" srclang="en" label="英语" src="/media/kankan-explainer.en.vtt?v=1">
+</video>
+<figcaption class="ev-ai">视频为英文。可在播放器中打开英文字幕。<br>旁白由 AI 生成。</figcaption>
 </figure>
 </div>
 </section>

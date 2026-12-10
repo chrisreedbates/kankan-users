@@ -45,7 +45,7 @@
 <meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
 <meta name="twitter:image:alt" content="L’icona dell’app KanKan, il titolo in inglese &ldquo;Pick up exactly where you left off.&rdquo; (Riprendi esattamente da dove eri rimasto) e la riga: Personal project manager for iPhone and Mac.">
 <link rel="stylesheet" href="/style.css">
-<script src="/js/video.js" defer></script>
+<script src="/js/hero-video.js" defer></script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Vai al contenuto</a>
@@ -71,20 +71,40 @@
 <li>App in inglese</li>
 </ul>
 </div>
-<figure class="device">
+<figure class="device hv" id="hv">
 <div class="phone">
-<div class="screen">
-<picture><source srcset="/media/kankan-preview-poster-dark.png" media="(prefers-color-scheme: dark)"><img class="poster" src="/media/kankan-preview-poster.png" width="1320" height="2868" alt="L’icona dell’app KanKan."></picture>
-<video id="hero-video" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1">
-<source src="/media/kankan-preview-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
-<source src="/media/kankan-preview-dark.webm" type="video/webm" media="(prefers-color-scheme: dark)">
-<source src="/media/kankan-preview.mp4" type="video/mp4">
-<source src="/media/kankan-preview.webm" type="video/webm">
+<div class="hv-screen">
+<!-- Hero video files: same as the English home page. To ship a re-cut, bump ?v= here too. Narration is English on purpose. -->
+<video id="hero-video" class="hv-video" controls muted playsinline preload="metadata" width="540" height="1170" poster="/media/kankan-app-video-b-hero-poster-explain.webp?v=4" disablepictureinpicture disableremoteplayback aria-describedby="hv-desc">
+<source src="/media/kankan-app-video-b-hero-540.webm?v=4" type='video/webm; codecs="vp9, opus"'>
+<source src="/media/kankan-app-video-b-hero-540.mp4?v=4" type="video/mp4">
+<track kind="captions" srclang="en" label="Inglese" src="/media/kankan-app-video-b.en.vtt?v=4">
 </video>
+<svg class="hv-big" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31"/><path class="hv-big-play" d="M26 20v24l19-12z"/></svg>
 </div>
 </div>
-<figcaption class="vh">Una registrazione dello schermo di 35 secondi di KanKan su iPhone, senza audio. L’app è in inglese. Si parte dalla schermata Home di iPhone con la notifica del riepilogo giornaliero di KanKan: “2 overdue. Overdue: Return library books, 2 days late. Coming up: 4 in the next 7 days.” Un tocco sulla notifica apre KanKan sull’elenco “Today”: 2 schede scadute, “Return library books” e “Book a flu shot”, e 4 in arrivo. “Done” lo chiude. “My Board” ha una lunga colonna “To Do”. La scheda “Plan a birthday party” viene trascinata da “To Do” a “Doing”. La lunga colonna “To Do” scorre verso il basso e torna su. La scheda si apre, la voce della checklist “Order the cake” viene spuntata e scende in fondo alla checklist, e nel suo registro attività viene scritta la riga “Ordered the cake: lemon, for 12”. Di nuovo su “My Board”, si apre la scheda “Plan the garden”, che mostra la sua bacheca dentro la scheda. Il video finisce sull’icona di KanKan con le parole “Kanban for your life.”</figcaption>
-<button type="button" class="vbtn" id="vbtn" data-pause="Metti in pausa il video" data-play="Riproduci il video" hidden><span class="vbtn-icon" aria-hidden="true"></span><span class="vbtn-label">Metti in pausa il video</span></button>
+<p class="hv-cap" id="hv-cap" lang="en" aria-live="off" hidden></p>
+<div class="hv-controls" id="hv-controls" hidden>
+<button type="button" class="vbtn hv-play" id="hv-play" data-pause="Pausa" data-play="Riproduci" data-replay="Rivedi"><svg class="hv-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="hv-i-pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="hv-i-play" d="M4.5 2.5v11l9-5.5z"/><g class="hv-i-replay" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a5 5 0 1 0 1.6-3.7"/><path d="M4.4 1.6v2.9h2.9"/></g></svg><span class="hv-label">Pausa</span></button>
+<button type="button" class="vbtn hv-sound" id="hv-sound" aria-pressed="false" data-off="Riproduci con audio" data-on="Audio attivo"><svg class="hv-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 6h2.5L8 3v10L4.5 10H2z"/><path class="hv-i-waves" d="M10.2 5.4a3.6 3.6 0 0 1 0 5.2M12 3.6a6.1 6.1 0 0 1 0 8.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path class="hv-i-x" d="M10.5 6l4 4m0-4l-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="hv-label">Riproduci con audio</span></button>
+</div>
+<p class="hv-ai">Video in inglese, con sottotitoli in inglese.<br>Voce narrante generata con l’IA.</p>
+<figcaption class="vh" id="hv-desc">Un video narrato di 60 secondi di KanKan su iPhone, in inglese, con musica e sottotitoli. Una scheda viene aggiunta a “To Do” e una scheda viene spostata in “Doing”. “Doing” resta corta e una scheda finita passa a “Done”. Si apre la scheda “Fix the dishwasher”: la scadenza, le note con un codice ricambio e un numero di telefono, e la checklist. Un elemento della checklist viene spuntato e la riga “Ordered the pump. Arrives Friday.” viene scritta nel registro attività della scheda. Si apre la scheda “Plan the garden” e mostra i suoi “To Do”, “Doing” e “Done”. Il video termina sull’icona di KanKan con le parole “Kanban for your life.”</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="explainer" class="bigger explainer" aria-labelledby="explainer-title">
+<div class="inner">
+<h2 id="explainer-title">Perché KanKan</h2>
+<p class="section-lead">Hai le giornate piene e tante cose da fare. Molte delle cose a cui lavori non si possono finire tutte in una volta. KanKan ti aiuta ad annotare tutto ciò di cui devi occuparti. Ti aiuta a scegliere su cosa lavorare nel tempo che hai. E ti aiuta a ricordare i dettagli di quello che hai già fatto, per quando avrai di nuovo tempo per questi progetti.</p>
+<figure class="ev">
+<video class="ev-video" controls preload="none" playsinline width="1280" height="720" poster="/media/kankan-explainer-poster.webp?v=1">
+<source src="/media/kankan-explainer-720.webm?v=1" type='video/webm; codecs="vp9, opus"'>
+<source src="/media/kankan-explainer-720.mp4?v=1" type="video/mp4">
+<track kind="captions" srclang="en" label="Inglese" src="/media/kankan-explainer.en.vtt?v=1">
+</video>
+<figcaption class="ev-ai">Video in inglese. Puoi attivare i sottotitoli in inglese dal player.<br>Voce narrante generata con l’IA.</figcaption>
 </figure>
 </div>
 </section>
