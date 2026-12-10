@@ -67,6 +67,13 @@ header nav a:first-child::before{content:"";flex:none;width:1.75rem;height:1.75r
 @media (max-width:30rem){
   header nav{gap:1.05rem;font-size:.84rem}
   header nav a:first-child strong{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+  /* Phone: one line only. The last link (Privacy) stays in every footer. */
+  header nav a{white-space:nowrap}
+  header nav a:last-child{display:none}
+}
+@media (max-width:23rem){
+  header nav{gap:.7rem;font-size:.78rem}
+  header nav a:first-child::before{width:1.5rem;height:1.5rem}
 }
 
 /* Footer */
