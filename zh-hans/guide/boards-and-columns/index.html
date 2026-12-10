@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>看板和列：添加、重命名、移动 | KanKan 指南</title>
+<meta name="description" content="在 KanKan 中重命名看板，添加、重命名、移动或删除列。了解“Done”列的作用，以及如何在看板之间切换。">
+<link rel="canonical" href="https://getkankan.com/zh-hans/guide/boards-and-columns/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/boards-and-columns/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/boards-and-columns/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/boards-and-columns/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/boards-and-columns/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/boards-and-columns/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/boards-and-columns/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/boards-and-columns/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/boards-and-columns/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/boards-and-columns/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/boards-and-columns/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/boards-and-columns/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/boards-and-columns/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/zh-hans/guide/boards-and-columns/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="看板和列">
+<meta property="og:description" content="在 KanKan 中重命名看板，添加、重命名、移动或删除列。了解“Done”列的作用，以及如何在看板之间切换。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="看板和列">
+<meta name="twitter:description" content="在 KanKan 中重命名看板，添加、重命名、移动或删除列。了解“Done”列的作用，以及如何在看板之间切换。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/zh-hans/guide/boards-and-columns/#article",
+      "headline": "看板和列",
+      "description": "在 KanKan 中重命名看板，添加、重命名、移动或删除列。了解“Done”列的作用，以及如何在看板之间切换。",
+      "url": "https://getkankan.com/zh-hans/guide/boards-and-columns/",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://getkankan.com/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "指南",
+          "item": "https://getkankan.com/zh-hans/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "看板和列",
+          "item": "https://getkankan.com/zh-hans/guide/boards-and-columns/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="wrap">
+<header><nav aria-label="主导航"><a href="/zh-hans/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/zh-hans/guide/">指南</a> <a href="/zh-hans/support.html">支持</a> <a href="/contact.html" hreflang="en">报告问题</a> <a href="/privacy.html" hreflang="en">隐私</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="面包屑导航"><ol><li><a href="/zh-hans/">首页</a></li><li><a href="/zh-hans/guide/">指南</a></li><li><a href="/zh-hans/guide/boards-and-columns/" aria-current="page">看板和列</a></li></ol></nav>
+<article class="guide">
+<h1>看板和列</h1>
+<p class="lead">看板把你的卡片放在各个列中。本页说明如何更改你的看板及其列。</p>
+<p class="meta qa-updated">适用于 KanKan 1.1.1。最后更新：<time datetime="2026-12-10">2026 年 12 月 10 日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">本页内容</p><ul><li><a href="#about-boards">关于看板</a></li><li><a href="#rename-board">重命名主看板</a></li><li><a href="#move-between-boards">在看板之间切换</a></li><li><a href="#add-column">添加列</a></li><li><a href="#column-menu">打开列菜单</a></li><li><a href="#rename-column">重命名列</a></li><li><a href="#move-column">移动列</a></li><li><a href="#done-column">把某列设为“Done”列</a></li><li><a href="#delete-column">删除列</a></li><li><a href="#related">相关内容</a></li></ul></nav>
+<h2 id="about-boards">关于看板</h2>
+<p>KanKan 有一个主看板。在你重命名之前，它的名称是“My Board”。</p>
+<p>卡片也可以包含自己的看板，即内部看板。内部看板与其卡片同名。请参阅<a href="/zh-hans/guide/board-inside-a-card/">卡片里的看板</a>。</p>
+<p>在看板上，你可以看到 <strong>Focus</strong> 按钮、<strong>+</strong> 按钮和 <strong>More</strong> 菜单。主看板上还有带太阳符号的 <strong>Today</strong> 按钮。</p>
+<h3 class="platform">在 iPhone 上</h3>
+<p>你会看到两列，以及下一列的一部分。左右滚动可以查看其他列。</p>
+<h3 class="platform">在 Mac 上</h3>
+<p>所有列宽度相同，合起来填满整个窗口。如果窗口不够宽，请左右滚动。</p>
+<h2 id="rename-board">重命名主看板</h2>
+<ol class="steps"><li>打开主看板。</li><li>打开 <strong>More</strong> 菜单。</li><li>选择 <strong>Rename Board</strong>。</li><li>输入新名称。</li><li>选择 <strong>Rename</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>新名称显示在看板顶部。</p>
+<p class="note"><strong>注意：</strong>要重命名内部看板，请重命名它的卡片。</p>
+<h2 id="move-between-boards">在看板之间切换</h2>
+<p>打开内部看板后，使用顶部的返回按钮回到上一级。</p>
+<p>在位于主看板下两级或更深的看板上，标题下方会显示一条路径，例如“My Board › 搬家 › 打包”。选择路径中的某个名称，即可打开那个看板。</p>
+<h2 id="add-column">添加列</h2>
+<ol class="steps"><li>打开 <strong>More</strong> 菜单。</li><li>选择 <strong>Add Column</strong>。</li><li>输入列的名称。</li><li>选择 <strong>Add</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>新列位于看板最右端，在“Done”列之后。要移动它，请参阅<a href="#move-column">移动列</a>。</p>
+<h2 id="column-menu">打开列菜单</h2>
+<p>每一列都有一个包含列操作的菜单。</p>
+<ol class="steps"><li>选择列标题中的 <strong>⋯</strong> 按钮。</li></ol>
+<h3 class="platform">在 iPhone 上</h3>
+<p>你也可以按住列标题。</p>
+<h3 class="platform">在 Mac 上</h3>
+<p>你也可以右键点按列标题。</p>
+<p class="result"><strong>结果：</strong>菜单包含 <strong>Rename</strong>、<strong>Move Left</strong>、<strong>Move Right</strong>、<strong>Make Done Column</strong> 和 <strong>Delete Column</strong>。</p>
+<h2 id="rename-column">重命名列</h2>
+<ol class="steps"><li>打开<a href="/zh-hans/guide/boards-and-columns/#column-menu">列菜单</a>。</li><li>选择 <strong>Rename</strong>。</li><li>输入新名称。</li><li>选择 <strong>Rename</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>列使用新名称。如果你重命名“Done”列，它仍然是“Done”列。</p>
+<h2 id="move-column">移动列</h2>
+<ol class="steps"><li>打开<a href="/zh-hans/guide/boards-and-columns/#column-menu">列菜单</a>。</li><li>选择 <strong>Move Left</strong> 或 <strong>Move Right</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>该列移动一个位置。</p>
+<p class="note"><strong>注意：</strong>你不能拖动列。请使用 <strong>Move Left</strong> 和 <strong>Move Right</strong>。</p>
+<h2 id="done-column">把某列设为“Done”列</h2>
+<p>每个看板都有一个“Done”列。它的名称旁边会显示一个绿色对勾。位于“Done”列中的卡片表示已完成。</p>
+<ol class="steps"><li>打开你想使用的那一列的菜单。</li><li>选择 <strong>Make Done Column</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>这一列现在是“Done”列。卡片不会移动。</p>
+<p class="note"><strong>注意：</strong>在内部看板上，此操作可能会更改项目卡片（包含该内部看板的卡片）的状态。</p>
+<h2 id="delete-column">删除列</h2>
+<p class="before"><strong>开始之前：</strong>一个看板至少要有两列。你不能删除“Done”列。</p>
+<ol class="steps"><li>打开<a href="/zh-hans/guide/boards-and-columns/#column-menu">列菜单</a>。</li><li>选择 <strong>Delete Column</strong>。</li><li>选择消息中的一个按钮。下表说明每个按钮的作用。</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">情况</th><th scope="col">结果</th></tr></thead><tbody><tr><td>该列是“Done”列。</td><td>KanKan 显示“Can't Do That”和“This is the Done column. Make another column the Done column first, then delete this one.”</td></tr><tr><td>看板只有两列。</td><td>KanKan 显示“Can't Do That”和“A board needs at least two columns: the Done column and one other.”</td></tr><tr><td>该列是空的。</td><td>选择 <strong>Delete Column</strong> 进行确认。KanKan 会删除该列。</td></tr><tr><td>该列中有卡片，你选择 <strong>Move Cards to</strong> 和一个列名。</td><td>卡片会移到那一列。每张卡片的活动日志中都会添加一行“Moved:”。KanKan 会删除该列。</td></tr><tr><td>该列中有卡片，你选择带有卡片数量的 <strong>Delete</strong>，例如 <strong>Delete 3 Cards</strong>。</td><td>KanKan 会永久删除该列及其卡片。</td></tr><tr><td>该列中的某张卡片包含一个有卡片的内部看板。</td><td>选择 <strong>Delete</strong> 后，KanKan 会询问“Delete Nested Work?”。选择 <strong>Delete All</strong> 或 <strong>Cancel</strong>。</td></tr></tbody></table></div>
+<p class="note caution"><strong>警告：</strong>要保留卡片，请选择 <strong>Move Cards to</strong>。当你删除一个带有卡片的列时，KanKan 会永久删除这些卡片以及其中的所有内容。</p>
+<h2 id="related">相关内容</h2>
+<ul><li><a href="/questions/what-are-boards-cards-and-columns/" hreflang="en">KanKan 中的看板、卡片和列是什么？（EN）</a></li><li><a href="/questions/kanban-board-inside-a-card/" hreflang="en">一张卡片里可以有自己的看板吗？（EN）</a></li><li><a href="/zh-hans/guide/cards/">指南：卡片</a></li><li><a href="/zh-hans/guide/board-inside-a-card/">指南：卡片里的看板</a></li></ul>
+<nav class="guide-pager" aria-label="上一节和下一节"><a class="prev" href="/zh-hans/guide/get-started/" rel="prev"><span>上一节</span>入门</a><a class="next" href="/zh-hans/guide/cards/" rel="next"><span>下一节</span>卡片</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/zh-hans/guide/">KanKan 指南</a>：所有章节</p><ol><li><a href="/zh-hans/guide/get-started/">入门</a></li><li><a href="/zh-hans/guide/boards-and-columns/" aria-current="page">看板和列</a></li><li><a href="/zh-hans/guide/cards/">卡片</a></li><li><a href="/zh-hans/guide/inside-a-card/">卡片内部</a></li><li><a href="/zh-hans/guide/board-inside-a-card/">卡片里的看板</a></li><li><a href="/zh-hans/guide/due-dates-and-reminders/">截止日期和提醒</a></li><li><a href="/zh-hans/guide/tags-and-filter/">标签和按标签筛选</a></li><li><a href="/zh-hans/guide/archive-and-restore/">归档和恢复</a></li><li><a href="/zh-hans/guide/sync-and-backup/">iCloud 同步和备份</a></li><li><a href="/zh-hans/guide/free-limit-and-unlimited/">免费额度和 KanKan Unlimited</a></li><li><a href="/zh-hans/guide/siri-and-shortcuts/">Siri 和快捷指令</a></li><li><a href="/zh-hans/guide/mac/">Mac 版 KanKan</a></li><li><a href="/zh-hans/guide/settings/">设置</a></li><li><a href="/zh-hans/guide/fix-a-problem/">解决问题</a></li><li><a href="/zh-hans/guide/ai-agent-access-mac/">Mac 上的 AI 智能体访问（可选）</a></li></ol></nav>
+<p class="meta">KanKan 是一款适用于 iPhone 和 Mac 的个人项目管理工具。<a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">在 App Store 下载</a>。还有其他问题？请阅读<a href="/questions/" hreflang="en">问答（EN）</a>或<a href="/zh-hans/support.html">支持</a>页面，或发送邮件至 <a href="mailto:support@getkankan.com">support@getkankan.com</a>。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">隐私政策（EN）</a><a href="/zh-hans/support.html">支持</a><a href="/contact.html" hreflang="en">报告问题（EN）</a><a href="/mentions-legales.html" hreflang="en">法律声明（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="语言"><a href="/guide/boards-and-columns/" hreflang="en" lang="en">English</a><a href="/de/guide/boards-and-columns/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/boards-and-columns/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/boards-and-columns/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/boards-and-columns/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/boards-and-columns/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/boards-and-columns/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/boards-and-columns/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/boards-and-columns/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/boards-and-columns/" hreflang="ko" lang="ko">한국어</a><a aria-current="page" href="/zh-hans/guide/boards-and-columns/" lang="zh-Hans">简体中文</a></nav><p>KanKan 由 DECEMBER CAPITAL 发布。&copy; 2026 DECEMBER CAPITAL。</p></footer>
+</div>
+</body>
+</html>

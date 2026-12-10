@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>カードの中のカンバンボード | KanKanガイド</title>
+<meta name="description" content="大きなプロジェクトのカードに専用のボードを持たせます。プロジェクトカードのステータスが決まるしくみと、ボードの開き方、使い方、外し方を説明します。">
+<link rel="canonical" href="https://getkankan.com/ja/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/board-inside-a-card/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ja/guide/board-inside-a-card/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="カードの中のボード">
+<meta property="og:description" content="大きなプロジェクトのカードに専用のボードを持たせます。プロジェクトカードのステータスが決まるしくみと、ボードの開き方、使い方、外し方を説明します。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="カードの中のボード">
+<meta name="twitter:description" content="大きなプロジェクトのカードに専用のボードを持たせます。プロジェクトカードのステータスが決まるしくみと、ボードの開き方、使い方、外し方を説明します。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ja/guide/board-inside-a-card/#article",
+      "headline": "カードの中のボード",
+      "description": "大きなプロジェクトのカードに専用のボードを持たせます。プロジェクトカードのステータスが決まるしくみと、ボードの開き方、使い方、外し方を説明します。",
+      "url": "https://getkankan.com/ja/guide/board-inside-a-card/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://getkankan.com/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://getkankan.com/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "カードの中のボード",
+          "item": "https://getkankan.com/ja/guide/board-inside-a-card/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<div class="wrap">
+<header><nav aria-label="メイン"><a href="/ja/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ja/guide/">ガイド</a> <a href="/ja/support.html">サポート</a> <a href="/contact.html" hreflang="en">問題を報告</a> <a href="/privacy.html" hreflang="en">プライバシー</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/guide/">ガイド</a></li><li><a href="/ja/guide/board-inside-a-card/" aria-current="page">カードの中のボード</a></li></ol></nav>
+<article class="guide">
+<h1>カードの中のボード</h1>
+<p class="lead">大きなプロジェクトには、専用のボード（中のボード）を持たせることができます。中のボードがあるカードを、プロジェクトカードと呼びます。中のボードのカードは、あなたが移動します。プロジェクトカードは、KanKanが移動します。</p>
+<p class="meta qa-updated">KanKan 1.1.1対応。最終更新：<time datetime="2026-12-10">2026年12月10日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#status">KanKanがプロジェクトカードのステータスを決めるしくみ</a></li><li><a href="#add-board">カードにボードを追加する</a></li><li><a href="#use-board">中のボードでカードを追加・移動する</a></li><li><a href="#open-full-board">ボード全体を開く</a></li><li><a href="#go-back">上のボードに戻る</a></li><li><a href="#promote">チェックリストの項目をカードにする</a></li><li><a href="#move-to-done">未完了の作業があるプロジェクトカードを「Done」列に移動する</a></li><li><a href="#reopen">完了したプロジェクトカードを再開する</a></li><li><a href="#rename-board">中のボードの名前を変更する</a></li><li><a href="#remove-board">カードからボードを外す</a></li><li><a href="#related">関連情報</a></li></ul></nav>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/sub-board-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/sub-board.png" width="1320" height="2868" loading="lazy" decoding="async" alt="カード「Plan the garden」。ステータスは「Doing」で、カードのボードによって決まっています。その下に、カード専用のボード（4件中2件完了）があります：「To Do」列に「Plant tomatoes」、「Doing」列に「Build raised beds」（期限Nov 21, 2026、チェックリスト4件中2件）、右端から「Done」列が始まっています。ボードの下には「Add Due Date」と、タグ「home」と「home/garden」があります。"></picture></figure>
+<h2 id="status">KanKanがプロジェクトカードのステータスを決めるしくみ</h2>
+<p>プロジェクトカードには、中のボードの進み具合が表示されます。たとえば「2 / 4」です。</p>
+<p>例：カード「家を塗装する」が「My Board」の「To Do」列にあります。このカードに中のボードを追加し、カード「ペンキを買う」と「キッチンを塗装する」を入れます。これで「家を塗装する」はプロジェクトカードになります。</p>
+<p>KanKanは次のルールに従います。</p>
+<ol><li>中のボードにカードがある間は、KanKanが「家を塗装する」のステータスを決めます。その<strong>Status</strong>の行には「Set by its board.」と表示されます。</li><li>空の中のボードでは、ステータスは変わりません。</li><li>あなたが「ペンキを買う」を、中のボードの「To Do」列から「Doing」列に移動します。KanKanは「家を塗装する」を「My Board」の「Doing」列に移動します。</li><li>あなたが両方のカードを中のボードの「Done」列に移動します。KanKanは「家を塗装する」を「My Board」の「Done」列に移動します。</li><li>中のボードでアーカイブしたカードは数に含まれません。</li><li>「家を塗装する」を手動で「Done」列から出すことはできません。KanKanは「Can't Do That」と「Reopen a card on its board to reopen this card.」を表示します。</li><li>「家を塗装する」を再開するには、中のボードのカードを1枚、その「Done」列から出します。KanKanは「家を塗装する」を「Doing」列に移動します。</li><li>「家を塗装する」自体を、もっと大きなプロジェクトカード（たとえば「家をリフォームする」）の中のボードに置くこともできます。「家を塗装する」がそのボードで最後の未完了のカードとして「Done」列に移ると、KanKanは「家をリフォームする」も「Done」列に移動します。</li><li>「ペンキを買う」が未完了のまま「家を塗装する」を「Done」列に移動すると、KanKanは先に確認します。<a href="#move-to-done">未完了の作業があるプロジェクトカードを「Done」列に移動する</a>をご覧ください。</li><li>KanKanがプロジェクトカードを移動したときは、アクティビティログに行は追加されません。</li></ol>
+<p>これらのルールでの「最初の列」とは、「Done」列ではない最初の列のことです。中のボードのカードがその最初の列から出ると、プロジェクトカードは「Doing」列に移動します。</p>
+<h2 id="add-board">カードにボードを追加する</h2>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Board</strong>セクションで、<strong>Add Board</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>カードに、「To Do」列、「Doing」列、「Done」列の3つの列がある中のボードができます。カードは元の列に残ります。中のボードは、カードの中に小さく表示されます。</p>
+<p>カードの中では、中のボードの各列に表示されるカードは、iPhoneでは3枚まで、Macでは5枚までです。列のカードをすべて見るには、その下にある「more」の行を選択します。</p>
+<p class="note"><strong>注：</strong>空の中のボードを全画面で開くと、「Nothing here yet」と<strong>Add Your First Card</strong>ボタンが表示されます。</p>
+<h2 id="use-board">中のボードでカードを追加・移動する</h2>
+<p>カードの中で、中のボードのカードを追加、ドラッグ、開くことができます。カードメニューもそこで使えます。メインボードと同じ手順で操作してください。<a href="/ja/guide/cards/">カード</a>をご覧ください。</p>
+<p class="note"><strong>注：</strong>中のボードのカードも、1枚ずつ無料の上限の数に含まれます。</p>
+<h2 id="open-full-board">ボード全体を開く</h2>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Board</strong>のヘッダーで、拡大ボタン（<strong>Open Full Board</strong>）を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>中のボードが画面いっぱいに表示されます。そのタイトルはカードのタイトルです。</p>
+<p><strong>Board</strong>のヘッダーには<strong>⋯</strong>ボタンもあります。これを選択すると<strong>Board Actions</strong>メニューが開き、そこにも<strong>Open Full Board</strong>があります。</p>
+<p>Macでは、<kbd>⌘⇧Return</kbd>（Command-Shift-Return）を押すこともできます。</p>
+<h2 id="go-back">上のボードに戻る</h2>
+<ol class="steps"><li>ボード上部の戻るボタンを使います。</li></ol>
+<p>2階層以上下のボードでは、タイトルの下にパスが表示されます。パスの中の名前を選択すると、そのボードが開きます。</p>
+<h2 id="promote">チェックリストの項目をカードにする</h2>
+<p>チェックリストの項目が大きい場合は、その項目を中のボードのカードにします。</p>
+<ol class="steps"><li>カードを開きます。</li><li>チェックリストの項目の右にある<strong>⋯</strong>ボタンを選択します。</li><li><strong>Promote to Card…</strong>を選択します。</li><li>カードにまだ中のボードがない場合は、<strong>Create Board &amp; Move</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>項目はカードになり、「Done」列ではない最初の列のいちばん下に入ります。新しいカードには、項目のテキスト、期限、リマインダーが引き継がれます。項目はチェックリストからなくなります。プロジェクトカードが「Done」列にあった場合、KanKanはそのカードを再開します。</p>
+<p class="note"><strong>注：</strong>新しいカードは無料の上限の数に含まれます。</p>
+<h2 id="move-to-done">未完了の作業があるプロジェクトカードを「Done」列に移動する</h2>
+<p>中のボードに未完了のカードがあるのにプロジェクトカードを「Done」列に移動すると、KanKanは先に確認します。メッセージは「This Card Has Open Work」です。たとえば次のように表示されます。</p>
+<blockquote class="ui-msg"><p>“Plan the garden” has 2 open cards on its board. Complete them, archive the card instead, or move it to Done as-is.</p></blockquote>
+<p>次のいずれかを選択します。</p>
+<ul><li><strong>Complete Open Items</strong>：中のボードの未完了のカードを、すべての階層ですべて完了にします。</li><li><strong>Archive Instead</strong>：プロジェクトカードをアーカイブします。</li><li><strong>Move to Done Anyway</strong>：カードを「Done」列に移動します。中のボードのカードは未完了のまま残ります。「Status」の行には「Marked done manually — its board still has open work.」と表示されます。</li><li><strong>Cancel</strong>：何も変更しません。</li></ul>
+<h2 id="reopen">完了したプロジェクトカードを再開する</h2>
+<ol class="steps"><li>プロジェクトカードのボード全体を開きます。</li><li>そのボードのカードを1枚、「Done」列から出します。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanはプロジェクトカードを「Doing」列に移動します。</p>
+<h2 id="rename-board">中のボードの名前を変更する</h2>
+<p>中のボードの名前は、そのカードのタイトルと同じです。中のボードの名前を変更するには、カードの名前を変更します。</p>
+<h2 id="remove-board">カードからボードを外す</h2>
+<p>中のボードが必要なくなったら、外します。カードは残ります。</p>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Board</strong>のヘッダーで、<strong>⋯</strong>ボタンを選択します。</li><li><strong>Remove Board…</strong>を選択します。</li><li>メッセージのボタンを1つ選択します。それぞれのボタンの動作は、下の表のとおりです。</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">状況</th><th scope="col">結果</th></tr></thead><tbody><tr><td>中のボードが空で、<strong>Remove</strong>を選択した。</td><td>KanKanは中のボードとその列を外します。カードは元の列に残ります。</td></tr><tr><td>中のボードにカードがあり、カードの枚数がついた<strong>Move</strong>（たとえば<strong>Move 4 Cards to My Board</strong>）を選択した。</td><td>カードは、プロジェクトカードがあるボードに移動します。KanKanは移動したカードの枚数を知らせます。カードには中のボードがなくなります。</td></tr><tr><td>中のボードにカードがあり、カードの枚数がついた<strong>Delete Board</strong>（たとえば<strong>Delete Board and 4 Cards</strong>）を選択した。</td><td>KanKanは中のボードとそのカードを完全に削除します。カードには中のボードがなくなります。</td></tr><tr><td><strong>Cancel</strong>を選択した。</td><td>何も変わりません。</td></tr></tbody></table></div>
+<p>カードが移動するとき、「Done」列のカードは「Done」列に入ります。同じ名前の列にあるカードは、その列に入ります。ほかのカードはすべて、「Done」列ではない最初の列に入ります。</p>
+<p class="note caution"><strong>注意：</strong>カードを残すには、<strong>Move</strong>を選択してください。削除は取り消せません。移動したカードを中のボードに戻すことはできません。</p>
+<p>ボード全体を開いたときの<strong>More</strong>メニューで<strong>Remove Board…</strong>を選択することもできます。Macでは、メニューバーの<strong>Card › Remove Board…</strong>も使えます。</p>
+<h2 id="related">関連情報</h2>
+<ul><li><a href="/questions/kanban-board-inside-a-card/" hreflang="en">カードの中に専用のボードを持たせられますか？（EN）</a></li><li><a href="/questions/how-to-break-a-big-project-into-steps/" hreflang="en">大きなプロジェクトを手順に分けるには？（EN）</a></li><li><a href="/ja/guide/inside-a-card/">ガイド：カードの中身</a></li><li><a href="/ja/guide/archive-and-restore/">ガイド：アーカイブと復元</a></li></ul>
+<nav class="guide-pager" aria-label="前後のセクション"><a class="prev" href="/ja/guide/inside-a-card/" rel="prev"><span>前へ</span>カードの中身</a><a class="next" href="/ja/guide/due-dates-and-reminders/" rel="next"><span>次へ</span>期限とリマインダー</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ja/guide/">KanKanガイド</a>：すべてのセクション</p><ol><li><a href="/ja/guide/get-started/">はじめに</a></li><li><a href="/ja/guide/boards-and-columns/">ボードと列</a></li><li><a href="/ja/guide/cards/">カード</a></li><li><a href="/ja/guide/inside-a-card/">カードの中身</a></li><li><a href="/ja/guide/board-inside-a-card/" aria-current="page">カードの中のボード</a></li><li><a href="/ja/guide/due-dates-and-reminders/">期限とリマインダー</a></li><li><a href="/ja/guide/tags-and-filter/">タグとタグによる絞り込み</a></li><li><a href="/ja/guide/archive-and-restore/">アーカイブと復元</a></li><li><a href="/ja/guide/sync-and-backup/">iCloud同期とバックアップ</a></li><li><a href="/ja/guide/free-limit-and-unlimited/">無料の上限とKanKan Unlimited</a></li><li><a href="/ja/guide/siri-and-shortcuts/">Siriとショートカット</a></li><li><a href="/ja/guide/mac/">Mac版KanKan</a></li><li><a href="/ja/guide/settings/">設定</a></li><li><a href="/ja/guide/fix-a-problem/">問題を解決する</a></li><li><a href="/ja/guide/ai-agent-access-mac/">MacのAIエージェントアクセス（オプション）</a></li></ol></nav>
+<p class="meta">KanKanは、iPhoneとMacで使える個人向けのプロジェクト管理アプリです。<a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">App Storeからダウンロード</a>できます。ほかに質問がある場合は、<a href="/questions/" hreflang="en">よくある質問（EN）</a>または<a href="/ja/support.html">サポート</a>をご覧ください。<a href="mailto:support@getkankan.com">support@getkankan.com</a>までメールでお問い合わせいただくこともできます。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">プライバシーポリシー（EN）</a><a href="/ja/support.html">サポート</a><a href="/contact.html" hreflang="en">問題を報告（EN）</a><a href="/mentions-legales.html" hreflang="en">法的情報（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="言語"><a href="/guide/board-inside-a-card/" hreflang="en" lang="en">English</a><a href="/de/guide/board-inside-a-card/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/board-inside-a-card/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/board-inside-a-card/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/board-inside-a-card/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/board-inside-a-card/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/board-inside-a-card/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/board-inside-a-card/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a aria-current="page" href="/ja/guide/board-inside-a-card/" lang="ja">日本語</a><a href="/ko/guide/board-inside-a-card/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/board-inside-a-card/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKanはDECEMBER CAPITALが提供しています。&copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Accès agent IA facultatif sur Mac | Guide KanKan</title>
+<meta name="description" content="Facultatif, sur Mac uniquement&nbsp;: donnez à un assistant IA sur votre Mac l’accès à vos tableaux avec un jeton. Choisissez ce qu’il peut faire, révoquez-le.">
+<link rel="canonical" href="https://getkankan.com/fr/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/ai-agent-access-mac/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/ai-agent-access-mac/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/fr/guide/ai-agent-access-mac/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Accès agent IA sur Mac (facultatif)">
+<meta property="og:description" content="Facultatif, sur Mac uniquement&nbsp;: donnez à un assistant IA sur votre Mac l’accès à vos tableaux avec un jeton. Choisissez ce qu’il peut faire, révoquez-le.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’icône de l’app KanKan, le titre en anglais &ldquo;Pick up exactly where you left off.&rdquo; (Reprenez exactement là où vous en étiez.) et la ligne&nbsp;: Personal project manager for iPhone and Mac.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="Accès agent IA sur Mac (facultatif)">
+<meta name="twitter:description" content="Facultatif, sur Mac uniquement&nbsp;: donnez à un assistant IA sur votre Mac l’accès à vos tableaux avec un jeton. Choisissez ce qu’il peut faire, révoquez-le.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="L’icône de l’app KanKan, le titre en anglais &ldquo;Pick up exactly where you left off.&rdquo; (Reprenez exactement là où vous en étiez.) et la ligne&nbsp;: Personal project manager for iPhone and Mac.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/fr/guide/ai-agent-access-mac/#article",
+      "headline": "Accès agent IA sur Mac (facultatif)",
+      "description": "Facultatif, sur Mac uniquement : donnez à un assistant IA sur votre Mac l’accès à vos tableaux avec un jeton. Choisissez ce qu’il peut faire, révoquez-le.",
+      "url": "https://getkankan.com/fr/guide/ai-agent-access-mac/",
+      "inLanguage": "fr",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://getkankan.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guide",
+          "item": "https://getkankan.com/fr/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Accès agent IA sur Mac (facultatif)",
+          "item": "https://getkankan.com/fr/guide/ai-agent-access-mac/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="wrap">
+<header><nav aria-label="Navigation principale"><a href="/fr/"><strong>KanKan</strong></a> <a href="/fr/guide/">Guide</a> <a href="/fr/support.html">Assistance</a> <a href="/contact.html" hreflang="en">Signaler un problème</a> <a href="/privacy.html" hreflang="en">Confidentialité</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="/fr/">Accueil</a></li><li><a href="/fr/guide/">Guide</a></li><li><a href="/fr/guide/ai-agent-access-mac/" aria-current="page">Accès agent IA sur Mac (facultatif)</a></li></ol></nav>
+<article class="guide">
+<h1>Accès agent IA sur Mac (facultatif)</h1>
+<p class="lead">KanKan fonctionne sans aucune IA. Si vous le souhaitez, vous pouvez donner à un assistant IA sur votre Mac l’accès à vos tableaux. Vous donnez cet accès dans «&nbsp;Settings&nbsp;» de KanKan, sur le Mac.</p>
+<p class="meta qa-updated">Pour KanKan 1.1.1. Dernière mise à jour&nbsp;: <time datetime="2026-12-10">10 décembre 2026</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">Sur cette page</p><ul><li><a href="#words">Les termes de cette page</a></li><li><a href="#about">À propos de l’accès agent</a></li><li><a href="#create-token">Donner l’accès à un assistant</a></li><li><a href="#scope">Choisir ce que l’assistant peut faire</a></li><li><a href="#ask-first">Obliger l’assistant à vous demander d’abord</a></li><li><a href="#revoke">Retirer l’accès</a></li><li><a href="#check-activity">Voir ce qu’un assistant a fait</a></li><li><a href="#export-audit">Exporter et vider le journal d’audit des agents</a></li><li><a href="#related">Voir aussi</a></li></ul></nav>
+<h2 id="words">Les termes de cette page</h2>
+<ul><li><strong>Assistant IA</strong>&nbsp;: une app d’IA sur votre Mac qui peut travailler avec vos tableaux.</li><li><strong>Client MCP</strong>&nbsp;: une app d’IA sur votre Mac qui peut se connecter à d’autres apps, comme KanKan. MCP est le nom de la méthode de connexion.</li><li><strong>Jeton</strong>&nbsp;: un code secret que KanKan crée pour un seul assistant. Traitez-le comme un mot de passe.</li><li><strong>Endpoint</strong>&nbsp;: l’adresse sur votre Mac où l’assistant se connecte à KanKan. KanKan l’affiche dans la ligne <strong>Endpoint</strong>.</li><li><strong>Scope</strong>&nbsp;: ce qu’un jeton permet à l’assistant de faire. Le scope est <strong>Read-only</strong> (lecture seule) ou <strong>Read &amp; write</strong> (lecture et écriture).</li><li><strong>Journal d’audit des agents</strong>&nbsp;: l’historique que KanKan tient des actions des assistants. Dans «&nbsp;Settings&nbsp;», la ligne <strong>Evidence log</strong> indique à quel point ce journal est plein. Le bouton <strong>Export &amp; Clear Agent Audit Log…</strong> enregistre ce journal dans un fichier. Cette page l’appelle le journal d’audit des agents.</li></ul>
+<h2 id="about">À propos de l’accès agent</h2>
+<ul><li>L’accès agent («&nbsp;Agent Access&nbsp;») est facultatif. Vous n’en avez pas besoin pour utiliser KanKan.</li><li>L’accès agent se trouve uniquement dans «&nbsp;Settings&nbsp;» de KanKan sur le Mac.</li><li>Un assistant n’a accès qu’avec un jeton que vous créez. Sans jeton, aucun accès.</li><li>L’assistant se connecte par un client MCP sur le même Mac.</li><li>KanKan doit être ouvert sur le Mac pendant que vous utilisez l’assistant.</li><li>Les modifications d’un assistant apparaissent dans le journal d’activité de la carte, avec le nom de l’assistant.</li></ul>
+<h2 id="create-token">Donner l’accès à un assistant</h2>
+<p class="before"><strong>Avant de commencer&nbsp;:</strong> Créez un jeton distinct pour chaque assistant.</p>
+<ol class="steps"><li>Sur votre Mac, ouvrez «&nbsp;Settings&nbsp;» dans KanKan.</li><li>Trouvez la section <strong>Agent Access</strong>, à la fin de «&nbsp;Settings&nbsp;».</li><li>Dans <strong>Name</strong>, saisissez un nom pour l’assistant.</li><li>Dans <strong>Scope</strong>, sélectionnez <strong>Read-only</strong> ou <strong>Read &amp; write</strong>.</li><li>Sélectionnez <strong>Create Access Token…</strong>.</li><li>Sélectionnez <strong>Copy</strong>. Vous ne voyez le jeton qu’une seule fois.</li><li>Sélectionnez <strong>Done</strong>.</li><li>Dans les réglages MCP de votre assistant, ajoutez l’<strong>Endpoint</strong> indiqué par KanKan.</li><li>Ajoutez le jeton au même endroit.</li></ol>
+<p class="result"><strong>Résultat&nbsp;:</strong> Le jeton apparaît dans la liste avec son nom et son scope. Pour plus de détails, ouvrez <strong>How to connect</strong> dans la même section.</p>
+<h2 id="scope">Choisir ce que l’assistant peut faire</h2>
+<ul><li><strong>Read-only</strong>&nbsp;: l’assistant peut lire vos tableaux. Il ne peut pas les modifier.</li><li><strong>Read &amp; write</strong>&nbsp;: l’assistant peut aussi modifier vos tableaux. Par exemple, il peut ajouter des cartes, les modifier et définir des échéances.</li></ul>
+<h2 id="ask-first">Obliger l’assistant à vous demander d’abord</h2>
+<p>Chaque jeton <strong>Read &amp; write</strong> a l’interrupteur <strong>Ask before risky actions</strong>. Il est activé par défaut. Quand il est activé, l’assistant doit vous demander dans le chat avant ces actions&nbsp;:</p>
+<ul><li>supprimer définitivement une carte, une colonne, un tableau, un tag ou un élément de checklist,</li><li>choisir la colonne «&nbsp;Done&nbsp;» d’un tableau,</li><li>terminer les éléments ouverts, quand cela modifie plus de 10 cartes.</li></ul>
+<p>L’assistant n’a pas à vous demander avant d’archiver une carte. Pour désactiver ou activer l’interrupteur, sélectionnez-le.</p>
+<h2 id="revoke">Retirer l’accès</h2>
+<ol class="steps"><li>Sur votre Mac, ouvrez «&nbsp;Settings&nbsp;» dans KanKan.</li><li>Dans <strong>Agent Access</strong>, trouvez le jeton.</li><li>Sélectionnez <strong>Revoke</strong>.</li></ol>
+<p class="result"><strong>Résultat&nbsp;:</strong> Le jeton affiche «&nbsp;Revoked&nbsp;». L’assistant ne peut plus l’utiliser.</p>
+<p class="note"><strong>Remarque&nbsp;:</strong> Vous ne pouvez pas annuler cette action. Pour redonner l’accès, créez un nouveau jeton.</p>
+<h2 id="check-activity">Voir ce qu’un assistant a fait</h2>
+<ul><li>Dans le journal d’activité d’une carte, les lignes d’un assistant commencent par le nom de l’assistant. Par exemple&nbsp;: «&nbsp;Mon assistant — Ticked: Commander le gâteau&nbsp;».</li><li>Dans <strong>Agent Access</strong>, la ligne <strong>Last rejected</strong> indique quand KanKan a refusé une requête pour la dernière fois, et pourquoi.</li><li>La ligne <strong>Evidence log</strong> indique à quel point le journal d’audit des agents est plein. Quand le journal est plein, KanKan refuse les actions destructrices des assistants.</li></ul>
+<h2 id="export-audit">Exporter et vider le journal d’audit des agents</h2>
+<ol class="steps"><li>Sur votre Mac, ouvrez «&nbsp;Settings&nbsp;» dans KanKan.</li><li>Dans <strong>Agent Access</strong>, sélectionnez <strong>Export &amp; Clear Agent Audit Log…</strong>.</li><li>Choisissez un dossier.</li><li>Enregistrez le fichier.</li></ol>
+<p class="result"><strong>Résultat&nbsp;:</strong> KanKan enregistre le journal d’audit des agents dans un fichier. KanKan vide ensuite le journal et vous indique combien d’entrées il a effacées.</p>
+<h2 id="related">Voir aussi</h2>
+<ul><li><a href="/questions/do-i-need-ai-to-use-kankan/" hreflang="en">Faut-il utiliser l’IA pour utiliser KanKan&nbsp;? (EN)</a></li><li><a href="/fr/guide/inside-a-card/#log-contents">Guide&nbsp;: Ce que contient le journal d’activité</a></li><li><a href="/fr/guide/settings/">Guide&nbsp;: Réglages (Settings)</a></li><li><a href="/fr/guide/mac/">Guide&nbsp;: KanKan sur Mac</a></li></ul>
+<nav class="guide-pager" aria-label="Sections précédente et suivante"><a class="prev" href="/fr/guide/fix-a-problem/" rel="prev"><span>Précédent</span>Résoudre un problème</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/fr/guide/">Guide KanKan</a>&nbsp;: toutes les sections</p><ol><li><a href="/fr/guide/get-started/">Premiers pas</a></li><li><a href="/fr/guide/boards-and-columns/">Tableaux et colonnes</a></li><li><a href="/fr/guide/cards/">Cartes</a></li><li><a href="/fr/guide/inside-a-card/">Dans une carte</a></li><li><a href="/fr/guide/board-inside-a-card/">Un tableau dans une carte</a></li><li><a href="/fr/guide/due-dates-and-reminders/">Échéances et rappels</a></li><li><a href="/fr/guide/tags-and-filter/">Tags et filtre par tag</a></li><li><a href="/fr/guide/archive-and-restore/">Archiver et restaurer</a></li><li><a href="/fr/guide/sync-and-backup/">Synchronisation iCloud et sauvegarde</a></li><li><a href="/fr/guide/free-limit-and-unlimited/">Limite gratuite et KanKan Unlimited</a></li><li><a href="/fr/guide/siri-and-shortcuts/">Siri et Raccourcis</a></li><li><a href="/fr/guide/mac/">KanKan sur Mac</a></li><li><a href="/fr/guide/settings/">Réglages (Settings)</a></li><li><a href="/fr/guide/fix-a-problem/">Résoudre un problème</a></li><li><a href="/fr/guide/ai-agent-access-mac/" aria-current="page">Accès agent IA sur Mac (facultatif)</a></li></ol></nav>
+<p class="meta">KanKan est un gestionnaire de projets personnel pour iPhone et Mac. <a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">Téléchargez-le sur l’App Store</a>. D’autres questions&nbsp;? Consultez <a href="/questions/" hreflang="en">Questions (EN)</a> ou l’<a href="/fr/support.html">Assistance</a>, ou écrivez à <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">Politique de confidentialité (EN)</a><a href="/fr/support.html">Assistance</a><a href="/contact.html" hreflang="en">Signaler un problème (EN)</a><a href="/mentions-legales.html" hreflang="en">Mentions légales (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="Langue"><a href="/guide/ai-agent-access-mac/" hreflang="en" lang="en">English</a><a href="/de/guide/ai-agent-access-mac/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/ai-agent-access-mac/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/ai-agent-access-mac/" hreflang="es-MX" lang="es-MX">Español (México)</a><a aria-current="page" href="/fr/guide/ai-agent-access-mac/" lang="fr">Français</a><a href="/it/guide/ai-agent-access-mac/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/ai-agent-access-mac/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/ai-agent-access-mac/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/ai-agent-access-mac/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/ai-agent-access-mac/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/ai-agent-access-mac/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan est publié par DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

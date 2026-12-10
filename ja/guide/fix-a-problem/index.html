@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>KanKanのトラブルシューティング | KanKanガイド</title>
+<meta name="description" content="KanKanのよくある問題の解決方法：リマインダーが届かない、カードが「Done」列に移らない、カードが見当たらない、同期、購入、保存エラー。">
+<link rel="canonical" href="https://getkankan.com/ja/guide/fix-a-problem/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/fix-a-problem/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/fix-a-problem/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/fix-a-problem/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/fix-a-problem/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/fix-a-problem/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/fix-a-problem/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/fix-a-problem/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/fix-a-problem/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/fix-a-problem/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/fix-a-problem/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/fix-a-problem/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/fix-a-problem/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ja/guide/fix-a-problem/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="問題を解決する">
+<meta property="og:description" content="KanKanのよくある問題の解決方法：リマインダーが届かない、カードが「Done」列に移らない、カードが見当たらない、同期、購入、保存エラー。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="問題を解決する">
+<meta name="twitter:description" content="KanKanのよくある問題の解決方法：リマインダーが届かない、カードが「Done」列に移らない、カードが見当たらない、同期、購入、保存エラー。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ja/guide/fix-a-problem/#article",
+      "headline": "問題を解決する",
+      "description": "KanKanのよくある問題の解決方法：リマインダーが届かない、カードが「Done」列に移らない、カードが見当たらない、同期、購入、保存エラー。",
+      "url": "https://getkankan.com/ja/guide/fix-a-problem/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://getkankan.com/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://getkankan.com/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "問題を解決する",
+          "item": "https://getkankan.com/ja/guide/fix-a-problem/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<div class="wrap">
+<header><nav aria-label="メイン"><a href="/ja/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ja/guide/">ガイド</a> <a href="/ja/support.html">サポート</a> <a href="/contact.html" hreflang="en">問題を報告</a> <a href="/privacy.html" hreflang="en">プライバシー</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/guide/">ガイド</a></li><li><a href="/ja/guide/fix-a-problem/" aria-current="page">問題を解決する</a></li></ol></nav>
+<article class="guide">
+<h1>問題を解決する</h1>
+<p class="lead">表示された問題やメッセージを探します。次に、その手順に従ってください。</p>
+<p class="meta qa-updated">KanKan 1.1.1対応。最終更新：<time datetime="2026-12-10">2026年12月10日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#no-reminders">iPhoneでリマインダーが届かない場合</a></li><li><a href="#no-reminders-mac">Macでリマインダーが届かない場合</a></li><li><a href="#open-work">カードが「Done」列に移動しない場合</a></li><li><a href="#cant-do-that">「Can't Do That」と表示された場合</a></li><li><a href="#missing-cards">ボードにカードが見当たらない場合</a></li><li><a href="#cant-add-card">カードを追加できない場合</a></li><li><a href="#read-only">カードやボードを変更できない場合</a></li><li><a href="#sync">同期が始まらない場合</a></li><li><a href="#save-error">KanKanが変更を保存できない場合</a></li><li><a href="#stopped">KanKanが予期せず終了した場合</a></li><li><a href="#cannot-open">KanKanがデータを開けない場合</a></li><li><a href="#purchase">購入や復元がうまくいかない場合</a></li><li><a href="#get-help">サポートに問い合わせる</a></li><li><a href="#related">関連情報</a></li></ul></nav>
+<h2 id="no-reminders">iPhoneでリマインダーが届かない場合</h2>
+<p>KanKanの通知がオフの場合、KanKanの「Settings」と期限の画面に次のメッセージが表示されます。</p>
+<blockquote class="ui-msg"><p>Notifications are off — due dates still work, but reminders won't fire.</p></blockquote>
+<ol class="steps"><li><strong>Turn On in Settings</strong>を選択します。</li><li>KanKanの通知をオンにします。</li></ol>
+<p>カードのリマインダーが届かない場合は、次の点を確認してください。</p>
+<ul><li>「Done」列のカード、チェック済みの項目、アーカイブしたカードは、リマインダーを送りません。</li><li>カスタムのリマインダーのリストが空の期限は、リマインダーを送りません。</li></ul>
+<h2 id="no-reminders-mac">Macでリマインダーが届かない場合</h2>
+<p>これはKanKanの仕様です。Macからは、リマインダーも毎日のサマリーも送られません。期限と「Today」ウインドウは表示されます。リマインダーを送るのはiPhoneアプリだけです。</p>
+<h2 id="open-work">カードが「Done」列に移動しない場合</h2>
+<p>カードに中のボード（カードの中のボード）があり、そこに未完了のカードがある場合、KanKanは「This Card Has Open Work」と表示します。</p>
+<ol class="steps"><li><strong>Complete Open Items</strong>、<strong>Archive Instead</strong>、または<strong>Move to Done Anyway</strong>を選択します。</li></ol>
+<p>各ボタンの動作は、<a href="/ja/guide/board-inside-a-card/#move-to-done">未完了の作業があるプロジェクトカードを「Done」列に移動する</a>をご覧ください。</p>
+<h2 id="cant-do-that">「Can't Do That」と表示された場合</h2>
+<div class="guide-table"><table><thead><tr><th scope="col">メッセージ</th><th scope="col">対処方法</th></tr></thead><tbody><tr><td>「Reopen a card on its board to reopen this card.」</td><td>このカードの中のボードで、カードを1枚「Done」列から出します。</td></tr><tr><td>「This is the Done column. Make another column the Done column first, then delete this one.」</td><td>別の列で<strong>Make Done Column</strong>を選択します。<a href="/ja/guide/boards-and-columns/#done-column">列を「Done」列にする</a>をご覧ください。</td></tr><tr><td>「A board needs at least two columns: the Done column and one other.」</td><td>先に列を追加するか、この列を削除しないでください。</td></tr></tbody></table></div>
+<h2 id="missing-cards">ボードにカードが見当たらない場合</h2>
+<ol class="steps"><li>ヘッダーの下にあるFocusラベルを探します。たとえば「Focus: 家」です。</li><li>ラベルがある場合は、ラベルの<strong>×</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>ボードにすべてのカードがまた表示されます。</p>
+<p>それでもカードが見当たらない場合は、ボードの<strong>Archived</strong>リストを確認してください。カードの中のボードも確認してください。</p>
+<h2 id="cant-add-card">カードを追加できない場合</h2>
+<div class="guide-table"><table><thead><tr><th scope="col">表示されるもの</th><th scope="col">対処方法</th></tr></thead><tbody><tr><td>「KanKan Unlimited」画面が開く。</td><td>アーカイブしていないカードが10枚あります。終わったカードをアーカイブするか、<a href="/ja/guide/free-limit-and-unlimited/">KanKan Unlimited</a>をご覧ください。</td></tr><tr><td>「Checking your subscription. Your title is still here; try again shortly.」</td><td>KanKanがサブスクリプションの確認を終えていません。少し待ちます。次に、もう一度試してください。</td></tr><tr><td>「Couldn't Add Card」</td><td>入力したタイトルは消えていません。もう一度試してください。</td></tr></tbody></table></div>
+<h2 id="read-only">カードやボードを変更できない場合</h2>
+<p>アーカイブしたカードには「This card is archived」と表示されます。カードを変更するには、<strong>Restore</strong>を選択します。</p>
+<p>アーカイブしたプロジェクトの中のカードには「A parent project is archived」と表示されます。アーカイブしたカードの中のボードには「This board is inside an archived project.」と表示されます。先に、アーカイブしたプロジェクトカードを復元してください。</p>
+<h2 id="sync">同期が始まらない場合</h2>
+<ol class="steps"><li>各デバイスで、KanKanの「Settings」の<strong>iCloud Sync</strong>がオンになっていることを確かめます。</li><li>各デバイスでiCloudにサインインしていることを確かめます。</li><li>KanKanを閉じます。Macでは、KanKanを終了します。</li><li>KanKanをもう一度開きます。</li></ol>
+<p>「iCloud Sync: waiting for iCloud account.」と表示された場合は、このデバイスでiCloudにサインインしてください。</p>
+<p>「iCloud Sync: could not start — running local-only.」と表示された場合、KanKanはこのデバイス上のデータだけを使います。「Settings」から問題を報告してください。</p>
+<h2 id="save-error">KanKanが変更を保存できない場合</h2>
+<h3>「Couldn't Save Changes」</h3>
+<ol class="steps"><li><strong>OK</strong>を選択します。</li><li>もう一度変更を行います。</li></ol>
+<p>問題を私たちに知らせるには、<strong>Report This</strong>を選択します。</p>
+<h3>「KanKan Can't Save Right Now」</h3>
+<ol class="steps"><li>KanKanを閉じます。Macでは、KanKanを終了します。</li><li>KanKanをもう一度開きます。</li><li>もう一度変更を行います。</li></ol>
+<h2 id="stopped">KanKanが予期せず終了した場合</h2>
+<p>次にKanKanを開いたとき、バナーに「KanKan stopped unexpectedly last time. Send a report?」と表示されます。</p>
+<ul><li>レポートを見て送るには、<strong>Report</strong>を選択します。</li><li>バナーを閉じるには、<strong>Not Now</strong>を選択します。</li></ul>
+<h2 id="cannot-open">KanKanがデータを開けない場合</h2>
+<p>起動時にKanKanがデータを開けない場合、「KanKan could not open your data.」という画面が表示されます。この画面には、データはまだデバイス上にあり、KanKanは削除していないと表示されます。</p>
+<p>画面に、何をすればよいかが表示されます。次のボタンのうち2つまたは3つがあります。</p>
+<ul><li><strong>Try Again</strong>：KanKanがもう一度データを開こうとします。</li><li><strong>Export a Copy of My Data</strong>：KanKanが、選んだフォルダにデータファイルをコピーします。このボタンはすべての画面にあるわけではありません。</li><li><strong>Report a Problem</strong>：私たちに送れるレポートをKanKanが表示します。</li></ul>
+<ol class="steps"><li>画面の指示を読みます。</li><li>先にコピーを書き出すよう画面に表示された場合は、<strong>Export a Copy of My Data</strong>を選択します。</li><li>コピーを保存するフォルダを選択します。</li><li><strong>Try Again</strong>を選択します。</li><li>それでもKanKanがデータを開けない場合は、<strong>Report a Problem</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanが、何をどのフォルダにコピーしたかを知らせます。</p>
+<p class="note caution"><strong>注意：</strong>iPhoneでは、KanKanアプリを削除しないでください。アプリを削除すると、データも削除されます。</p>
+<h2 id="purchase">購入や復元がうまくいかない場合</h2>
+<div class="guide-table"><table><thead><tr><th scope="col">メッセージ</th><th scope="col">対処方法</th></tr></thead><tbody><tr><td>「Your purchase is awaiting approval.」</td><td>少し待ちます。Appleが確定すると、無制限のアクセスが始まります。</td></tr><tr><td>「No active Unlimited subscription was found.」</td><td>もう一度<strong>Restore Purchases</strong>を選択します。それでもうまくいかない場合は、<strong>Manage Subscription</strong>を選択して、App Storeのサブスクリプションを開きます。</td></tr><tr><td>「The App Store could not be reached. Please try again.」</td><td>デバイスがインターネットに接続されていることを確かめます。次に、もう一度試してください。</td></tr><tr><td>「The purchase could not be verified. Please try restoring purchases.」</td><td><strong>Restore Purchases</strong>を選択します。</td></tr><tr><td>「Loading App Store price…」</td><td>価格が表示されるまで待ちます。</td></tr><tr><td>「The App Store price is unavailable right now.」</td><td><strong>Try Again</strong>を選択します。</td></tr><tr><td><strong>Check Subscription Again</strong>ボタン</td><td>KanKanがサブスクリプションを確認できませんでした。<strong>Check Subscription Again</strong>を選択します。</td></tr></tbody></table></div>
+<h2 id="get-help">サポートに問い合わせる</h2>
+<ul><li>KanKanで「Settings」を開きます。次に<strong>Report a Problem…</strong>を選択します。</li><li><a href="/contact.html" hreflang="en">問題を報告（EN）</a>のページを使います。</li><li><a href="mailto:support@getkankan.com">support@getkankan.com</a>までメールでお問い合わせください。お使いのデバイスとアプリのバージョンをお知らせください。</li></ul>
+<h2 id="related">関連情報</h2>
+<ul><li><a href="/ja/support.html">サポート</a></li><li><a href="/questions/sync-kankan-between-iphone-and-mac/" hreflang="en">iPhoneとMacの間でKanKanを同期するには？（EN）</a></li><li><a href="/questions/due-dates-and-reminders/" hreflang="en">KanKanの期限とリマインダーのしくみは？（EN）</a></li><li><a href="/ja/guide/settings/">ガイド：設定</a></li></ul>
+<nav class="guide-pager" aria-label="前後のセクション"><a class="prev" href="/ja/guide/settings/" rel="prev"><span>前へ</span>設定</a><a class="next" href="/ja/guide/ai-agent-access-mac/" rel="next"><span>次へ</span>MacのAIエージェントアクセス（オプション）</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ja/guide/">KanKanガイド</a>：すべてのセクション</p><ol><li><a href="/ja/guide/get-started/">はじめに</a></li><li><a href="/ja/guide/boards-and-columns/">ボードと列</a></li><li><a href="/ja/guide/cards/">カード</a></li><li><a href="/ja/guide/inside-a-card/">カードの中身</a></li><li><a href="/ja/guide/board-inside-a-card/">カードの中のボード</a></li><li><a href="/ja/guide/due-dates-and-reminders/">期限とリマインダー</a></li><li><a href="/ja/guide/tags-and-filter/">タグとタグによる絞り込み</a></li><li><a href="/ja/guide/archive-and-restore/">アーカイブと復元</a></li><li><a href="/ja/guide/sync-and-backup/">iCloud同期とバックアップ</a></li><li><a href="/ja/guide/free-limit-and-unlimited/">無料の上限とKanKan Unlimited</a></li><li><a href="/ja/guide/siri-and-shortcuts/">Siriとショートカット</a></li><li><a href="/ja/guide/mac/">Mac版KanKan</a></li><li><a href="/ja/guide/settings/">設定</a></li><li><a href="/ja/guide/fix-a-problem/" aria-current="page">問題を解決する</a></li><li><a href="/ja/guide/ai-agent-access-mac/">MacのAIエージェントアクセス（オプション）</a></li></ol></nav>
+<p class="meta">KanKanは、iPhoneとMacで使える個人向けのプロジェクト管理アプリです。<a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">App Storeからダウンロード</a>できます。ほかに質問がある場合は、<a href="/questions/" hreflang="en">よくある質問（EN）</a>または<a href="/ja/support.html">サポート</a>をご覧ください。<a href="mailto:support@getkankan.com">support@getkankan.com</a>までメールでお問い合わせいただくこともできます。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">プライバシーポリシー（EN）</a><a href="/ja/support.html">サポート</a><a href="/contact.html" hreflang="en">問題を報告（EN）</a><a href="/mentions-legales.html" hreflang="en">法的情報（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="言語"><a href="/guide/fix-a-problem/" hreflang="en" lang="en">English</a><a href="/de/guide/fix-a-problem/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/fix-a-problem/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/fix-a-problem/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/fix-a-problem/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/fix-a-problem/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/fix-a-problem/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/fix-a-problem/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a aria-current="page" href="/ja/guide/fix-a-problem/" lang="ja">日本語</a><a href="/ko/guide/fix-a-problem/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/fix-a-problem/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKanはDECEMBER CAPITALが提供しています。&copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

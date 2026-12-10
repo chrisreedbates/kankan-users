@@ -395,4 +395,4 @@ kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;padd
 }
 /* Header: the Guide link adds one item, so a smaller gap keeps one line at 390px. */
 @media (max-width:30rem) and (min-width:23.0625rem){header nav{gap:.8rem}}
-@media (max-width:21rem){header nav{gap:.5rem}}
+@media (max-width:21rem){header nav{gap:.4rem;font-size:.74rem}header nav a:first-child::before{width:1.35rem;height:1.35rem}}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>KanKan 카드 보관과 복원 | KanKan 가이드</title>
+<meta name="description" content="KanKan에서 끝난 카드를 보관하고, 다시 찾고, 복원하거나 영구적으로 삭제하는 방법.">
+<link rel="canonical" href="https://getkankan.com/ko/guide/archive-and-restore/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/archive-and-restore/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/archive-and-restore/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/archive-and-restore/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/archive-and-restore/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/archive-and-restore/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/archive-and-restore/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/archive-and-restore/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/archive-and-restore/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/archive-and-restore/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/archive-and-restore/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/archive-and-restore/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/archive-and-restore/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ko/guide/archive-and-restore/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="보관과 복원">
+<meta property="og:description" content="KanKan에서 끝난 카드를 보관하고, 다시 찾고, 복원하거나 영구적으로 삭제하는 방법.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="보관과 복원">
+<meta name="twitter:description" content="KanKan에서 끝난 카드를 보관하고, 다시 찾고, 복원하거나 영구적으로 삭제하는 방법.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ko/guide/archive-and-restore/#article",
+      "headline": "보관과 복원",
+      "description": "KanKan에서 끝난 카드를 보관하고, 다시 찾고, 복원하거나 영구적으로 삭제하는 방법.",
+      "url": "https://getkankan.com/ko/guide/archive-and-restore/",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://getkankan.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://getkankan.com/ko/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "보관과 복원",
+          "item": "https://getkankan.com/ko/guide/archive-and-restore/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap">
+<header><nav aria-label="주 메뉴"><a href="/ko/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ko/guide/">가이드</a> <a href="/ko/support.html">지원</a> <a href="/contact.html" hreflang="en">문제 신고</a> <a href="/privacy.html" hreflang="en">개인정보</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="이동 경로"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/guide/">가이드</a></li><li><a href="/ko/guide/archive-and-restore/" aria-current="page">보관과 복원</a></li></ol></nav>
+<article class="guide">
+<h1>보관과 복원</h1>
+<p class="lead">카드를 삭제하지 않고 보드에서 치우려면 보관하세요. KanKan이 카드와 그 안의 모든 것을 저장합니다. 언제든지 복원할 수 있습니다.</p>
+<p class="meta qa-updated">KanKan 1.1.1 기준. 마지막 업데이트: <time datetime="2026-12-10">2026년 12월 10일</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">이 페이지의 내용</p><ul><li><a href="#why-archive">카드를 보관하는 이유</a></li><li><a href="#archive-card">카드 보관하기</a></li><li><a href="#see-archived">보관된 카드 보기</a></li><li><a href="#restore-card">카드 복원하기</a></li><li><a href="#delete-archived">보관된 카드 영구 삭제하기</a></li><li><a href="#read-only">보관된 카드 안의 보드 바꾸기</a></li><li><a href="#related">관련 항목</a></li></ul></nav>
+<h2 id="why-archive">카드를 보관하는 이유</h2>
+<ul><li>카드가 보드에서 빠지므로 ‘Done’ 열이 짧게 유지됩니다.</li><li>보관된 카드와 그 안의 모든 것은 무료 한도에 포함되지 않습니다.</li><li>카드와 그 안의 모든 것에 대한 알림이 멈춥니다.</li><li>카드를 계속 읽을 수 있습니다. 복원하기 전까지는 바꿀 수 없습니다.</li></ul>
+<h2 id="archive-card">카드 보관하기</h2>
+<ol class="steps"><li>카드 메뉴를 열거나 카드를 여세요.</li><li><strong>Archive</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 카드가 보드에서 빠집니다. KanKan은 확인을 요청하지 않습니다.</p>
+<h2 id="see-archived">보관된 카드 보기</h2>
+<ol class="steps"><li>카드가 있던 보드를 여세요.</li><li><strong>More</strong> 메뉴를 여세요.</li><li><strong>Archived</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 이 보드에서 보관한 카드가 최신순으로 보입니다. 줄마다 카드가 있던 열과 날짜가 있습니다. 카드에 안쪽 보드(카드 안의 보드)가 있으면 그 안에 카드가 몇 개 있는지 줄에 표시됩니다.</p>
+<p>줄을 선택하면 카드를 읽을 수 있습니다. 목록을 닫으려면 <strong>Done</strong>을 선택하세요.</p>
+<p class="note"><strong>참고:</strong> 보드마다 목록이 따로 있습니다. 안쪽 보드에서 보관한 카드를 찾으려면 먼저 그 보드를 여세요.</p>
+<h2 id="restore-card">카드 복원하기</h2>
+<ol class="steps"><li>보드의 <strong>Archived</strong> 목록을 여세요.</li><li>카드 줄에서 <strong>Restore</strong>를 선택하세요.</li></ol>
+<h3 class="platform">iPhone에서</h3>
+<p>줄을 오른쪽으로 쓸어 넘겨도 됩니다.</p>
+<h3 class="platform">Mac에서</h3>
+<p>줄을 오른쪽 클릭해도 됩니다. 그런 다음 <strong>Restore</strong>를 클릭하세요.</p>
+<p class="result"><strong>결과:</strong> 카드가 원래 있던 열의 맨 아래로 돌아갑니다.</p>
+<p class="note"><strong>참고:</strong> KanKan Unlimited가 없으면, 복원한 뒤에도 보관하지 않은 카드가 10개 이하일 때만 카드를 복원할 수 있습니다. 복원한 카드 안의 카드도 개수에 포함됩니다. 복원하면 10개를 넘는 경우 KanKan이 KanKan Unlimited 화면을 엽니다. <a href="/ko/guide/free-limit-and-unlimited/">무료 한도와 KanKan Unlimited</a>를 참고하세요.</p>
+<p>보관된 카드를 열면 ‘This card is archived’라고 표시됩니다. 그곳에서도 <strong>Restore</strong>를 선택할 수 있습니다.</p>
+<h2 id="delete-archived">보관된 카드 영구 삭제하기</h2>
+<p class="note caution"><strong>주의:</strong> 카드가 필요 없는지 확인하세요. 이 삭제는 취소할 수 없습니다.</p>
+<h3 class="platform">iPhone에서</h3>
+<ol class="steps"><li>보드의 <strong>Archived</strong> 목록을 여세요.</li><li>줄을 왼쪽으로 쓸어 넘기세요.</li><li><strong>Delete</strong>를 탭하세요.</li><li>확인하려면 <strong>Delete Permanently</strong>를 탭하세요.</li></ol>
+<p>줄을 길게 터치해도 됩니다. 그런 다음 <strong>Delete Permanently</strong>를 탭하세요.</p>
+<h3 class="platform">Mac에서</h3>
+<ol class="steps"><li>보드의 <strong>Archived</strong> 목록을 여세요.</li><li>줄을 오른쪽 클릭하세요.</li><li><strong>Delete Permanently</strong>를 클릭하세요.</li><li>확인하려면 <strong>Delete Permanently</strong>를 클릭하세요.</li></ol>
+<p class="result"><strong>결과:</strong> KanKan이 카드와 그 안의 모든 것을 삭제합니다.</p>
+<h2 id="read-only">보관된 카드 안의 보드 바꾸기</h2>
+<p>보관된 카드 안의 보드는 읽기 전용입니다. 보드에 다음 메시지가 표시됩니다.</p>
+<blockquote class="ui-msg"><p>This board is inside an archived project. Restore the project to make changes.</p></blockquote>
+<ol class="steps"><li>보관된 프로젝트 카드(이 보드가 들어 있는 카드)가 있던 보드를 여세요.</li><li><strong>Archived</strong> 목록에서 프로젝트 카드를 복원하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 보드를 다시 바꿀 수 있습니다.</p>
+<h2 id="related">관련 항목</h2>
+<ul><li><a href="/questions/clear-finished-cards-from-done/" hreflang="en">끝난 카드를 ‘Done’ 열에서 치우려면? (EN)</a></li><li><a href="/questions/is-kankan-free/" hreflang="en">KanKan은 무료인가요? (EN)</a></li><li><a href="/ko/guide/free-limit-and-unlimited/">가이드: 무료 한도와 KanKan Unlimited</a></li><li><a href="/ko/guide/cards/#delete-card">가이드: 카드 삭제하기</a></li></ul>
+<nav class="guide-pager" aria-label="이전 및 다음 섹션"><a class="prev" href="/ko/guide/tags-and-filter/" rel="prev"><span>이전</span>태그와 태그 필터</a><a class="next" href="/ko/guide/sync-and-backup/" rel="next"><span>다음</span>iCloud 동기화와 백업</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ko/guide/">KanKan 가이드</a>: 모든 섹션</p><ol><li><a href="/ko/guide/get-started/">시작하기</a></li><li><a href="/ko/guide/boards-and-columns/">보드와 열</a></li><li><a href="/ko/guide/cards/">카드</a></li><li><a href="/ko/guide/inside-a-card/">카드 안의 내용</a></li><li><a href="/ko/guide/board-inside-a-card/">카드 안의 보드</a></li><li><a href="/ko/guide/due-dates-and-reminders/">마감일과 알림</a></li><li><a href="/ko/guide/tags-and-filter/">태그와 태그 필터</a></li><li><a href="/ko/guide/archive-and-restore/" aria-current="page">보관과 복원</a></li><li><a href="/ko/guide/sync-and-backup/">iCloud 동기화와 백업</a></li><li><a href="/ko/guide/free-limit-and-unlimited/">무료 한도와 KanKan Unlimited</a></li><li><a href="/ko/guide/siri-and-shortcuts/">Siri와 단축어</a></li><li><a href="/ko/guide/mac/">Mac에서 KanKan 쓰기</a></li><li><a href="/ko/guide/settings/">설정</a></li><li><a href="/ko/guide/fix-a-problem/">문제 해결</a></li><li><a href="/ko/guide/ai-agent-access-mac/">Mac의 AI 에이전트 접근(선택 사항)</a></li></ol></nav>
+<p class="meta">KanKan은 iPhone과 Mac에서 쓰는 개인 프로젝트 매니저입니다. <a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">App Store에서 받으세요</a>. 다른 질문이 있나요? <a href="/questions/" hreflang="en">질문 (EN)</a> 또는 <a href="/ko/support.html">지원</a> 페이지를 읽거나, <a href="mailto:support@getkankan.com">support@getkankan.com</a>으로 이메일을 보내 주세요.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">개인정보 처리방침 (EN)</a><a href="/ko/support.html">지원</a><a href="/contact.html" hreflang="en">문제 신고 (EN)</a><a href="/mentions-legales.html" hreflang="en">법적 고지 (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="언어"><a href="/guide/archive-and-restore/" hreflang="en" lang="en">English</a><a href="/de/guide/archive-and-restore/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/archive-and-restore/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/archive-and-restore/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/archive-and-restore/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/archive-and-restore/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/archive-and-restore/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/archive-and-restore/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/archive-and-restore/" hreflang="ja" lang="ja">日本語</a><a aria-current="page" href="/ko/guide/archive-and-restore/" lang="ko">한국어</a><a href="/zh-hans/guide/archive-and-restore/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan은 DECEMBER CAPITAL이 배포합니다. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>
