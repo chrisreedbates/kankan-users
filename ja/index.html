@@ -45,7 +45,7 @@
 <meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
 <meta name="twitter:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
 <link rel="stylesheet" href="/style.css">
-<script src="/js/video.js" defer></script>
+<script src="/js/hero-video.js" defer></script>
 </head>
 <body class="home">
 <a class="skip" href="#main">本文へスキップ</a>
@@ -71,20 +71,40 @@
 <li>アプリは英語表示</li>
 </ul>
 </div>
-<figure class="device">
+<figure class="device hv" id="hv">
 <div class="phone">
-<div class="screen">
-<picture><source srcset="/media/kankan-preview-poster-dark.png" media="(prefers-color-scheme: dark)"><img class="poster" src="/media/kankan-preview-poster.png" width="1320" height="2868" alt="KanKanのアプリアイコン。"></picture>
-<video id="hero-video" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1">
-<source src="/media/kankan-preview-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
-<source src="/media/kankan-preview-dark.webm" type="video/webm" media="(prefers-color-scheme: dark)">
-<source src="/media/kankan-preview.mp4" type="video/mp4">
-<source src="/media/kankan-preview.webm" type="video/webm">
+<div class="hv-screen">
+<!-- Hero video files: same as the English home page. To ship a re-cut, bump ?v= here too. Narration is English on purpose. -->
+<video id="hero-video" class="hv-video" controls muted playsinline preload="metadata" width="540" height="1170" poster="/media/kankan-app-video-b-hero-poster-explain.webp?v=4" disablepictureinpicture disableremoteplayback aria-describedby="hv-desc">
+<source src="/media/kankan-app-video-b-hero-540.webm?v=4" type='video/webm; codecs="vp9, opus"'>
+<source src="/media/kankan-app-video-b-hero-540.mp4?v=4" type="video/mp4">
+<track kind="captions" srclang="en" label="英語" src="/media/kankan-app-video-b.en.vtt?v=4">
 </video>
+<svg class="hv-big" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31"/><path class="hv-big-play" d="M26 20v24l19-12z"/></svg>
 </div>
 </div>
-<figcaption class="vh">iPhone版KanKanの35秒の画面録画です（音声なし）。iPhoneのホーム画面から始まり、KanKanの毎日のサマリー通知が表示されています：「2 overdue. Overdue: Return library books, 2 days late. Coming up: 4 in the next 7 days.」。通知をタップすると、KanKanの「Today」リストが開きます：期限切れのカードが2枚（「Return library books」と「Book a flu shot」）、これからのものが4件。「Done」で閉じます。「My Board」には長い「To Do」列があります。カード「Plan a birthday party」が「To Do」から「Doing」へドラッグされます。長い「To Do」列を下までスクロールして、また上に戻ります。カードを開くと、チェックリストの項目「Order the cake」にチェックが付いてチェックリストの一番下に移動し、アクティビティログに「Ordered the cake: lemon, for 12」という1行が入力されます。「My Board」に戻ってカード「Plan the garden」を開くと、カードの中にそのカード専用のボードが表示されます。最後はKanKanのアイコンと「Kanban for your life.」という言葉で終わります。</figcaption>
-<button type="button" class="vbtn" id="vbtn" data-pause="動画を一時停止" data-play="動画を再生" hidden><span class="vbtn-icon" aria-hidden="true"></span><span class="vbtn-label">動画を一時停止</span></button>
+<p class="hv-cap" id="hv-cap" lang="en" aria-live="off" hidden></p>
+<div class="hv-controls" id="hv-controls" hidden>
+<button type="button" class="vbtn hv-play" id="hv-play" data-pause="一時停止" data-play="再生" data-replay="もう一度再生"><svg class="hv-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="hv-i-pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="hv-i-play" d="M4.5 2.5v11l9-5.5z"/><g class="hv-i-replay" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a5 5 0 1 0 1.6-3.7"/><path d="M4.4 1.6v2.9h2.9"/></g></svg><span class="hv-label">一時停止</span></button>
+<button type="button" class="vbtn hv-sound" id="hv-sound" aria-pressed="false" data-off="音声ありで再生" data-on="音声オン"><svg class="hv-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 6h2.5L8 3v10L4.5 10H2z"/><path class="hv-i-waves" d="M10.2 5.4a3.6 3.6 0 0 1 0 5.2M12 3.6a6.1 6.1 0 0 1 0 8.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path class="hv-i-x" d="M10.5 6l4 4m0-4l-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="hv-label">音声ありで再生</span></button>
+</div>
+<p class="hv-ai">動画は英語です（英語字幕つき）。<br>ナレーションはAIで生成しています。</p>
+<figcaption class="vh" id="hv-desc">iPhone版KanKanの60秒のナレーションつき動画です（英語、音楽と字幕あり）。カードが「To Do」に追加され、別のカードが「Doing」へ移動します。「Doing」は短いままで、終わったカードは「Done」へ移ります。カード「Fix the dishwasher」が開き、期限、部品番号と電話番号が書かれたメモ、チェックリストが表示されます。チェックリストの項目にチェックが入り、カードのアクティビティログに「Ordered the pump. Arrives Friday.」という行が書き込まれます。カード「Plan the garden」が開き、カード自身の「To Do」「Doing」「Done」が表示されます。最後はKanKanのアイコンと「Kanban for your life.」という言葉で終わります。</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="explainer" class="bigger explainer" aria-labelledby="explainer-title">
+<div class="inner">
+<h2 id="explainer-title">KanKanを使う理由</h2>
+<p class="section-lead">毎日忙しく、やることがたくさんあります。取り組んでいることの多くは、一度には終わりません。KanKanは、やるべきことをすべて記録するのに役立ちます。限られた時間で何に取り組むかを選ぶのにも役立ちます。そして、これまでにやったことの詳細を覚えておけるので、また時間ができたときに、これらのプロジェクトの続きに取りかかれます。</p>
+<figure class="ev">
+<video class="ev-video" controls preload="none" playsinline width="1280" height="720" poster="/media/kankan-explainer-poster.webp?v=1">
+<source src="/media/kankan-explainer-720.webm?v=1" type='video/webm; codecs="vp9, opus"'>
+<source src="/media/kankan-explainer-720.mp4?v=1" type="video/mp4">
+<track kind="captions" srclang="en" label="英語" src="/media/kankan-explainer.en.vtt?v=1">
+</video>
+<figcaption class="ev-ai">動画は英語です。英語字幕はプレーヤーでオンにできます。<br>ナレーションはAIで生成しています。</figcaption>
 </figure>
 </div>
 </section>

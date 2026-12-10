@@ -45,7 +45,7 @@
 <meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
 <meta name="twitter:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
 <link rel="stylesheet" href="/style.css">
-<script src="/js/video.js" defer></script>
+<script src="/js/hero-video.js" defer></script>
 </head>
 <body class="home">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -71,20 +71,40 @@
 <li>앱은 영어로 제공</li>
 </ul>
 </div>
-<figure class="device">
+<figure class="device hv" id="hv">
 <div class="phone">
-<div class="screen">
-<picture><source srcset="/media/kankan-preview-poster-dark.png" media="(prefers-color-scheme: dark)"><img class="poster" src="/media/kankan-preview-poster.png" width="1320" height="2868" alt="KanKan 앱 아이콘."></picture>
-<video id="hero-video" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1">
-<source src="/media/kankan-preview-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
-<source src="/media/kankan-preview-dark.webm" type="video/webm" media="(prefers-color-scheme: dark)">
-<source src="/media/kankan-preview.mp4" type="video/mp4">
-<source src="/media/kankan-preview.webm" type="video/webm">
+<div class="hv-screen">
+<!-- Hero video files: same as the English home page. To ship a re-cut, bump ?v= here too. Narration is English on purpose. -->
+<video id="hero-video" class="hv-video" controls muted playsinline preload="metadata" width="540" height="1170" poster="/media/kankan-app-video-b-hero-poster-explain.webp?v=4" disablepictureinpicture disableremoteplayback aria-describedby="hv-desc">
+<source src="/media/kankan-app-video-b-hero-540.webm?v=4" type='video/webm; codecs="vp9, opus"'>
+<source src="/media/kankan-app-video-b-hero-540.mp4?v=4" type="video/mp4">
+<track kind="captions" srclang="en" label="영어" src="/media/kankan-app-video-b.en.vtt?v=4">
 </video>
+<svg class="hv-big" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31"/><path class="hv-big-play" d="M26 20v24l19-12z"/></svg>
 </div>
 </div>
-<figcaption class="vh">iPhone에서 KanKan을 녹화한 35초짜리 화면 영상이며, 소리는 없습니다. 영상은 iPhone 홈 화면에서 KanKan의 일일 요약 알림으로 시작합니다: &lsquo;2 overdue&rsquo;. &lsquo;Overdue: Return library books, 2 days late&rsquo;. &lsquo;Coming up: 4 in the next 7 days&rsquo;. 알림을 탭하면 KanKan의 &lsquo;Today&rsquo; 목록이 열립니다. 기한이 지난 카드 2개(&lsquo;Return library books&rsquo;, &lsquo;Book a flu shot&rsquo;)와 다가오는 카드 4개가 보입니다. &lsquo;Done&rsquo;을 누르면 목록이 닫힙니다. &lsquo;My Board&rsquo;에는 긴 &lsquo;To Do&rsquo; 열이 있습니다. &lsquo;Plan a birthday party&rsquo; 카드를 &lsquo;To Do&rsquo;에서 &lsquo;Doing&rsquo;으로 끌어 옮깁니다. 긴 &lsquo;To Do&rsquo; 열을 아래로 스크롤했다가 다시 위로 올립니다. 카드를 열고 체크리스트 항목 &lsquo;Order the cake&rsquo;를 체크하면, 항목이 체크리스트 맨 아래로 내려갑니다. 이어서 활동 기록에 &lsquo;Ordered the cake: lemon, for 12&rsquo;라는 줄을 입력합니다. &lsquo;My Board&rsquo;로 돌아가 &lsquo;Plan the garden&rsquo; 카드를 열면, 카드 안에 들어 있는 전용 보드가 보입니다. 영상은 KanKan 아이콘과 &lsquo;Kanban for your life.&rsquo;라는 문구로 끝납니다.</figcaption>
-<button type="button" class="vbtn" id="vbtn" data-pause="영상 일시 정지" data-play="영상 재생" hidden><span class="vbtn-icon" aria-hidden="true"></span><span class="vbtn-label">영상 일시 정지</span></button>
+<p class="hv-cap" id="hv-cap" lang="en" aria-live="off" hidden></p>
+<div class="hv-controls" id="hv-controls" hidden>
+<button type="button" class="vbtn hv-play" id="hv-play" data-pause="일시 정지" data-play="재생" data-replay="다시 재생"><svg class="hv-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="hv-i-pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="hv-i-play" d="M4.5 2.5v11l9-5.5z"/><g class="hv-i-replay" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a5 5 0 1 0 1.6-3.7"/><path d="M4.4 1.6v2.9h2.9"/></g></svg><span class="hv-label">일시 정지</span></button>
+<button type="button" class="vbtn hv-sound" id="hv-sound" aria-pressed="false" data-off="소리 켜고 재생" data-on="소리 켜짐"><svg class="hv-ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 6h2.5L8 3v10L4.5 10H2z"/><path class="hv-i-waves" d="M10.2 5.4a3.6 3.6 0 0 1 0 5.2M12 3.6a6.1 6.1 0 0 1 0 8.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path class="hv-i-x" d="M10.5 6l4 4m0-4l-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="hv-label">소리 켜고 재생</span></button>
+</div>
+<p class="hv-ai">영상은 영어이며, 영어 자막이 있습니다.<br>내레이션은 AI로 생성했습니다.</p>
+<figcaption class="vh" id="hv-desc">iPhone에서 KanKan을 보여 주는 60초짜리 영상으로, 영어 내레이션과 음악, 자막이 있습니다. 카드 하나가 &lsquo;To Do&rsquo;에 추가되고, 다른 카드가 &lsquo;Doing&rsquo;으로 옮겨집니다. &lsquo;Doing&rsquo;은 짧게 유지되고, 끝난 카드는 &lsquo;Done&rsquo;으로 갑니다. &lsquo;Fix the dishwasher&rsquo; 카드가 열리면 기한, 부품 번호와 전화번호가 적힌 메모, 체크리스트가 보입니다. 체크리스트 항목 하나가 체크되고, 카드의 활동 기록에 &lsquo;Ordered the pump. Arrives Friday.&rsquo;라는 줄이 기록됩니다. &lsquo;Plan the garden&rsquo; 카드가 열리면 그 안의 &lsquo;To Do&rsquo;, &lsquo;Doing&rsquo;, &lsquo;Done&rsquo;이 보입니다. 영상은 KanKan 아이콘과 &lsquo;Kanban for your life.&rsquo;라는 문구로 끝납니다.</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="explainer" class="bigger explainer" aria-labelledby="explainer-title">
+<div class="inner">
+<h2 id="explainer-title">왜 KanKan인가</h2>
+<p class="section-lead">하루하루가 바쁘고 할 일도 많습니다. 하고 있는 일 중 상당수는 한 번에 끝낼 수 없습니다. KanKan은 챙겨야 할 모든 일을 기록하도록 도와줍니다. 주어진 시간에 무엇을 할지 고르도록 도와줍니다. 그리고 이미 한 일의 세부 내용을 기억하도록 도와주므로, 나중에 시간이 날 때 이 프로젝트들을 다시 이어갈 수 있습니다.</p>
+<figure class="ev">
+<video class="ev-video" controls preload="none" playsinline width="1280" height="720" poster="/media/kankan-explainer-poster.webp?v=1">
+<source src="/media/kankan-explainer-720.webm?v=1" type='video/webm; codecs="vp9, opus"'>
+<source src="/media/kankan-explainer-720.mp4?v=1" type="video/mp4">
+<track kind="captions" srclang="en" label="영어" src="/media/kankan-explainer.en.vtt?v=1">
+</video>
+<figcaption class="ev-ai">영상은 영어입니다. 영어 자막은 플레이어에서 켤 수 있습니다.<br>내레이션은 AI로 생성했습니다.</figcaption>
 </figure>
 </div>
 </section>
