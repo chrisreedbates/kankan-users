@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>A Kanban Board Inside a Card (Sub-Boards) | KanKan Guide</title>
+<meta name="description" content="Give a big project its own board inside its card. Learn how KanKan sets the status of the project card, and how to open, use and remove the board.">
+<link rel="canonical" href="https://getkankan.com/guide/board-inside-a-card/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/guide/board-inside-a-card/">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="A board inside a card">
+<meta property="og:description" content="Give a big project its own board inside its card. Learn how KanKan sets the status of the project card, and how to open, use and remove the board.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The KanKan app icon, the headline &ldquo;Pick up exactly where you left off.&rdquo; and the line: Personal project manager for iPhone and Mac.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="A board inside a card">
+<meta name="twitter:description" content="Give a big project its own board inside its card. Learn how KanKan sets the status of the project card, and how to open, use and remove the board.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="The KanKan app icon, the headline &ldquo;Pick up exactly where you left off.&rdquo; and the line: Personal project manager for iPhone and Mac.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/guide/board-inside-a-card/#article",
+      "headline": "A board inside a card",
+      "description": "Give a big project its own board inside its card. Learn how KanKan sets the status of the project card, and how to open, use and remove the board.",
+      "url": "https://getkankan.com/guide/board-inside-a-card/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://getkankan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guide",
+          "item": "https://getkankan.com/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "A board inside a card",
+          "item": "https://getkankan.com/guide/board-inside-a-card/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header><nav aria-label="Main"><a href="/"><strong>KanKan</strong></a> <a href="/updates/">Devlog</a> <a href="/guide/">Guide</a> <a href="/support.html">Support</a> <a href="/contact.html">Report a problem</a> <a href="/privacy.html">Privacy</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/guide/">Guide</a></li><li><a href="/guide/board-inside-a-card/" aria-current="page">A board inside a card</a></li></ol></nav>
+<article class="guide">
+<h1>A board inside a card</h1>
+<p class="lead">A big project can contain its own board, the inside board. A card with an inside board is a project card. You move the cards on the inside board. KanKan moves the project card.</p>
+<p class="meta qa-updated">For KanKan 1.1.1. Last updated: <time datetime="2026-12-10">10 December 2026</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">On this page</p><ul><li><a href="#status">How KanKan sets the status of a project card</a></li><li><a href="#add-board">Add a board to a card</a></li><li><a href="#use-board">Add and move cards on the inside board</a></li><li><a href="#open-full-board">Open the full board</a></li><li><a href="#go-back">Return to the higher board</a></li><li><a href="#promote">Change a checklist item into a card</a></li><li><a href="#move-to-done">Move a project card with open work to the Done column</a></li><li><a href="#reopen">Reopen a finished project card</a></li><li><a href="#rename-board">Rename an inside board</a></li><li><a href="#remove-board">Remove the board from a card</a></li><li><a href="#related">Related</a></li></ul></nav>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/sub-board-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/sub-board.png" width="1320" height="2868" loading="lazy" decoding="async" alt="The card Plan the garden. Its status is Doing, set by its board. Below it, the card&rsquo;s own board, 2 of 4 done: the To Do column contains Plant tomatoes, the Doing column contains Build raised beds, due Nov 21, 2026, checklist 2 of 4, and the Done column starts at the right edge. Below the board: Add Due Date and the tags home and home/garden."></picture></figure>
+<h2 id="status">How KanKan sets the status of a project card</h2>
+<p>The project card has the progress of its inside board, for example “2 / 4”.</p>
+<p>Example: the card “Paint the house” is in the To Do column of My Board. You add an inside board to it, with the cards “Buy paint” and “Paint the kitchen”. “Paint the house” is now a project card.</p>
+<p>KanKan uses these rules:</p>
+<ol><li>While the inside board has cards, KanKan sets the status of “Paint the house”. Its <strong>Status</strong> row says “Set by its board.”</li><li>An empty inside board does not change the status.</li><li>You move “Buy paint” from the To Do column to the Doing column of the inside board. KanKan moves “Paint the house” to the Doing column of My Board.</li><li>You move both cards to the Done column of the inside board. KanKan moves “Paint the house” to the Done column of My Board.</li><li>Archived cards on the inside board do not count.</li><li>You cannot move “Paint the house” out of the Done column manually. KanKan shows “Can't Do That” and “Reopen a card on its board to reopen this card.”</li><li>To reopen “Paint the house”, move one of its cards out of the Done column of the inside board. KanKan moves “Paint the house” to the Doing column.</li><li>“Paint the house” can itself be on the inside board of a bigger project card, for example “Renovate the house”. When “Paint the house” moves to the Done column as the last open card there, KanKan also moves “Renovate the house” to the Done column.</li><li>If you move “Paint the house” to the Done column while “Buy paint” is open, KanKan asks you first. See <a href="#move-to-done">Move a project card with open work to the Done column</a>.</li><li>KanKan adds no line to the activity log when it moves a project card.</li></ol>
+<p>In these rules, the first column is the first column that is not the Done column. A project card moves to the Doing column when a card on its inside board leaves that first column.</p>
+<h2 id="add-board">Add a board to a card</h2>
+<ol class="steps"><li>Open the card.</li><li>In the <strong>Board</strong> section, select <strong>Add Board</strong>.</li></ol>
+<p class="result"><strong>Result:</strong> The card has an inside board with three columns: To Do, Doing and Done. The card stays in its column. The inside board appears in the card in a small size.</p>
+<p>In the card, each column of the inside board contains up to 3 cards on iPhone and up to 5 cards on Mac. To see all cards in a column, select the “more” row below it.</p>
+<p class="note"><strong>Note:</strong> When you open an empty inside board on the full screen, you see “Nothing here yet” and the <strong>Add Your First Card</strong> button.</p>
+<h2 id="use-board">Add and move cards on the inside board</h2>
+<p>You can add, drag and open cards on the inside board in the card. The card menu also works there. Use the same steps as on your main board. See <a href="/guide/cards/">Cards</a>.</p>
+<p class="note"><strong>Note:</strong> Each card on an inside board counts toward the free limit.</p>
+<h2 id="open-full-board">Open the full board</h2>
+<ol class="steps"><li>Open the card.</li><li>In the <strong>Board</strong> header, select the expand button (<strong>Open Full Board</strong>).</li></ol>
+<p class="result"><strong>Result:</strong> The inside board fills the screen. Its title is the title of the card.</p>
+<p>The <strong>Board</strong> header also has a <strong>⋯</strong> button. It opens the <strong>Board Actions</strong> menu, which also contains <strong>Open Full Board</strong>.</p>
+<p>On Mac, you can also press <kbd>⌘⇧Return</kbd> (Command-Shift-Return).</p>
+<h2 id="go-back">Return to the higher board</h2>
+<ol class="steps"><li>Use the back button at the top of the board.</li></ol>
+<p>On a board two or more levels down, a path appears below the title. Select a name in the path to open that board.</p>
+<h2 id="promote">Change a checklist item into a card</h2>
+<p>When a checklist item is big, change it into a card on the inside board.</p>
+<ol class="steps"><li>Open the card.</li><li>Select the <strong>⋯</strong> button at the right of the checklist item.</li><li>Select <strong>Promote to Card…</strong>.</li><li>If the card has no inside board yet, select <strong>Create Board &amp; Move</strong>.</li></ol>
+<p class="result"><strong>Result:</strong> The item is now a card at the bottom of the first column that is not the Done column. The new card has the text, due date and reminders of the item. The item leaves the checklist. If the project card was in the Done column, KanKan reopens it.</p>
+<p class="note"><strong>Note:</strong> The new card counts toward the free limit.</p>
+<h2 id="move-to-done">Move a project card with open work to the Done column</h2>
+<p>If you move a project card to the Done column while its inside board has open cards, KanKan asks you first. The message is “This Card Has Open Work”. For example:</p>
+<blockquote class="ui-msg"><p>“Plan the garden” has 2 open cards on its board. Complete them, archive the card instead, or move it to Done as-is.</p></blockquote>
+<p>Select one of these:</p>
+<ul><li><strong>Complete Open Items</strong> completes every open card on the inside board, at every level.</li><li><strong>Archive Instead</strong> archives the project card.</li><li><strong>Move to Done Anyway</strong> moves the card to the Done column. The cards on its inside board stay open. The Status row says “Marked done manually — its board still has open work.”</li><li><strong>Cancel</strong> changes nothing.</li></ul>
+<h2 id="reopen">Reopen a finished project card</h2>
+<ol class="steps"><li>Open the full board of the project card.</li><li>Move a card on that board out of the Done column.</li></ol>
+<p class="result"><strong>Result:</strong> KanKan moves the project card to the Doing column.</p>
+<h2 id="rename-board">Rename an inside board</h2>
+<p>An inside board has the title of its card. To rename the inside board, rename the card.</p>
+<h2 id="remove-board">Remove the board from a card</h2>
+<p>Remove the inside board when you do not need it. The card stays.</p>
+<ol class="steps"><li>Open the card.</li><li>In the <strong>Board</strong> header, select the <strong>⋯</strong> button.</li><li>Select <strong>Remove Board…</strong>.</li><li>Select one of the buttons in the message. The table below tells you what each one does.</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">Situation</th><th scope="col">What happens</th></tr></thead><tbody><tr><td>The inside board is empty, and you select <strong>Remove</strong>.</td><td>KanKan removes the inside board and its columns. The card stays in its column.</td></tr><tr><td>The inside board has cards, and you select <strong>Move</strong> with the number of cards, for example <strong>Move 4 Cards to My Board</strong>.</td><td>The cards move to the board that contains the project card. KanKan tells you how many cards moved. The card has no inside board.</td></tr><tr><td>The inside board has cards, and you select <strong>Delete Board</strong> with the number of cards, for example <strong>Delete Board and 4 Cards</strong>.</td><td>KanKan deletes the inside board and its cards permanently. The card has no inside board.</td></tr><tr><td>You select <strong>Cancel</strong>.</td><td>Nothing changes.</td></tr></tbody></table></div>
+<p>When cards move, cards in the Done column go to the Done column. Cards in a column with the same name go to that column. All other cards go to the first column that is not the Done column.</p>
+<p class="note caution"><strong>Caution:</strong> To keep the cards, select <strong>Move</strong>. You cannot cancel a deletion. You cannot return moved cards to an inside board.</p>
+<p>You can also select <strong>Remove Board…</strong> in the <strong>More</strong> menu of the full board. On Mac, the menu bar also has <strong>Card › Remove Board…</strong>.</p>
+<h2 id="related">Related</h2>
+<ul><li><a href="/questions/kanban-board-inside-a-card/">Can a card have its own board inside it?</a></li><li><a href="/questions/how-to-break-a-big-project-into-steps/">How do I divide a big project into steps?</a></li><li><a href="/guide/inside-a-card/">Guide: Inside a card</a></li><li><a href="/guide/archive-and-restore/">Guide: Archive and restore</a></li></ul>
+<nav class="guide-pager" aria-label="Previous and next sections"><a class="prev" href="/guide/inside-a-card/" rel="prev"><span>Previous</span>Inside a card</a><a class="next" href="/guide/due-dates-and-reminders/" rel="next"><span>Next</span>Due dates and reminders</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/guide/">KanKan guide</a>: all sections</p><ol><li><a href="/guide/get-started/">Get started</a></li><li><a href="/guide/boards-and-columns/">Boards and columns</a></li><li><a href="/guide/cards/">Cards</a></li><li><a href="/guide/inside-a-card/">Inside a card</a></li><li><a href="/guide/board-inside-a-card/" aria-current="page">A board inside a card</a></li><li><a href="/guide/due-dates-and-reminders/">Due dates and reminders</a></li><li><a href="/guide/tags-and-filter/">Tags and filter by tag</a></li><li><a href="/guide/archive-and-restore/">Archive and restore</a></li><li><a href="/guide/sync-and-backup/">iCloud Sync and backup</a></li><li><a href="/guide/free-limit-and-unlimited/">Free limit and KanKan Unlimited</a></li><li><a href="/guide/siri-and-shortcuts/">Siri and Shortcuts</a></li><li><a href="/guide/mac/">KanKan on Mac</a></li><li><a href="/guide/settings/">Settings</a></li><li><a href="/guide/fix-a-problem/">Fix a problem</a></li><li><a href="/guide/ai-agent-access-mac/">AI agent access on Mac (optional)</a></li></ol></nav>
+<p class="meta">KanKan is a personal project manager for iPhone and Mac. <a href="https://apps.apple.com/app/id6819729136">Download it from the App Store</a>. Other questions? Read <a href="/questions/">Questions</a> or <a href="/support.html">Support</a>, or email <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+</article>
+</main>
+<footer><a href="/privacy.html">Privacy Policy</a><a href="/support.html">Support</a><a href="/updates/">Updates</a><a href="/contact.html">Report a problem</a><a href="/mentions-legales.html">Legal notice</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><p>KanKan is published by DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

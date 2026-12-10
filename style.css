@@ -351,3 +351,48 @@ html:not(.js) .screen video{display:none}
 .ev{margin:2rem 0 0;max-width:56rem}
 .ev-video{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--radius);background:#0c1312;box-shadow:var(--shadow)}
 .ev-ai{margin:.6rem 0 0;font-size:.72rem;color:var(--faint)}
+
+/* ---------- Usage guide (guide/) ----------
+   Section pages: "On this page" box, step lists, result lines, UI message quotes,
+   reference tables, previous/next links and the list of all guide sections.
+   Uses the shared colour variables, so light and dark both work. */
+.guide-label{margin:0 0 .4rem;font-size:.8rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.guide-label a{color:inherit}
+.guide-onpage{margin:1.5rem 0 0;padding:1rem 1.25rem;background:var(--card);border:1px solid var(--rule);border-radius:var(--radius)}
+.guide-onpage ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.guide-onpage li{margin:.2rem 0}
+.guide .steps li{padding-left:.2rem}
+.guide .steps li::marker{font-weight:650;color:var(--link)}
+.guide h3.platform{margin:1.3rem 0 .2rem;font-size:.95rem;color:var(--link)}
+.guide .result{margin:.8rem 0;padding-left:.85rem;border-left:3px solid var(--brand)}
+@media (prefers-color-scheme:dark){.guide .result{border-left-color:var(--link)}}
+.guide .before{margin:.8rem 0;color:var(--muted)}
+.guide .note{margin:1rem 0}
+.guide .caution{border-color:color-mix(in srgb,var(--accent) 55%,transparent);background:var(--accent-soft)}
+.guide .ui-msg{margin:.8rem 0;padding:.6rem 1rem;background:var(--bg-elev);border:1px solid var(--rule);border-left:3px solid var(--faint);border-radius:.6rem}
+.guide .ui-msg p{margin:0}
+.guide-table{margin:1rem 0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.guide-table table{width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.5}
+.guide-table th,.guide-table td{padding:.55rem .6rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+.guide-table th{font-size:.8rem;font-weight:650;color:var(--muted)}
+.guide-table td:first-child{min-width:7.5rem}
+kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;padding:.05em .4em;background:var(--card);border:1px solid var(--rule);border-bottom-width:2px;border-radius:.35rem;white-space:nowrap}
+.guide-pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:3rem 0 0}
+.guide-pager a{display:block;padding:.85rem 1.1rem;background:var(--bg-elev);border:1px solid var(--rule);border-radius:var(--radius);font-weight:620;text-decoration:none}
+.guide-pager a:hover{border-color:var(--link)}
+.guide-pager span{display:block;font-size:.78rem;font-weight:500;color:var(--muted)}
+.guide-pager .next{grid-column:2;text-align:right}
+.guide-toc{margin:2.5rem 0 0;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.guide-toc ol{margin:0;padding-left:1.5rem;columns:2;column-gap:2rem;font-size:.92rem}
+.guide-toc li{margin:0;padding:.25rem 0;break-inside:avoid}
+.guide-toc a[aria-current]{color:var(--fg);font-weight:620;text-decoration:none}
+.guide-sections{list-style:decimal;padding-left:1.5rem}
+.guide-sections li{padding-left:.2rem}
+@media (max-width:30rem){
+  .guide-pager{grid-template-columns:1fr}
+  .guide-pager .next{grid-column:1;text-align:left}
+  .guide-toc ol{columns:1}
+}
+/* Header: the Guide link adds one item, so a smaller gap keeps one line at 390px. */
+@media (max-width:30rem) and (min-width:23.0625rem){header nav{gap:.8rem}}
+@media (max-width:21rem){header nav{gap:.5rem}}
