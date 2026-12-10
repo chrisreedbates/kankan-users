@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>카드 안의 칸반 보드(하위 보드) | KanKan 가이드</title>
+<meta name="description" content="KanKan에서 큰 프로젝트에 전용 보드를 만들고 쓰고 제거하는 방법, 그리고 프로젝트 카드의 상태가 정해지는 방법.">
+<link rel="canonical" href="https://getkankan.com/ko/guide/board-inside-a-card/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ko/guide/board-inside-a-card/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="카드 안의 보드">
+<meta property="og:description" content="KanKan에서 큰 프로젝트에 전용 보드를 만들고 쓰고 제거하는 방법, 그리고 프로젝트 카드의 상태가 정해지는 방법.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="카드 안의 보드">
+<meta name="twitter:description" content="KanKan에서 큰 프로젝트에 전용 보드를 만들고 쓰고 제거하는 방법, 그리고 프로젝트 카드의 상태가 정해지는 방법.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ko/guide/board-inside-a-card/#article",
+      "headline": "카드 안의 보드",
+      "description": "KanKan에서 큰 프로젝트에 전용 보드를 만들고 쓰고 제거하는 방법, 그리고 프로젝트 카드의 상태가 정해지는 방법.",
+      "url": "https://getkankan.com/ko/guide/board-inside-a-card/",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://getkankan.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://getkankan.com/ko/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "카드 안의 보드",
+          "item": "https://getkankan.com/ko/guide/board-inside-a-card/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap">
+<header><nav aria-label="주 메뉴"><a href="/ko/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ko/guide/">가이드</a> <a href="/ko/support.html">지원</a> <a href="/contact.html" hreflang="en">문제 신고</a> <a href="/privacy.html" hreflang="en">개인정보</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="이동 경로"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/guide/">가이드</a></li><li><a href="/ko/guide/board-inside-a-card/" aria-current="page">카드 안의 보드</a></li></ol></nav>
+<article class="guide">
+<h1>카드 안의 보드</h1>
+<p class="lead">큰 프로젝트는 전용 보드인 안쪽 보드를 가질 수 있습니다. 안쪽 보드가 있는 카드는 프로젝트 카드입니다. 안쪽 보드의 카드는 내가 옮깁니다. 프로젝트 카드는 KanKan이 옮깁니다.</p>
+<p class="meta qa-updated">KanKan 1.1.1 기준. 마지막 업데이트: <time datetime="2026-12-10">2026년 12월 10일</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">이 페이지의 내용</p><ul><li><a href="#status">KanKan이 프로젝트 카드의 상태를 정하는 방법</a></li><li><a href="#add-board">카드에 보드 추가하기</a></li><li><a href="#use-board">안쪽 보드에서 카드 추가하고 옮기기</a></li><li><a href="#open-full-board">전체 보드 열기</a></li><li><a href="#go-back">상위 보드로 돌아가기</a></li><li><a href="#promote">체크리스트 항목을 카드로 바꾸기</a></li><li><a href="#move-to-done">남은 작업이 있는 프로젝트 카드를 ‘Done’ 열로 옮기기</a></li><li><a href="#reopen">끝난 프로젝트 카드 다시 열기</a></li><li><a href="#rename-board">안쪽 보드 이름 바꾸기</a></li><li><a href="#remove-board">카드에서 보드 제거하기</a></li><li><a href="#related">관련 항목</a></li></ul></nav>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/sub-board-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/sub-board.png" width="1320" height="2868" loading="lazy" decoding="async" alt="Plan the garden 카드. 상태는 Doing이며, 카드의 보드가 정한 상태입니다. 그 아래에 카드의 전용 보드가 있고 4개 중 2개가 완료되었습니다: ‘To Do’ 열에는 Plant tomatoes가 있고, ‘Doing’ 열에는 마감일이 Nov 21, 2026이고 체크리스트가 4개 중 2개인 Build raised beds가 있으며, ‘Done’ 열은 오른쪽 가장자리에서 시작됩니다. 보드 아래에는 Add Due Date와 home, home/garden 태그가 있습니다."></picture></figure>
+<h2 id="status">KanKan이 프로젝트 카드의 상태를 정하는 방법</h2>
+<p>프로젝트 카드에는 안쪽 보드의 진행률이 표시됩니다. 예: ‘2 / 4’.</p>
+<p>예: ‘집 페인트칠하기’ 카드가 My Board의 ‘To Do’ 열에 있습니다. 이 카드에 안쪽 보드를 추가하고, ‘페인트 사기’와 ‘부엌 페인트칠하기’ 카드를 넣습니다. 이제 ‘집 페인트칠하기’는 프로젝트 카드입니다.</p>
+<p>KanKan은 다음 규칙을 따릅니다.</p>
+<ol><li>안쪽 보드에 카드가 있는 동안에는 KanKan이 ‘집 페인트칠하기’의 상태를 정합니다. 이 카드의 <strong>Status</strong> 줄에는 ‘Set by its board.’라고 표시됩니다.</li><li>안쪽 보드가 비어 있으면 상태가 바뀌지 않습니다.</li><li>‘페인트 사기’를 안쪽 보드의 ‘To Do’ 열에서 ‘Doing’ 열로 옮깁니다. KanKan이 ‘집 페인트칠하기’를 My Board의 ‘Doing’ 열로 옮깁니다.</li><li>두 카드를 모두 안쪽 보드의 ‘Done’ 열로 옮깁니다. KanKan이 ‘집 페인트칠하기’를 My Board의 ‘Done’ 열로 옮깁니다.</li><li>안쪽 보드에서 보관된 카드는 포함되지 않습니다.</li><li>‘집 페인트칠하기’를 직접 ‘Done’ 열 밖으로 옮길 수는 없습니다. KanKan에 ‘Can't Do That’과 ‘Reopen a card on its board to reopen this card.’가 표시됩니다.</li><li>‘집 페인트칠하기’를 다시 열려면, 안쪽 보드의 ‘Done’ 열에서 카드 하나를 밖으로 옮기세요. KanKan이 ‘집 페인트칠하기’를 ‘Doing’ 열로 옮깁니다.</li><li>‘집 페인트칠하기’ 자체도 더 큰 프로젝트 카드(예: ‘집 리모델링하기’)의 안쪽 보드에 있을 수 있습니다. ‘집 페인트칠하기’가 그 보드의 마지막 남은 카드로서 ‘Done’ 열로 옮겨지면, KanKan은 ‘집 리모델링하기’도 ‘Done’ 열로 옮깁니다.</li><li>‘페인트 사기’가 끝나지 않았는데 ‘집 페인트칠하기’를 ‘Done’ 열로 옮기면 KanKan이 먼저 묻습니다. <a href="#move-to-done">남은 작업이 있는 프로젝트 카드를 ‘Done’ 열로 옮기기</a>를 참고하세요.</li><li>KanKan이 프로젝트 카드를 옮길 때는 활동 기록에 줄을 추가하지 않습니다.</li></ol>
+<p>이 규칙에서 ‘첫 번째 열’은 ‘Done’ 열을 제외한 맨 앞의 열입니다. 안쪽 보드의 카드가 그 첫 번째 열을 벗어나면 프로젝트 카드가 ‘Doing’ 열로 옮겨집니다.</p>
+<h2 id="add-board">카드에 보드 추가하기</h2>
+<ol class="steps"><li>카드를 여세요.</li><li><strong>Board</strong> 섹션에서 <strong>Add Board</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 카드에 ‘To Do’, ‘Doing’, ‘Done’ 세 열이 있는 안쪽 보드가 생깁니다. 카드는 원래 열에 그대로 있습니다. 안쪽 보드는 카드 안에 작은 크기로 표시됩니다.</p>
+<p>카드 안에서 안쪽 보드의 각 열에는 iPhone에서 최대 3개, Mac에서 최대 5개의 카드가 보입니다. 열의 카드를 모두 보려면 그 아래의 ‘more’ 줄을 선택하세요.</p>
+<p class="note"><strong>참고:</strong> 빈 안쪽 보드를 전체 화면으로 열면 ‘Nothing here yet’과 <strong>Add Your First Card</strong> 버튼이 보입니다.</p>
+<h2 id="use-board">안쪽 보드에서 카드 추가하고 옮기기</h2>
+<p>카드 안의 안쪽 보드에서 카드를 추가하고, 드래그하고, 열 수 있습니다. 카드 메뉴도 그곳에서 작동합니다. 메인 보드에서와 같은 단계를 따르세요. <a href="/ko/guide/cards/">카드</a>를 참고하세요.</p>
+<p class="note"><strong>참고:</strong> 안쪽 보드의 카드도 하나하나 무료 한도에 포함됩니다.</p>
+<h2 id="open-full-board">전체 보드 열기</h2>
+<ol class="steps"><li>카드를 여세요.</li><li><strong>Board</strong> 머리글에서 확대 버튼(<strong>Open Full Board</strong>)을 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 안쪽 보드가 화면을 채웁니다. 보드의 제목은 카드의 제목입니다.</p>
+<p><strong>Board</strong> 머리글에는 <strong>⋯</strong> 버튼도 있습니다. 이 버튼은 <strong>Board Actions</strong> 메뉴를 열며, 이 메뉴에도 <strong>Open Full Board</strong>가 있습니다.</p>
+<p>Mac에서는 <kbd>⌘⇧Return</kbd>(Command-Shift-Return)을 눌러도 됩니다.</p>
+<h2 id="go-back">상위 보드로 돌아가기</h2>
+<ol class="steps"><li>보드 맨 위의 뒤로 버튼을 쓰세요.</li></ol>
+<p>두 단계 이상 아래에 있는 보드에서는 제목 아래에 경로가 표시됩니다. 경로에서 이름을 선택하면 그 보드가 열립니다.</p>
+<h2 id="promote">체크리스트 항목을 카드로 바꾸기</h2>
+<p>체크리스트 항목이 크면 안쪽 보드의 카드로 바꾸세요.</p>
+<ol class="steps"><li>카드를 여세요.</li><li>체크리스트 항목 오른쪽의 <strong>⋯</strong> 버튼을 선택하세요.</li><li><strong>Promote to Card…</strong>를 선택하세요.</li><li>카드에 아직 안쪽 보드가 없으면 <strong>Create Board &amp; Move</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 항목이 ‘Done’ 열이 아닌 첫 번째 열의 맨 아래에 있는 카드가 됩니다. 새 카드에는 항목의 텍스트, 마감일, 알림이 그대로 있습니다. 항목은 체크리스트에서 빠집니다. 프로젝트 카드가 ‘Done’ 열에 있었다면 KanKan이 다시 엽니다.</p>
+<p class="note"><strong>참고:</strong> 새 카드는 무료 한도에 포함됩니다.</p>
+<h2 id="move-to-done">남은 작업이 있는 프로젝트 카드를 ‘Done’ 열로 옮기기</h2>
+<p>안쪽 보드에 끝나지 않은 카드가 있는데 프로젝트 카드를 ‘Done’ 열로 옮기면 KanKan이 먼저 묻습니다. 메시지는 ‘This Card Has Open Work’입니다. 예:</p>
+<blockquote class="ui-msg"><p>“Plan the garden” has 2 open cards on its board. Complete them, archive the card instead, or move it to Done as-is.</p></blockquote>
+<p>다음 중 하나를 선택하세요.</p>
+<ul><li><strong>Complete Open Items</strong>는 안쪽 보드의 끝나지 않은 카드를 모든 단계에서 전부 완료합니다.</li><li><strong>Archive Instead</strong>는 프로젝트 카드를 보관합니다.</li><li><strong>Move to Done Anyway</strong>는 카드를 ‘Done’ 열로 옮깁니다. 안쪽 보드의 카드는 끝나지 않은 상태로 남습니다. ‘Status’ 줄에는 ‘Marked done manually — its board still has open work.’라고 표시됩니다.</li><li><strong>Cancel</strong>은 아무것도 바꾸지 않습니다.</li></ul>
+<h2 id="reopen">끝난 프로젝트 카드 다시 열기</h2>
+<ol class="steps"><li>프로젝트 카드의 전체 보드를 여세요.</li><li>그 보드의 카드 하나를 ‘Done’ 열 밖으로 옮기세요.</li></ol>
+<p class="result"><strong>결과:</strong> KanKan이 프로젝트 카드를 ‘Doing’ 열로 옮깁니다.</p>
+<h2 id="rename-board">안쪽 보드 이름 바꾸기</h2>
+<p>안쪽 보드의 이름은 그 카드의 제목입니다. 안쪽 보드의 이름을 바꾸려면 카드의 이름을 바꾸세요.</p>
+<h2 id="remove-board">카드에서 보드 제거하기</h2>
+<p>안쪽 보드가 필요 없으면 제거하세요. 카드는 남습니다.</p>
+<ol class="steps"><li>카드를 여세요.</li><li><strong>Board</strong> 머리글에서 <strong>⋯</strong> 버튼을 선택하세요.</li><li><strong>Remove Board…</strong>를 선택하세요.</li><li>메시지의 버튼 중 하나를 선택하세요. 각 버튼이 하는 일은 아래 표에 있습니다.</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">상황</th><th scope="col">결과</th></tr></thead><tbody><tr><td>안쪽 보드가 비어 있고, <strong>Remove</strong>를 선택합니다.</td><td>KanKan이 안쪽 보드와 그 열을 제거합니다. 카드는 원래 열에 그대로 있습니다.</td></tr><tr><td>안쪽 보드에 카드가 있고, 카드 개수가 붙은 <strong>Move</strong>를 선택합니다. 예: <strong>Move 4 Cards to My Board</strong>.</td><td>카드가 프로젝트 카드가 있는 보드로 옮겨집니다. KanKan이 옮겨진 카드 수를 알려 줍니다. 카드에는 더 이상 안쪽 보드가 없습니다.</td></tr><tr><td>안쪽 보드에 카드가 있고, 카드 개수가 붙은 <strong>Delete Board</strong>를 선택합니다. 예: <strong>Delete Board and 4 Cards</strong>.</td><td>KanKan이 안쪽 보드와 그 카드를 영구적으로 삭제합니다. 카드에는 더 이상 안쪽 보드가 없습니다.</td></tr><tr><td><strong>Cancel</strong>을 선택합니다.</td><td>아무것도 바뀌지 않습니다.</td></tr></tbody></table></div>
+<p>카드가 옮겨질 때, ‘Done’ 열의 카드는 ‘Done’ 열로 갑니다. 이름이 같은 열에 있는 카드는 그 열로 갑니다. 나머지 카드는 모두 ‘Done’ 열이 아닌 첫 번째 열로 갑니다.</p>
+<p class="note caution"><strong>주의:</strong> 카드를 남기려면 <strong>Move</strong>를 선택하세요. 삭제는 취소할 수 없습니다. 옮긴 카드를 안쪽 보드로 되돌릴 수 없습니다.</p>
+<p>전체 보드의 <strong>More</strong> 메뉴에서 <strong>Remove Board…</strong>를 선택해도 됩니다. Mac에서는 메뉴 막대에도 <strong>Card › Remove Board…</strong>가 있습니다.</p>
+<h2 id="related">관련 항목</h2>
+<ul><li><a href="/questions/kanban-board-inside-a-card/" hreflang="en">카드 안에 전용 보드를 둘 수 있나요? (EN)</a></li><li><a href="/questions/how-to-break-a-big-project-into-steps/" hreflang="en">큰 프로젝트를 단계로 나누려면? (EN)</a></li><li><a href="/ko/guide/inside-a-card/">가이드: 카드 안의 내용</a></li><li><a href="/ko/guide/archive-and-restore/">가이드: 보관과 복원</a></li></ul>
+<nav class="guide-pager" aria-label="이전 및 다음 섹션"><a class="prev" href="/ko/guide/inside-a-card/" rel="prev"><span>이전</span>카드 안의 내용</a><a class="next" href="/ko/guide/due-dates-and-reminders/" rel="next"><span>다음</span>마감일과 알림</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ko/guide/">KanKan 가이드</a>: 모든 섹션</p><ol><li><a href="/ko/guide/get-started/">시작하기</a></li><li><a href="/ko/guide/boards-and-columns/">보드와 열</a></li><li><a href="/ko/guide/cards/">카드</a></li><li><a href="/ko/guide/inside-a-card/">카드 안의 내용</a></li><li><a href="/ko/guide/board-inside-a-card/" aria-current="page">카드 안의 보드</a></li><li><a href="/ko/guide/due-dates-and-reminders/">마감일과 알림</a></li><li><a href="/ko/guide/tags-and-filter/">태그와 태그 필터</a></li><li><a href="/ko/guide/archive-and-restore/">보관과 복원</a></li><li><a href="/ko/guide/sync-and-backup/">iCloud 동기화와 백업</a></li><li><a href="/ko/guide/free-limit-and-unlimited/">무료 한도와 KanKan Unlimited</a></li><li><a href="/ko/guide/siri-and-shortcuts/">Siri와 단축어</a></li><li><a href="/ko/guide/mac/">Mac에서 KanKan 쓰기</a></li><li><a href="/ko/guide/settings/">설정</a></li><li><a href="/ko/guide/fix-a-problem/">문제 해결</a></li><li><a href="/ko/guide/ai-agent-access-mac/">Mac의 AI 에이전트 접근(선택 사항)</a></li></ol></nav>
+<p class="meta">KanKan은 iPhone과 Mac에서 쓰는 개인 프로젝트 매니저입니다. <a href="https://apps.apple.com/app/id6819729136">App Store에서 받으세요</a>. 다른 질문이 있나요? <a href="/questions/" hreflang="en">질문 (EN)</a> 또는 <a href="/ko/support.html">지원</a> 페이지를 읽거나, <a href="mailto:support@getkankan.com">support@getkankan.com</a>으로 이메일을 보내 주세요.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">개인정보 처리방침 (EN)</a><a href="/ko/support.html">지원</a><a href="/contact.html" hreflang="en">문제 신고 (EN)</a><a href="/mentions-legales.html" hreflang="en">법적 고지 (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="언어"><a href="/guide/board-inside-a-card/" hreflang="en" lang="en">English</a><a href="/de/guide/board-inside-a-card/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/board-inside-a-card/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/board-inside-a-card/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/board-inside-a-card/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/board-inside-a-card/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/board-inside-a-card/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/board-inside-a-card/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/board-inside-a-card/" hreflang="ja" lang="ja">日本語</a><a aria-current="page" href="/ko/guide/board-inside-a-card/" lang="ko">한국어</a><a href="/zh-hans/guide/board-inside-a-card/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan은 DECEMBER CAPITAL이 배포합니다. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

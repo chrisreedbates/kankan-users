@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Agregar, mover y borrar tarjetas | Guía de KanKan</title>
+<meta name="description" content="Agrega una tarjeta, ábrela, cámbiale el nombre, muévela a otra columna, cambia el orden de las tarjetas y borra una tarjeta en KanKan en iPhone y Mac.">
+<link rel="canonical" href="https://getkankan.com/es-mx/guide/cards/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/es-mx/guide/cards/">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Tarjetas">
+<meta property="og:description" content="Agrega una tarjeta, ábrela, cámbiale el nombre, muévela a otra columna, cambia el orden de las tarjetas y borra una tarjeta en KanKan en iPhone y Mac.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="El ícono de la app KanKan, el titular &ldquo;Pick up exactly where you left off.&rdquo; y la línea: Personal project manager for iPhone and Mac.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="Tarjetas">
+<meta name="twitter:description" content="Agrega una tarjeta, ábrela, cámbiale el nombre, muévela a otra columna, cambia el orden de las tarjetas y borra una tarjeta en KanKan en iPhone y Mac.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="El ícono de la app KanKan, el titular &ldquo;Pick up exactly where you left off.&rdquo; y la línea: Personal project manager for iPhone and Mac.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/es-mx/guide/cards/#article",
+      "headline": "Tarjetas",
+      "description": "Agrega una tarjeta, ábrela, cámbiale el nombre, muévela a otra columna, cambia el orden de las tarjetas y borra una tarjeta en KanKan en iPhone y Mac.",
+      "url": "https://getkankan.com/es-mx/guide/cards/",
+      "inLanguage": "es-MX",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://getkankan.com/es-mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guía",
+          "item": "https://getkankan.com/es-mx/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tarjetas",
+          "item": "https://getkankan.com/es-mx/guide/cards/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="wrap">
+<header><nav aria-label="Principal"><a href="/es-mx/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/es-mx/guide/">Guía</a> <a href="/es-mx/support.html">Soporte</a> <a href="/contact.html" hreflang="en">Reportar un problema</a> <a href="/privacy.html" hreflang="en">Privacidad</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/es-mx/">Inicio</a></li><li><a href="/es-mx/guide/">Guía</a></li><li><a href="/es-mx/guide/cards/" aria-current="page">Tarjetas</a></li></ol></nav>
+<article class="guide">
+<h1>Tarjetas</h1>
+<p class="lead">Una tarjeta es una tarea, o un proyecto completo con sus tareas adentro. Esta página te muestra cómo agregar, mover y borrar tarjetas.</p>
+<p class="meta qa-updated">Para KanKan 1.1.1. Última actualización: <time datetime="2026-12-10">10 de diciembre de 2026</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">En esta página</p><ul><li><a href="#add-card">Agrega una tarjeta</a></li><li><a href="#card-menu">Abre el menú de la tarjeta</a></li><li><a href="#open-card">Abre una tarjeta</a></li><li><a href="#card-on-board">Qué se ve en una tarjeta en el tablero</a></li><li><a href="#rename-card">Cambia el nombre de una tarjeta</a></li><li><a href="#move-card">Mueve una tarjeta a otra columna</a></li><li><a href="#order-cards">Cambia el orden de las tarjetas en una columna</a></li><li><a href="#delete-card">Borra una tarjeta</a></li><li><a href="#related">Relacionado</a></li></ul></nav>
+<h2 id="add-card">Agrega una tarjeta</h2>
+<p>Cada columna tiene una fila <strong>Add Card</strong> al final.</p>
+<ol class="steps"><li>Elige <strong>Add Card</strong> al final de una columna.</li><li>Escribe el título en el campo <strong>Card title</strong>.</li><li>Presiona Return.</li><li>Para agregar otra tarjeta, escribe el título siguiente.</li><li>Presiona Return.</li><li>Cuando ya no tengas más tarjetas que agregar, presiona Return en el campo vacío.</li></ol>
+<p class="result"><strong>Resultado:</strong> Las tarjetas nuevas están al final de la columna.</p>
+<p>También puedes elegir el botón <strong>+</strong> de arriba del tablero. Así, la tarjeta va a la primera columna que no es la columna “Done”.</p>
+<h3 class="platform">En el iPhone</h3>
+<p>Si tocas fuera del campo, KanKan guarda la tarjeta si el campo tiene un título.</p>
+<h3 class="platform">En la Mac</h3>
+<p>Si haces clic fuera del campo, KanKan guarda la tarjeta si el campo tiene un título.</p>
+<p>Si presionas Esc, KanKan no agrega la tarjeta. Borra el texto que escribiste.</p>
+<p class="note"><strong>Nota:</strong> Cuando agregas una tarjeta a la columna “Done”, KanKan la marca como terminada de inmediato.</p>
+<h2 id="card-menu">Abre el menú de la tarjeta</h2>
+<p>El menú de la tarjeta tiene las acciones para una tarjeta.</p>
+<h3 class="platform">En el iPhone</h3>
+<ol class="steps"><li>Mantén presionada la tarjeta.</li></ol>
+<h3 class="platform">En la Mac</h3>
+<ol class="steps"><li>Haz clic derecho en la tarjeta.</li></ol>
+<p class="result"><strong>Resultado:</strong> El menú tiene <strong>Open</strong>, <strong>Move to…</strong>, <strong>Move Up</strong>, <strong>Move Down</strong>, <strong>Tags</strong>, <strong>Archive</strong> y <strong>Delete</strong>.</p>
+<h2 id="open-card">Abre una tarjeta</h2>
+<ol class="steps"><li>Elige la tarjeta.</li></ol>
+<p class="result"><strong>Resultado:</strong> La tarjeta se abre. Ves su título y su estado, su tablero, su fecha de vencimiento, sus etiquetas, sus notas, su checklist y su registro de actividad.</p>
+<p>Para regresar al tablero, usa el botón de regresar de arriba.</p>
+<p class="note"><strong>Nota:</strong> KanKan 1.1.1 no tiene búsqueda. Para encontrar una tarjeta, filtra por etiqueta con el menú <strong>Focus</strong>, o busca en la lista <strong>Archived</strong>.</p>
+<h2 id="card-on-board">Qué se ve en una tarjeta en el tablero</h2>
+<ul><li>El título.</li><li>El símbolo de un tablero, si la tarjeta tiene un tablero interno (un tablero dentro de una tarjeta).</li><li>La fecha de vencimiento. Se ve en rojo cuando ya pasó. Se ve en naranja cuando la tarjeta vence en las próximas 24 horas.</li><li>La cuenta de la checklist, por ejemplo “2 / 5”.</li><li>El avance de su tablero interno, por ejemplo “2 / 4”.</li><li>Hasta 3 etiquetas. Si la tarjeta tiene más etiquetas, ves “+” y el número de las demás etiquetas.</li></ul>
+<p class="note"><strong>Nota:</strong> Las tarjetas de la columna “Done” nunca muestran una fecha de vencimiento en rojo ni en naranja.</p>
+<h2 id="rename-card">Cambia el nombre de una tarjeta</h2>
+<ol class="steps"><li>Abre la tarjeta.</li><li>Elige el título.</li><li>Escribe el título nuevo.</li><li>Presiona Return.</li></ol>
+<p class="result"><strong>Resultado:</strong> KanKan guarda el título nuevo. Si borras todo el texto, KanKan no cambia el título.</p>
+<h2 id="move-card">Mueve una tarjeta a otra columna</h2>
+<p>Puedes mover una tarjeta de tres formas. Cada vez que mueves una tarjeta a otra columna, KanKan agrega una línea a su registro de actividad. Por ejemplo: “Moved: To Do → Doing”.</p>
+<h3>Arrastra la tarjeta</h3>
+<ol class="steps"><li>Arrastra la tarjeta a la otra columna.</li><li>Suéltala donde aparece la línea.</li></ol>
+<h3>Usa el menú de la tarjeta</h3>
+<ol class="steps"><li>Abre el <a href="/es-mx/guide/cards/#card-menu">menú de la tarjeta</a>.</li><li>Elige <strong>Move to…</strong>.</li><li>Elige la columna.</li></ol>
+<h3>Usa la fila “Status” de la tarjeta</h3>
+<ol class="steps"><li>Abre la tarjeta.</li><li>Elige <strong>Status</strong>.</li><li>Elige la columna.</li></ol>
+<p class="note"><strong>Nota:</strong> Una tarjeta se queda en su propio tablero. No puedes mover una tarjeta a otro tablero. No puedes mover una tarjeta archivada.</p>
+<p>Si la tarjeta tiene un tablero interno con tarjetas abiertas, KanKan te pregunta antes de moverla a la columna “Done”. Consulta <a href="/es-mx/guide/board-inside-a-card/#move-to-done">Mueve a la columna “Done” una tarjeta de proyecto con trabajo abierto</a>.</p>
+<h2 id="order-cards">Cambia el orden de las tarjetas en una columna</h2>
+<p>Pon arriba de su columna la siguiente tarjeta que quieres hacer.</p>
+<ol class="steps"><li>Arrastra la tarjeta hacia arriba o hacia abajo en su columna.</li></ol>
+<p>También puedes usar el menú de la tarjeta:</p>
+<ol class="steps"><li>Abre el <a href="/es-mx/guide/cards/#card-menu">menú de la tarjeta</a>.</li><li>Elige <strong>Move Up</strong> o <strong>Move Down</strong>.</li></ol>
+<p class="result"><strong>Resultado:</strong> La tarjeta sube o baja un lugar.</p>
+<h2 id="delete-card">Borra una tarjeta</h2>
+<p class="note caution"><strong>Precaución:</strong> Si crees que vas a necesitar la tarjeta después, archívala. KanKan no puede restaurar una tarjeta borrada.</p>
+<ol class="steps"><li>Abre el menú de la tarjeta, o abre la tarjeta.</li><li>Elige <strong>Delete</strong>.</li><li>Elige <strong>Delete Card</strong>.</li></ol>
+<p class="result"><strong>Resultado:</strong> KanKan borra la tarjeta y su checklist.</p>
+<p>Si la tarjeta tiene un tablero interno con tarjetas, KanKan muestra otro mensaje. Elige una de estas opciones:</p>
+<ul><li><strong>Archive Project</strong> pone en el archivo la tarjeta y todo lo que tiene adentro.</li><li><strong>Delete Permanently</strong> borra la tarjeta y todo lo que tiene adentro.</li><li><strong>Cancel</strong> no cambia nada.</li></ul>
+<h2 id="related">Relacionado</h2>
+<ul><li><a href="/questions/move-a-card-to-another-column/" hreflang="en">¿Cómo muevo una tarjeta a otra columna? (EN)</a></li><li><a href="/questions/clear-finished-cards-from-done/" hreflang="en">¿Cómo quito las tarjetas terminadas de la columna “Done”? (EN)</a></li><li><a href="/es-mx/guide/inside-a-card/">Guía: Dentro de una tarjeta</a></li><li><a href="/es-mx/guide/archive-and-restore/">Guía: Archivar y restaurar</a></li></ul>
+<nav class="guide-pager" aria-label="Secciones anterior y siguiente"><a class="prev" href="/es-mx/guide/boards-and-columns/" rel="prev"><span>Anterior</span>Tableros y columnas</a><a class="next" href="/es-mx/guide/inside-a-card/" rel="next"><span>Siguiente</span>Dentro de una tarjeta</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/es-mx/guide/">Guía de KanKan</a>: todas las secciones</p><ol><li><a href="/es-mx/guide/get-started/">Primeros pasos</a></li><li><a href="/es-mx/guide/boards-and-columns/">Tableros y columnas</a></li><li><a href="/es-mx/guide/cards/" aria-current="page">Tarjetas</a></li><li><a href="/es-mx/guide/inside-a-card/">Dentro de una tarjeta</a></li><li><a href="/es-mx/guide/board-inside-a-card/">Un tablero dentro de una tarjeta</a></li><li><a href="/es-mx/guide/due-dates-and-reminders/">Fechas de vencimiento y recordatorios</a></li><li><a href="/es-mx/guide/tags-and-filter/">Etiquetas y filtro por etiqueta</a></li><li><a href="/es-mx/guide/archive-and-restore/">Archivar y restaurar</a></li><li><a href="/es-mx/guide/sync-and-backup/">Sincronización con iCloud y respaldo</a></li><li><a href="/es-mx/guide/free-limit-and-unlimited/">Límite gratuito y KanKan Unlimited</a></li><li><a href="/es-mx/guide/siri-and-shortcuts/">Siri y Atajos</a></li><li><a href="/es-mx/guide/mac/">KanKan en la Mac</a></li><li><a href="/es-mx/guide/settings/">Configuración</a></li><li><a href="/es-mx/guide/fix-a-problem/">Resolver un problema</a></li><li><a href="/es-mx/guide/ai-agent-access-mac/">Acceso para agentes de IA en la Mac (opcional)</a></li></ol></nav>
+<p class="meta">KanKan es un administrador de proyectos personales para iPhone y Mac. <a href="https://apps.apple.com/app/id6819729136">Descárgala en el App Store</a>. ¿Tienes otras preguntas? Lee <a href="/questions/" hreflang="en">Preguntas (EN)</a> o <a href="/es-mx/support.html">Soporte</a>, o escribe a <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">Política de privacidad (EN)</a><a href="/es-mx/support.html">Soporte</a><a href="/contact.html" hreflang="en">Reportar un problema (EN)</a><a href="/mentions-legales.html" hreflang="en">Aviso legal (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="Idioma"><a href="/guide/cards/" hreflang="en" lang="en">English</a><a href="/de/guide/cards/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/cards/" hreflang="es" lang="es-ES">Español (España)</a><a aria-current="page" href="/es-mx/guide/cards/" lang="es-MX">Español (México)</a><a href="/fr/guide/cards/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/cards/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/cards/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/cards/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/cards/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/cards/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/cards/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan es una app publicada por DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

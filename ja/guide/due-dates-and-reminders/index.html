@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>期限、リマインダー、「Today」画面 | KanKanガイド</title>
+<meta name="description" content="カードとチェックリストの項目に期限を設定し、リマインダーを選び、「Today」画面と毎日のサマリーを使います。リマインダーはiPhoneのみです。">
+<link rel="canonical" href="https://getkankan.com/ja/guide/due-dates-and-reminders/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ja/guide/due-dates-and-reminders/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="期限とリマインダー">
+<meta property="og:description" content="カードとチェックリストの項目に期限を設定し、リマインダーを選び、「Today」画面と毎日のサマリーを使います。リマインダーはiPhoneのみです。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="期限とリマインダー">
+<meta name="twitter:description" content="カードとチェックリストの項目に期限を設定し、リマインダーを選び、「Today」画面と毎日のサマリーを使います。リマインダーはiPhoneのみです。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ja/guide/due-dates-and-reminders/#article",
+      "headline": "期限とリマインダー",
+      "description": "カードとチェックリストの項目に期限を設定し、リマインダーを選び、「Today」画面と毎日のサマリーを使います。リマインダーはiPhoneのみです。",
+      "url": "https://getkankan.com/ja/guide/due-dates-and-reminders/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://getkankan.com/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://getkankan.com/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "期限とリマインダー",
+          "item": "https://getkankan.com/ja/guide/due-dates-and-reminders/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<div class="wrap">
+<header><nav aria-label="メイン"><a href="/ja/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ja/guide/">ガイド</a> <a href="/ja/support.html">サポート</a> <a href="/contact.html" hreflang="en">問題を報告</a> <a href="/privacy.html" hreflang="en">プライバシー</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/guide/">ガイド</a></li><li><a href="/ja/guide/due-dates-and-reminders/" aria-current="page">期限とリマインダー</a></li></ol></nav>
+<article class="guide">
+<h1>期限とリマインダー</h1>
+<p class="lead">どのカードやチェックリストの項目にも、期限を設定できます。リマインダーと毎日のサマリーはiPhoneだけの機能です。Macでは期限と「Today」ウインドウが表示されますが、リマインダーは送られません。</p>
+<p class="meta qa-updated">KanKan 1.1.1対応。最終更新：<time datetime="2026-12-10">2026年12月10日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#add-due-date">カードに期限を追加する</a></li><li><a href="#item-due-date">チェックリストの項目に期限を追加する</a></li><li><a href="#change-due-date">期限を変更する・外す</a></li><li><a href="#colors">期限の色の意味</a></li><li><a href="#custom-reminders">1枚のカードや1つの項目のリマインダーを選ぶ</a></li><li><a href="#default-reminders">初期設定のリマインダーを変更する</a></li><li><a href="#reminder-arrives">iPhoneにリマインダーが表示されたとき</a></li><li><a href="#today-screen">「Today」画面で期限のあるものを見る</a></li><li><a href="#today-actions">「Today」画面から項目を完了する・開く</a></li><li><a href="#daily-summary">iPhoneで毎日のサマリーを受け取る</a></li><li><a href="#related">関連情報</a></li></ul></nav>
+<h2 id="add-due-date">カードに期限を追加する</h2>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Add Due Date</strong>を選択します。</li><li><strong>Date</strong>で日付を選択します。</li><li><strong>Time</strong>で時刻を設定します。時刻を設定しない場合、期限の時刻は午前9:00になります。</li><li><strong>Reminders</strong>で、<strong>Default</strong>または<strong>Custom</strong>を選択します。</li><li><strong>Done</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>期限がカードの中とボード上に表示されます。</p>
+<p class="note"><strong>注：</strong>iPhoneでは、初めて期限を設定したときに、KanKanが通知を送る許可を求めます。リマインダーを受け取りたい場合は、通知を許可してください。</p>
+<h2 id="item-due-date">チェックリストの項目に期限を追加する</h2>
+<ol class="steps"><li>カードを開きます。</li><li>チェックリストの項目の右にある<strong>⋯</strong>ボタンを選択します。</li><li><strong>Due Date…</strong>を選択します。</li><li>日付、時刻、リマインダーを設定します。</li><li><strong>Done</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>期限が項目の下に表示されます。</p>
+<h2 id="change-due-date">期限を変更する・外す</h2>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Due</strong>の行を選択します。</li><li>日付、時刻、またはリマインダーを変更します。</li><li><strong>Done</strong>を選択します。</li></ol>
+<p>期限を外すには：</p>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Due</strong>の行を選択します。</li><li><strong>Remove Due Date</strong>を選択します。</li><li>確認のため、もう一度<strong>Remove Due Date</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>カードの期限がなくなります。KanKanはそのリマインダーを取り消します。</p>
+<h2 id="colors">期限の色の意味</h2>
+<ul><li><strong>赤</strong>（感嘆符つき）：期限を過ぎています。</li><li><strong>オレンジ</strong>：期限が24時間以内です。</li><li><strong>グレー</strong>：それ以外の期限です。</li></ul>
+<p>「Done」列のカードとチェック済みの項目は、赤やオレンジで表示されることはありません。</p>
+<h2 id="custom-reminders">1枚のカードや1つの項目のリマインダーを選ぶ</h2>
+<p>期限には、初期設定のリマインダー（期限の1日前と期限の時刻）が使われます。1枚のカードや1つのチェックリストの項目だけ、別のリマインダーを使うこともできます。</p>
+<ol class="steps"><li>カードまたは項目の期限を開きます。</li><li><strong>Reminders</strong>で、<strong>Custom</strong>を選択します。</li><li><strong>Add Reminder</strong>を選択します。</li><li><strong>Lead Time</strong>または<strong>Specific Date</strong>を選択します。</li><li><strong>Lead Time</strong>の場合は、期限の時刻の何週、何日、何時間、何分前かを設定します。</li><li><strong>Specific Date</strong>の場合は、日付と時刻を設定します。</li><li><strong>Add</strong>を選択します。</li><li><strong>Done</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong><strong>Reminders</strong>の行に、設定したリストが表示されます。</p>
+<p class="note"><strong>注：</strong>期限当日以降の日付を指定した場合、KanKanは期限の時刻にリマインダーを送ります。KanKanはこのことをウインドウでお知らせします。</p>
+<p class="note"><strong>注：</strong>カスタムのリストが空の場合、その項目にはリマインダーがありません。KanKanは「No reminders will fire for this item.」と表示します。</p>
+<h2 id="default-reminders">初期設定のリマインダーを変更する</h2>
+<p>初期設定のリマインダーは、独自のリマインダーを持たないカードとチェックリストの項目に適用されます。</p>
+<ol class="steps"><li>iPhoneで、KanKanの「Settings」を開きます。</li><li>リマインダーを追加するには、<strong>Default Reminders</strong>で<strong>Add Reminder</strong>を選択します。</li><li>リマインダーを外すには、その横のマイナスボタン（−）を選択します。</li></ol>
+<p class="note"><strong>注：</strong>初期設定のリマインダーはデバイスごとに設定します。同期されません。</p>
+<h2 id="reminder-arrives">iPhoneにリマインダーが表示されたとき</h2>
+<p>リマインダーには、カードまたは項目のタイトルと、その期限が表示されます。</p>
+<h3 class="platform">iPhoneの場合</h3>
+<ol class="steps"><li>リマインダーをタップします。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanがカードを開きます。チェックリストの項目の場合は、カードを開いてその項目を強調表示します。</p>
+<p>カードを「Done」列に移動するか、項目にチェックを付けると、リマインダーは止まります。カードをアーカイブまたは削除したときも止まります。期限より前にカードを再開または復元すると、リマインダーはまた動き始めます。</p>
+<h2 id="today-screen">「Today」画面で期限のあるものを見る</h2>
+<p>「Today」画面には、注意が必要なカードとチェックリストの項目が、4つのグループに分けて表示されます。</p>
+<ul><li><strong>Overdue</strong>：期限を過ぎたもの。</li><li><strong>Today</strong>：今日このあとが期限のもの。</li><li><strong>Forgotten</strong>：7日以上アクティビティのないカード。下の説明をご覧ください。</li><li><strong>Coming up</strong>：今後7日以内が期限のもの（日ごとのグループ）。</li></ul>
+<p>「Today」画面には「Forgotten」というグループがあります。ここには、期限がなく、7日以上アクティビティのないカードが表示されます。これらのカードは、「Doing」列か、最初の列でも「Done」列でもないほかの列にあります。「Forgotten」はカードのステータスではありません。</p>
+<h3 class="platform">iPhoneの場合</h3>
+<ol class="steps"><li>メインボードで、左上の<strong>Today</strong>ボタン（太陽）をタップします。</li></ol>
+<p>どのボードでも、<strong>More</strong>メニューを開くこともできます。次に<strong>Today</strong>をタップします。</p>
+<p>「Today」画面を閉じるには、<strong>Done</strong>をタップします。</p>
+<h3 class="platform">Macの場合</h3>
+<ol class="steps"><li><kbd>⇧⌘T</kbd>（Shift-Command-T）を押します。</li></ol>
+<p>メインボードの<strong>Today</strong>ボタンや、<strong>More</strong>メニューの<strong>Today</strong>をクリックすることもできます。</p>
+<p class="result"><strong>結果：</strong>「Today」画面が開きます。注意が必要なものが何もない場合は、「All clear」と表示されます。</p>
+<h2 id="today-actions">「Today」画面から項目を完了する・開く</h2>
+<p>各行にはメニューがあり、<strong>Open Card</strong>、<strong>Done</strong>、カードの場合は<strong>Archive</strong>があります。「Forgotten」のカードでは、メニューに<strong>Move to</strong>と最初の列の名前（たとえば<strong>Move to To Do</strong>）もあります。</p>
+<h3 class="platform">iPhoneの場合</h3>
+<ul><li>行のメニューを開くには、行を長押しします。</li><li>行を完了するには、行を左にスワイプします。次に<strong>Done</strong>をタップします。</li><li>「Forgotten」のカードを最初の列に戻すには、そのカードを右にスワイプします。</li></ul>
+<h3 class="platform">Macの場合</h3>
+<ul><li>行のメニューを開くには、行を右クリックします。</li><li>行を開くには、ダブルクリックします。Returnキーを押すこともできます。</li><li>行を完了するには、ツールバーの<strong>Mark Done</strong>をクリックします。<kbd>⌘↩</kbd>（Command-Return）を押すこともできます。</li></ul>
+<p class="note"><strong>注：</strong>チェックリストの項目で<strong>Done</strong>を選ぶと、その項目にチェックが付きます。カードで<strong>Done</strong>を選ぶと、そのカードはボードの「Done」列に移動します。</p>
+<h2 id="daily-summary">iPhoneで毎日のサマリーを受け取る</h2>
+<p>毎日のサマリーは、1日1回の通知です。期限切れのもの、今日が期限のもの、忘れられたもの、今後7日以内が期限のものの数を知らせます。初期状態でオンになっていて、時刻は午前7:00です。iPhoneだけの機能です。</p>
+<ol class="steps"><li>iPhoneで、KanKanの「Settings」を開きます。</li><li><strong>Notifications</strong>で、<strong>Daily Task Summary</strong>をオンまたはオフにします。</li><li><strong>Send at</strong>で時刻を設定します。</li></ol>
+<p class="result"><strong>結果：</strong>毎日その時刻に、「1 overdue · 2 today · 1 forgotten」のようなサマリーが届きます。期限切れ、今日が期限、忘れられたものが何もない場合は、「All clear today」と表示されます。サマリーを選択すると、「Today」画面が開きます。</p>
+<p class="note"><strong>注：</strong>通知を許可していない場合は、同じセクションで<strong>Allow Notifications</strong>を選択してください。</p>
+<h2 id="related">関連情報</h2>
+<ul><li><a href="/questions/due-dates-and-reminders/" hreflang="en">KanKanの期限とリマインダーのしくみは？（EN）</a></li><li><a href="/questions/show-which-tasks-are-urgent/" hreflang="en">いちばん急ぐカードを確認するには？（EN）</a></li><li><a href="/ja/guide/fix-a-problem/#no-reminders">ガイド：リマインダーが届かない場合</a></li><li><a href="/ja/guide/settings/">ガイド：設定</a></li></ul>
+<nav class="guide-pager" aria-label="前後のセクション"><a class="prev" href="/ja/guide/board-inside-a-card/" rel="prev"><span>前へ</span>カードの中のボード</a><a class="next" href="/ja/guide/tags-and-filter/" rel="next"><span>次へ</span>タグとタグによる絞り込み</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ja/guide/">KanKanガイド</a>：すべてのセクション</p><ol><li><a href="/ja/guide/get-started/">はじめに</a></li><li><a href="/ja/guide/boards-and-columns/">ボードと列</a></li><li><a href="/ja/guide/cards/">カード</a></li><li><a href="/ja/guide/inside-a-card/">カードの中身</a></li><li><a href="/ja/guide/board-inside-a-card/">カードの中のボード</a></li><li><a href="/ja/guide/due-dates-and-reminders/" aria-current="page">期限とリマインダー</a></li><li><a href="/ja/guide/tags-and-filter/">タグとタグによる絞り込み</a></li><li><a href="/ja/guide/archive-and-restore/">アーカイブと復元</a></li><li><a href="/ja/guide/sync-and-backup/">iCloud同期とバックアップ</a></li><li><a href="/ja/guide/free-limit-and-unlimited/">無料の上限とKanKan Unlimited</a></li><li><a href="/ja/guide/siri-and-shortcuts/">Siriとショートカット</a></li><li><a href="/ja/guide/mac/">Mac版KanKan</a></li><li><a href="/ja/guide/settings/">設定</a></li><li><a href="/ja/guide/fix-a-problem/">問題を解決する</a></li><li><a href="/ja/guide/ai-agent-access-mac/">MacのAIエージェントアクセス（オプション）</a></li></ol></nav>
+<p class="meta">KanKanは、iPhoneとMacで使える個人向けのプロジェクト管理アプリです。<a href="https://apps.apple.com/app/id6819729136">App Storeからダウンロード</a>できます。ほかに質問がある場合は、<a href="/questions/" hreflang="en">よくある質問（EN）</a>または<a href="/ja/support.html">サポート</a>をご覧ください。<a href="mailto:support@getkankan.com">support@getkankan.com</a>までメールでお問い合わせいただくこともできます。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">プライバシーポリシー（EN）</a><a href="/ja/support.html">サポート</a><a href="/contact.html" hreflang="en">問題を報告（EN）</a><a href="/mentions-legales.html" hreflang="en">法的情報（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="言語"><a href="/guide/due-dates-and-reminders/" hreflang="en" lang="en">English</a><a href="/de/guide/due-dates-and-reminders/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/due-dates-and-reminders/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/due-dates-and-reminders/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/due-dates-and-reminders/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/due-dates-and-reminders/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/due-dates-and-reminders/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/due-dates-and-reminders/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a aria-current="page" href="/ja/guide/due-dates-and-reminders/" lang="ja">日本語</a><a href="/ko/guide/due-dates-and-reminders/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/due-dates-and-reminders/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKanはDECEMBER CAPITALが提供しています。&copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

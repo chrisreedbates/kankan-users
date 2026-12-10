@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>卡片中的清单、备注和活动日志 | KanKan 指南</title>
+<meta name="description" content="KanKan 卡片内部：添加清单并勾选清单项，写下电话号码等备注，并在带日期的活动日志中记录你做过的事。">
+<link rel="canonical" href="https://getkankan.com/zh-hans/guide/inside-a-card/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/zh-hans/guide/inside-a-card/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="卡片内部：清单、备注和活动日志">
+<meta property="og:description" content="KanKan 卡片内部：添加清单并勾选清单项，写下电话号码等备注，并在带日期的活动日志中记录你做过的事。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="卡片内部：清单、备注和活动日志">
+<meta name="twitter:description" content="KanKan 卡片内部：添加清单并勾选清单项，写下电话号码等备注，并在带日期的活动日志中记录你做过的事。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/zh-hans/guide/inside-a-card/#article",
+      "headline": "卡片内部：清单、备注和活动日志",
+      "description": "KanKan 卡片内部：添加清单并勾选清单项，写下电话号码等备注，并在带日期的活动日志中记录你做过的事。",
+      "url": "https://getkankan.com/zh-hans/guide/inside-a-card/",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://getkankan.com/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "指南",
+          "item": "https://getkankan.com/zh-hans/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "卡片内部",
+          "item": "https://getkankan.com/zh-hans/guide/inside-a-card/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="wrap">
+<header><nav aria-label="主导航"><a href="/zh-hans/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/zh-hans/guide/">指南</a> <a href="/zh-hans/support.html">支持</a> <a href="/contact.html" hreflang="en">报告问题</a> <a href="/privacy.html" hreflang="en">隐私</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="面包屑导航"><ol><li><a href="/zh-hans/">首页</a></li><li><a href="/zh-hans/guide/">指南</a></li><li><a href="/zh-hans/guide/inside-a-card/" aria-current="page">卡片内部</a></li></ol></nav>
+<article class="guide">
+<h1>卡片内部：清单、备注和活动日志</h1>
+<p class="lead">在每张卡片中，你可以写下完成这张卡片所需的任务、重要的备注，以及你做过的事的日志。这样，下次你就知道从哪里接着做。</p>
+<p class="meta qa-updated">适用于 KanKan 1.1.1。最后更新：<time datetime="2026-12-10">2026 年 12 月 10 日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">本页内容</p><ul><li><a href="#add-item">添加清单项</a></li><li><a href="#check-off">勾选清单项</a></li><li><a href="#show-done">显示或隐藏已勾选的项</a></li><li><a href="#edit-item">编辑清单项</a></li><li><a href="#order-items">更改清单项的顺序</a></li><li><a href="#delete-item">删除清单项</a></li><li><a href="#item-to-card">把清单项变成卡片</a></li><li><a href="#add-notes">添加备注</a></li><li><a href="#add-log-line">在活动日志中添加一行</a></li><li><a href="#log-contents">活动日志包含哪些内容</a></li><li><a href="#edit-log-line">编辑或删除活动日志中的一行</a></li><li><a href="#related">相关内容</a></li></ul></nav>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/card-detail-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/card-detail.png" width="1320" height="2868" loading="lazy" decoding="async" alt="卡片“Plan a birthday party”：标签为 family 和 home，备注为“Saturday, 3 pm. Twelve guests”，清单进度为 3/5。未完成的项 Buy decorations 和 Buy candles 在最上面。已勾选的项 Send invitations、Book the venue 和 Order the cake 在最下面。"></picture></figure>
+<h2 id="add-item">添加清单项</h2>
+<p>用清单列出完成这张卡片必须做的任务。每个清单项是一项任务。</p>
+<ol class="steps"><li>打开卡片。</li><li>在 <strong>Checklist</strong> 部分，选择 <strong>Add item</strong>。</li><li>输入清单项。</li><li>按下 Return 键。</li><li>要再添加一项，请输入它。</li><li>按下 Return 键。</li></ol>
+<p class="result"><strong>结果：</strong>清单标题显示两个数字：已勾选的项数和全部项数，例如“0 / 3”。看板上的卡片也显示相同的数字。</p>
+<p class="note"><strong>注意：</strong>清单项不计入免费额度。</p>
+<h2 id="check-off">勾选清单项</h2>
+<ol class="steps"><li>选择清单项左侧的圆圈。</li></ol>
+<p class="result"><strong>结果：</strong>该项移到未完成项的下方。KanKan 会在活动日志中添加一行，例如“Ticked: Book the venue”。在 iPhone 上，该项的提醒会停止。</p>
+<p>要取消勾选某一项，请再次选择圆圈。KanKan 会添加一行，例如“Un-ticked: Book the venue”。</p>
+<p class="note"><strong>注意：</strong>勾选所有项后，卡片不会移动。请你自己把卡片移到“Done”列。</p>
+<h2 id="show-done">显示或隐藏已勾选的项</h2>
+<p>勾选一项后，未完成项的下方会出现一行，例如“3 done”。选择这一行即可显示或隐藏已勾选的项。</p>
+<p>当你勾选超过 3 项时，KanKan 会隐藏已勾选的项。KanKan 会在这台设备上记住你对每张卡片的选择。</p>
+<h2 id="edit-item">编辑清单项</h2>
+<ol class="steps"><li>选择清单项的文字。</li><li>输入更改。</li></ol>
+<p class="result"><strong>结果：</strong>你停止输入 1.5 秒后，KanKan 会保存更改。当你按下 Return 键或离开该字段时，它也会保存。</p>
+<h2 id="order-items">更改清单项的顺序</h2>
+<h3 class="platform">在 iPhone 上</h3>
+<ol class="steps"><li>按住清单项。</li><li>向上或向下拖动它。</li></ol>
+<p>当清单有两项或更多项时，你也可以轻点清单标题中的 <strong>Edit</strong>。</p>
+<h3 class="platform">在 Mac 上</h3>
+<ol class="steps"><li>点按清单项右侧的 <strong>⋯</strong> 按钮。</li><li>点按 <strong>Move Up</strong> 或 <strong>Move Down</strong>。</li></ol>
+<p class="note"><strong>注意：</strong>清单项只能在自己所在的组内移动：未完成的项，或已勾选的项。</p>
+<h2 id="delete-item">删除清单项</h2>
+<h3 class="platform">在 iPhone 上</h3>
+<ol class="steps"><li>在清单项上向左轻扫。</li><li>轻点 <strong>Delete</strong>。</li></ol>
+<h3 class="platform">在 Mac 上</h3>
+<ol class="steps"><li>右键点按清单项。你也可以点按清单项右侧的 <strong>⋯</strong> 按钮。</li><li>点按 <strong>Delete</strong>。</li></ol>
+<h2 id="item-to-card">把清单项变成卡片</h2>
+<p>当某个清单项变大时，你可以把它变成这张卡片内部看板上的一张卡片。内部看板是卡片里的看板。请参阅<a href="/zh-hans/guide/board-inside-a-card/#promote">把清单项变成卡片</a>。</p>
+<h2 id="add-notes">添加备注</h2>
+<p>用备注保存你想记下的信息，例如联系方式、订单号或重要名称。</p>
+<ol class="steps"><li>打开卡片。</li><li>在 <strong>Notes</strong> 部分，选择空白字段。字段中显示 <strong>Add notes…</strong>。</li><li>输入你的备注。</li></ol>
+<p class="result"><strong>结果：</strong>KanKan 会自动保存你的备注。没有“保存”按钮。</p>
+<p class="note"><strong>注意：</strong>如果两台设备同时更改了备注，KanKan 会保存两个版本并告诉你。</p>
+<h2 id="add-log-line">在活动日志中添加一行</h2>
+<p>活动日志是一份带日期的记录，记下你在这张卡片上做过的事。停止工作之前写下一行。这样，下次你就知道从哪里开始。</p>
+<ol class="steps"><li>打开卡片。</li><li>在 <strong>Activity</strong> 部分，选择显示 <strong>What did you do?</strong> 的字段。</li><li>输入你做了什么，例如“给供应商打了电话。零件下周到。”</li><li>按下 Return 键。你也可以选择向上箭头按钮。</li></ol>
+<p class="result"><strong>结果：</strong>这一行显示在日志的最上面，并带有日期和时间，例如“28-Aug-2026 14:32”。</p>
+<h2 id="log-contents">活动日志包含哪些内容</h2>
+<ul><li>你输入的行。</li><li>每次你把卡片移到另一列时添加的“Moved:”行。当 KanKan 替你移动项目卡片（带有内部看板的卡片）时，不会添加记录行。</li><li>每次你勾选或取消勾选清单项时添加的“Ticked:”或“Un-ticked:”行。</li><li>AI 助手所做的更改，并带有助手的名称。只有当你在 Mac 上为 AI 助手授予访问权限时才会出现。请参阅<a href="/zh-hans/guide/ai-agent-access-mac/">Mac 上的 AI 智能体访问</a>。</li></ul>
+<p>你所做的其他更改不会添加记录行。例如，更改备注、标签或截止日期都不会添加记录行。</p>
+<p>最新的行在最上面。KanKan 先显示 3 行。要查看更多行，请选择 <strong>Show more</strong> 或 <strong>Show all</strong>。</p>
+<h2 id="edit-log-line">编辑或删除活动日志中的一行</h2>
+<h3 class="platform">在 iPhone 上</h3>
+<ol class="steps"><li>按住这一行。</li><li>轻点 <strong>Edit</strong> 或 <strong>Delete</strong>。</li></ol>
+<h3 class="platform">在 Mac 上</h3>
+<ol class="steps"><li>右键点按这一行。</li><li>点按 <strong>Edit</strong> 或 <strong>Delete</strong>。</li></ol>
+<p>要编辑，请更改文字，然后选择 <strong>Save</strong>。要删除，请在消息“Delete this line?”中选择 <strong>Delete</strong>。</p>
+<p class="result"><strong>结果：</strong>KanKan 会在已编辑行的日期旁显示“edited”。</p>
+<p class="note"><strong>注意：</strong>你只能编辑自己输入的行。你可以删除任何手动输入的行。你不能编辑或删除 KanKan 写入的行，例如“Moved:”。已删除的行无法恢复。</p>
+<h2 id="related">相关内容</h2>
+<ul><li><a href="/questions/how-to-break-a-big-project-into-steps/" hreflang="en">如何把大项目拆分成步骤？（EN）</a></li><li><a href="/questions/pick-up-a-project-where-you-left-off/" hreflang="en">中断之后如何继续一个项目？（EN）</a></li><li><a href="/questions/work-log-app-for-mac/" hreflang="en">有适用于 Mac 和 iPhone 的工作日志 App 吗？（EN）</a></li><li><a href="/zh-hans/guide/board-inside-a-card/">指南：卡片里的看板</a></li></ul>
+<nav class="guide-pager" aria-label="上一节和下一节"><a class="prev" href="/zh-hans/guide/cards/" rel="prev"><span>上一节</span>卡片</a><a class="next" href="/zh-hans/guide/board-inside-a-card/" rel="next"><span>下一节</span>卡片里的看板</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/zh-hans/guide/">KanKan 指南</a>：所有章节</p><ol><li><a href="/zh-hans/guide/get-started/">入门</a></li><li><a href="/zh-hans/guide/boards-and-columns/">看板和列</a></li><li><a href="/zh-hans/guide/cards/">卡片</a></li><li><a href="/zh-hans/guide/inside-a-card/" aria-current="page">卡片内部</a></li><li><a href="/zh-hans/guide/board-inside-a-card/">卡片里的看板</a></li><li><a href="/zh-hans/guide/due-dates-and-reminders/">截止日期和提醒</a></li><li><a href="/zh-hans/guide/tags-and-filter/">标签和按标签筛选</a></li><li><a href="/zh-hans/guide/archive-and-restore/">归档和恢复</a></li><li><a href="/zh-hans/guide/sync-and-backup/">iCloud 同步和备份</a></li><li><a href="/zh-hans/guide/free-limit-and-unlimited/">免费额度和 KanKan Unlimited</a></li><li><a href="/zh-hans/guide/siri-and-shortcuts/">Siri 和快捷指令</a></li><li><a href="/zh-hans/guide/mac/">Mac 版 KanKan</a></li><li><a href="/zh-hans/guide/settings/">设置</a></li><li><a href="/zh-hans/guide/fix-a-problem/">解决问题</a></li><li><a href="/zh-hans/guide/ai-agent-access-mac/">Mac 上的 AI 智能体访问（可选）</a></li></ol></nav>
+<p class="meta">KanKan 是一款适用于 iPhone 和 Mac 的个人项目管理工具。<a href="https://apps.apple.com/app/id6819729136">在 App Store 下载</a>。还有其他问题？请阅读<a href="/questions/" hreflang="en">问答（EN）</a>或<a href="/zh-hans/support.html">支持</a>页面，或发送邮件至 <a href="mailto:support@getkankan.com">support@getkankan.com</a>。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">隐私政策（EN）</a><a href="/zh-hans/support.html">支持</a><a href="/contact.html" hreflang="en">报告问题（EN）</a><a href="/mentions-legales.html" hreflang="en">法律声明（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="语言"><a href="/guide/inside-a-card/" hreflang="en" lang="en">English</a><a href="/de/guide/inside-a-card/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/inside-a-card/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/inside-a-card/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/inside-a-card/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/inside-a-card/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/inside-a-card/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/inside-a-card/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/inside-a-card/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/inside-a-card/" hreflang="ko" lang="ko">한국어</a><a aria-current="page" href="/zh-hans/guide/inside-a-card/" lang="zh-Hans">简体中文</a></nav><p>KanKan 由 DECEMBER CAPITAL 发布。&copy; 2026 DECEMBER CAPITAL。</p></footer>
+</div>
+</body>
+</html>

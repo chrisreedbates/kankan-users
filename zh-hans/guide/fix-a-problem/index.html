@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>KanKan 故障排除：解决问题 | KanKan 指南</title>
+<meta name="description" content="KanKan 常见问题的解决方法：收不到提醒、卡片不移到“Done”列、卡片不见了、同步、购买和保存错误。">
+<link rel="canonical" href="https://getkankan.com/zh-hans/guide/fix-a-problem/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/zh-hans/guide/fix-a-problem/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="解决问题">
+<meta property="og:description" content="KanKan 常见问题的解决方法：收不到提醒、卡片不移到“Done”列、卡片不见了、同步、购买和保存错误。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="解决问题">
+<meta name="twitter:description" content="KanKan 常见问题的解决方法：收不到提醒、卡片不移到“Done”列、卡片不见了、同步、购买和保存错误。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/zh-hans/guide/fix-a-problem/#article",
+      "headline": "解决问题",
+      "description": "KanKan 常见问题的解决方法：收不到提醒、卡片不移到“Done”列、卡片不见了、同步、购买和保存错误。",
+      "url": "https://getkankan.com/zh-hans/guide/fix-a-problem/",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://getkankan.com/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "指南",
+          "item": "https://getkankan.com/zh-hans/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "解决问题",
+          "item": "https://getkankan.com/zh-hans/guide/fix-a-problem/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="wrap">
+<header><nav aria-label="主导航"><a href="/zh-hans/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/zh-hans/guide/">指南</a> <a href="/zh-hans/support.html">支持</a> <a href="/contact.html" hreflang="en">报告问题</a> <a href="/privacy.html" hreflang="en">隐私</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="面包屑导航"><ol><li><a href="/zh-hans/">首页</a></li><li><a href="/zh-hans/guide/">指南</a></li><li><a href="/zh-hans/guide/fix-a-problem/" aria-current="page">解决问题</a></li></ol></nav>
+<article class="guide">
+<h1>解决问题</h1>
+<p class="lead">找到你遇到的问题或看到的消息，然后按照步骤操作。</p>
+<p class="meta qa-updated">适用于 KanKan 1.1.1。最后更新：<time datetime="2026-12-10">2026 年 12 月 10 日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">本页内容</p><ul><li><a href="#no-reminders">如果你在 iPhone 上收不到提醒</a></li><li><a href="#no-reminders-mac">如果你在 Mac 上收不到提醒</a></li><li><a href="#open-work">如果卡片没有移到“Done”列</a></li><li><a href="#cant-do-that">如果你看到“Can't Do That”</a></li><li><a href="#missing-cards">如果看板上缺少卡片</a></li><li><a href="#cant-add-card">如果你无法添加卡片</a></li><li><a href="#read-only">如果你无法更改卡片或看板</a></li><li><a href="#sync">如果同步没有开始</a></li><li><a href="#save-error">如果 KanKan 无法保存更改</a></li><li><a href="#stopped">如果 KanKan 意外停止</a></li><li><a href="#cannot-open">如果 KanKan 无法打开你的数据</a></li><li><a href="#purchase">如果购买或恢复购买不起作用</a></li><li><a href="#get-help">寻求帮助</a></li><li><a href="#related">相关内容</a></li></ul></nav>
+<h2 id="no-reminders">如果你在 iPhone 上收不到提醒</h2>
+<p>如果 KanKan 的通知已关闭，KanKan 中的“Settings”和截止日期界面会显示以下消息：</p>
+<blockquote class="ui-msg"><p>Notifications are off — due dates still work, but reminders won't fire.</p></blockquote>
+<ol class="steps"><li>选择 <strong>Turn On in Settings</strong>。</li><li>打开 KanKan 的通知。</li></ol>
+<p>如果你没有收到某张卡片的提醒，请检查以下几点：</p>
+<ul><li>“Done”列中的卡片、已勾选的项和已归档的卡片都不会发送提醒。</li><li>自定义提醒列表为空的截止日期不会发送提醒。</li></ul>
+<h2 id="no-reminders-mac">如果你在 Mac 上收不到提醒</h2>
+<p>KanKan 就是这样设计的。Mac 不发送提醒，也不发送每日摘要。它会显示截止日期和“Today”窗口。只有 iPhone App 会发送提醒。</p>
+<h2 id="open-work">如果卡片没有移到“Done”列</h2>
+<p>如果卡片的内部看板（卡片里的看板）上有未完成的卡片，KanKan 会显示“This Card Has Open Work”。</p>
+<ol class="steps"><li>选择 <strong>Complete Open Items</strong>、<strong>Archive Instead</strong> 或 <strong>Move to Done Anyway</strong>。</li></ol>
+<p>关于每个按钮的作用，请参阅<a href="/zh-hans/guide/board-inside-a-card/#move-to-done">把有未完成工作的项目卡片移到“Done”列</a>。</p>
+<h2 id="cant-do-that">如果你看到“Can't Do That”</h2>
+<div class="guide-table"><table><thead><tr><th scope="col">消息</th><th scope="col">该怎么做</th></tr></thead><tbody><tr><td>“Reopen a card on its board to reopen this card.”</td><td>把这张卡片内部看板上的一张卡片移出“Done”列。</td></tr><tr><td>“This is the Done column. Make another column the Done column first, then delete this one.”</td><td>在另一列上选择 <strong>Make Done Column</strong>。请参阅<a href="/zh-hans/guide/boards-and-columns/#done-column">把某列设为“Done”列</a>。</td></tr><tr><td>“A board needs at least two columns: the Done column and one other.”</td><td>先添加一列，或者不要删除这一列。</td></tr></tbody></table></div>
+<h2 id="missing-cards">如果看板上缺少卡片</h2>
+<ol class="steps"><li>查找标题下方的 Focus 标签条，例如“Focus: 家居”。</li><li>如果你看到了它，请选择标签条上的 <strong>×</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>看板再次显示所有卡片。</p>
+<p>如果仍然找不到卡片，请在看板的 <strong>Archived</strong> 列表中查找。也请在你的卡片的内部看板上查找。</p>
+<h2 id="cant-add-card">如果你无法添加卡片</h2>
+<div class="guide-table"><table><thead><tr><th scope="col">你看到的内容</th><th scope="col">该怎么做</th></tr></thead><tbody><tr><td>“KanKan Unlimited”界面打开。</td><td>你已有 10 张未归档的卡片。请归档已完成的卡片，或参阅 <a href="/zh-hans/guide/free-limit-and-unlimited/">KanKan Unlimited</a>。</td></tr><tr><td>“Checking your subscription. Your title is still here; try again shortly.”</td><td>KanKan 还没有完成对你订阅的检查。请稍候，然后再试一次。</td></tr><tr><td>“Couldn't Add Card”</td><td>KanKan 没有删除你的标题。请再试一次。</td></tr></tbody></table></div>
+<h2 id="read-only">如果你无法更改卡片或看板</h2>
+<p>已归档的卡片会显示“This card is archived”。要更改这张卡片，请选择 <strong>Restore</strong>。</p>
+<p>已归档项目中的卡片会显示“A parent project is archived”。已归档卡片中的看板会显示“This board is inside an archived project.”。请先恢复已归档的项目卡片。</p>
+<h2 id="sync">如果同步没有开始</h2>
+<ol class="steps"><li>确保每台设备上 KanKan 的“Settings”中都已打开 <strong>iCloud Sync</strong>。</li><li>确保每台设备上都已登录 iCloud。</li><li>关闭 KanKan。在 Mac 上，请退出 KanKan。</li><li>再次打开 KanKan。</li></ol>
+<p>如果你看到“iCloud Sync: waiting for iCloud account.”，请在这台设备上登录 iCloud。</p>
+<p>如果你看到“iCloud Sync: could not start — running local-only.”，KanKan 只使用这台设备上的数据。请从“Settings”中报告问题。</p>
+<h2 id="save-error">如果 KanKan 无法保存更改</h2>
+<h3>“Couldn't Save Changes”</h3>
+<ol class="steps"><li>选择 <strong>OK</strong>。</li><li>再次进行更改。</li></ol>
+<p>要告诉我们这个问题，请选择 <strong>Report This</strong>。</p>
+<h3>“KanKan Can't Save Right Now”</h3>
+<ol class="steps"><li>关闭 KanKan。在 Mac 上，请退出 KanKan。</li><li>再次打开 KanKan。</li><li>再次进行更改。</li></ol>
+<h2 id="stopped">如果 KanKan 意外停止</h2>
+<p>下次打开 KanKan 时，会有一条横幅询问“KanKan stopped unexpectedly last time. Send a report?”。</p>
+<ul><li>要查看并发送报告，请选择 <strong>Report</strong>。</li><li>要关闭横幅，请选择 <strong>Not Now</strong>。</li></ul>
+<h2 id="cannot-open">如果 KanKan 无法打开你的数据</h2>
+<p>如果 KanKan 启动时无法打开你的数据，你会看到“KanKan could not open your data.”界面。该界面说明你的数据仍在你的设备上，KanKan 没有删除它。</p>
+<p>该界面会告诉你该怎么做。它包含以下按钮中的两个或三个：</p>
+<ul><li><strong>Try Again</strong>：KanKan 再次尝试打开你的数据。</li><li><strong>Export a Copy of My Data</strong>：KanKan 把你的数据文件复制到你选择的文件夹中。并非每个界面上都有这个按钮。</li><li><strong>Report a Problem</strong>：KanKan 显示一份你可以发送给我们的报告。</li></ul>
+<ol class="steps"><li>阅读界面上的说明。</li><li>如果界面让你先导出副本，请选择 <strong>Export a Copy of My Data</strong>。</li><li>为副本选择一个文件夹。</li><li>选择 <strong>Try Again</strong>。</li><li>如果 KanKan 仍然无法打开你的数据，请选择 <strong>Report a Problem</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>KanKan 会告诉你它复制了什么，以及复制到了哪个文件夹。</p>
+<p class="note caution"><strong>警告：</strong>在 iPhone 上，不要删除 KanKan App。这样做会删除你的数据。</p>
+<h2 id="purchase">如果购买或恢复购买不起作用</h2>
+<div class="guide-table"><table><thead><tr><th scope="col">消息</th><th scope="col">该怎么做</th></tr></thead><tbody><tr><td>“Your purchase is awaiting approval.”</td><td>请等待。Apple 确认后，Unlimited 访问权限才会开始。</td></tr><tr><td>“No active Unlimited subscription was found.”</td><td>再次选择 <strong>Restore Purchases</strong>。如果再次失败，请选择 <strong>Manage Subscription</strong> 打开你的 App Store 订阅。</td></tr><tr><td>“The App Store could not be reached. Please try again.”</td><td>确保你的设备已连接到互联网，然后再试一次。</td></tr><tr><td>“The purchase could not be verified. Please try restoring purchases.”</td><td>选择 <strong>Restore Purchases</strong>。</td></tr><tr><td>“Loading App Store price…”</td><td>请等待价格显示。</td></tr><tr><td>“The App Store price is unavailable right now.”</td><td>选择 <strong>Try Again</strong>。</td></tr><tr><td><strong>Check Subscription Again</strong> 按钮</td><td>KanKan 无法检查你的订阅。请选择 <strong>Check Subscription Again</strong>。</td></tr></tbody></table></div>
+<h2 id="get-help">寻求帮助</h2>
+<ul><li>在 KanKan 中打开“Settings”，然后选择 <strong>Report a Problem…</strong>。</li><li>使用<a href="/contact.html" hreflang="en">报告问题（EN）</a>页面。</li><li>发送邮件至 <a href="mailto:support@getkankan.com">support@getkankan.com</a>。请说明你使用的设备和 App 版本。</li></ul>
+<h2 id="related">相关内容</h2>
+<ul><li><a href="/zh-hans/support.html">支持</a></li><li><a href="/questions/sync-kankan-between-iphone-and-mac/" hreflang="en">如何在 iPhone 和 Mac 之间同步 KanKan？（EN）</a></li><li><a href="/questions/due-dates-and-reminders/" hreflang="en">KanKan 中的截止日期和提醒如何运作？（EN）</a></li><li><a href="/zh-hans/guide/settings/">指南：设置</a></li></ul>
+<nav class="guide-pager" aria-label="上一节和下一节"><a class="prev" href="/zh-hans/guide/settings/" rel="prev"><span>上一节</span>设置</a><a class="next" href="/zh-hans/guide/ai-agent-access-mac/" rel="next"><span>下一节</span>Mac 上的 AI 智能体访问（可选）</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/zh-hans/guide/">KanKan 指南</a>：所有章节</p><ol><li><a href="/zh-hans/guide/get-started/">入门</a></li><li><a href="/zh-hans/guide/boards-and-columns/">看板和列</a></li><li><a href="/zh-hans/guide/cards/">卡片</a></li><li><a href="/zh-hans/guide/inside-a-card/">卡片内部</a></li><li><a href="/zh-hans/guide/board-inside-a-card/">卡片里的看板</a></li><li><a href="/zh-hans/guide/due-dates-and-reminders/">截止日期和提醒</a></li><li><a href="/zh-hans/guide/tags-and-filter/">标签和按标签筛选</a></li><li><a href="/zh-hans/guide/archive-and-restore/">归档和恢复</a></li><li><a href="/zh-hans/guide/sync-and-backup/">iCloud 同步和备份</a></li><li><a href="/zh-hans/guide/free-limit-and-unlimited/">免费额度和 KanKan Unlimited</a></li><li><a href="/zh-hans/guide/siri-and-shortcuts/">Siri 和快捷指令</a></li><li><a href="/zh-hans/guide/mac/">Mac 版 KanKan</a></li><li><a href="/zh-hans/guide/settings/">设置</a></li><li><a href="/zh-hans/guide/fix-a-problem/" aria-current="page">解决问题</a></li><li><a href="/zh-hans/guide/ai-agent-access-mac/">Mac 上的 AI 智能体访问（可选）</a></li></ol></nav>
+<p class="meta">KanKan 是一款适用于 iPhone 和 Mac 的个人项目管理工具。<a href="https://apps.apple.com/app/id6819729136">在 App Store 下载</a>。还有其他问题？请阅读<a href="/questions/" hreflang="en">问答（EN）</a>或<a href="/zh-hans/support.html">支持</a>页面，或发送邮件至 <a href="mailto:support@getkankan.com">support@getkankan.com</a>。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">隐私政策（EN）</a><a href="/zh-hans/support.html">支持</a><a href="/contact.html" hreflang="en">报告问题（EN）</a><a href="/mentions-legales.html" hreflang="en">法律声明（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="语言"><a href="/guide/fix-a-problem/" hreflang="en" lang="en">English</a><a href="/de/guide/fix-a-problem/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/fix-a-problem/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/fix-a-problem/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/fix-a-problem/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/fix-a-problem/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/fix-a-problem/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/fix-a-problem/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/fix-a-problem/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/fix-a-problem/" hreflang="ko" lang="ko">한국어</a><a aria-current="page" href="/zh-hans/guide/fix-a-problem/" lang="zh-Hans">简体中文</a></nav><p>KanKan 由 DECEMBER CAPITAL 发布。&copy; 2026 DECEMBER CAPITAL。</p></footer>
+</div>
+</body>
+</html>

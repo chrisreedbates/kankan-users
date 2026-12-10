@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Een bord in een kaart (kanbanbord) | KanKan-handleiding</title>
+<meta name="description" content="Geef een groot project een eigen bord in de kaart. Lees hoe KanKan de status van de projectkaart bepaalt, en hoe je het bord opent, gebruikt en weghaalt.">
+<link rel="canonical" href="https://getkankan.com/nl/guide/board-inside-a-card/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/nl/guide/board-inside-a-card/">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Een bord in een kaart">
+<meta property="og:description" content="Geef een groot project een eigen bord in de kaart. Lees hoe KanKan de status van de projectkaart bepaalt, en hoe je het bord opent, gebruikt en weghaalt.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Het app-icoon van KanKan, de Engelse kop &ldquo;Pick up exactly where you left off.&rdquo; en de regel: Personal project manager for iPhone and Mac.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="Een bord in een kaart">
+<meta name="twitter:description" content="Geef een groot project een eigen bord in de kaart. Lees hoe KanKan de status van de projectkaart bepaalt, en hoe je het bord opent, gebruikt en weghaalt.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="Het app-icoon van KanKan, de Engelse kop &ldquo;Pick up exactly where you left off.&rdquo; en de regel: Personal project manager for iPhone and Mac.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/nl/guide/board-inside-a-card/#article",
+      "headline": "Een bord in een kaart",
+      "description": "Geef een groot project een eigen bord in de kaart. Lees hoe KanKan de status van de projectkaart bepaalt, en hoe je het bord opent, gebruikt en weghaalt.",
+      "url": "https://getkankan.com/nl/guide/board-inside-a-card/",
+      "inLanguage": "nl",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://getkankan.com/nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Handleiding",
+          "item": "https://getkankan.com/nl/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Een bord in een kaart",
+          "item": "https://getkankan.com/nl/guide/board-inside-a-card/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a>
+<div class="wrap">
+<header><nav aria-label="Hoofdmenu"><a href="/nl/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/nl/guide/">Handleiding</a> <a href="/nl/support.html">Support</a> <a href="/contact.html" hreflang="en">Probleem melden</a> <a href="/privacy.html" hreflang="en">Privacy</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Kruimelpad"><ol><li><a href="/nl/">Home</a></li><li><a href="/nl/guide/">Handleiding</a></li><li><a href="/nl/guide/board-inside-a-card/" aria-current="page">Een bord in een kaart</a></li></ol></nav>
+<article class="guide">
+<h1>Een bord in een kaart</h1>
+<p class="lead">Een groot project kan een eigen bord bevatten: het bord in de kaart. Een kaart met een eigen bord is een projectkaart. Jij verplaatst de kaarten op het bord in de kaart. KanKan verplaatst de projectkaart.</p>
+<p class="meta qa-updated">Voor KanKan 1.1.1. Laatst bijgewerkt: <time datetime="2026-12-10">10 december 2026</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">Op deze pagina</p><ul><li><a href="#status">Zo bepaalt KanKan de status van een projectkaart</a></li><li><a href="#add-board">Een bord aan een kaart toevoegen</a></li><li><a href="#use-board">Kaarten toevoegen en verplaatsen op het bord in de kaart</a></li><li><a href="#open-full-board">Het volledige bord openen</a></li><li><a href="#go-back">Teruggaan naar het hogere bord</a></li><li><a href="#promote">Een checklistitem omzetten in een kaart</a></li><li><a href="#move-to-done">Een projectkaart met open werk naar de kolom ‘Done’ verplaatsen</a></li><li><a href="#reopen">Een afgeronde projectkaart heropenen</a></li><li><a href="#rename-board">Een bord in een kaart hernoemen</a></li><li><a href="#remove-board">Het bord uit een kaart weghalen</a></li><li><a href="#related">Zie ook</a></li></ul></nav>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/sub-board-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/sub-board.png" width="1320" height="2868" loading="lazy" decoding="async" alt="De kaart Plan the garden. De status is Doing, bepaald door het eigen bord. Daaronder het eigen bord van de kaart, 2 van 4 klaar: de kolom ‘To Do’ bevat Plant tomatoes, de kolom ‘Doing’ bevat Build raised beds, deadline Nov 21, 2026, checklist 2 van 4, en de kolom ‘Done’ begint aan de rechterrand. Onder het bord: Add Due Date en de tags home en home/garden."></picture></figure>
+<h2 id="status">Zo bepaalt KanKan de status van een projectkaart</h2>
+<p>De projectkaart toont de voortgang van het bord in de kaart, bijvoorbeeld ‘2 / 4’.</p>
+<p>Voorbeeld: de kaart ‘Het huis schilderen’ staat in de kolom ‘To Do’ van My Board. Je voegt er een bord aan toe, met de kaarten ‘Verf kopen’ en ‘De keuken schilderen’. ‘Het huis schilderen’ is nu een projectkaart.</p>
+<p>KanKan gebruikt deze regels:</p>
+<ol><li>Zolang het bord in de kaart kaarten bevat, bepaalt KanKan de status van ‘Het huis schilderen’. De regel <strong>Status</strong> toont ‘Set by its board.’</li><li>Een leeg bord in een kaart wijzigt de status niet.</li><li>Je verplaatst ‘Verf kopen’ van de kolom ‘To Do’ naar de kolom ‘Doing’ van het bord in de kaart. KanKan verplaatst ‘Het huis schilderen’ naar de kolom ‘Doing’ van My Board.</li><li>Je verplaatst beide kaarten naar de kolom ‘Done’ van het bord in de kaart. KanKan verplaatst ‘Het huis schilderen’ naar de kolom ‘Done’ van My Board.</li><li>Gearchiveerde kaarten op het bord in de kaart tellen niet mee.</li><li>Je kunt ‘Het huis schilderen’ niet met de hand uit de kolom ‘Done’ halen. KanKan toont ‘Can't Do That’ en ‘Reopen a card on its board to reopen this card.’</li><li>Wil je ‘Het huis schilderen’ heropenen, haal dan een van de kaarten ervan uit de kolom ‘Done’ van het bord in de kaart. KanKan verplaatst ‘Het huis schilderen’ naar de kolom ‘Doing’.</li><li>‘Het huis schilderen’ kan zelf op het bord van een grotere projectkaart staan, bijvoorbeeld ‘Het huis opknappen’. Gaat ‘Het huis schilderen’ als laatste open kaart daar naar de kolom ‘Done’, dan verplaatst KanKan ook ‘Het huis opknappen’ naar de kolom ‘Done’.</li><li>Verplaats je ‘Het huis schilderen’ naar de kolom ‘Done’ terwijl ‘Verf kopen’ nog open is, dan vraagt KanKan het je eerst. Zie <a href="#move-to-done">Een projectkaart met open werk naar de kolom ‘Done’ verplaatsen</a>.</li><li>KanKan voegt geen regel toe aan de activiteitenlog als het een projectkaart verplaatst.</li></ol>
+<p>In deze regels is de eerste kolom de eerste kolom die niet de kolom ‘Done’ is. Een projectkaart gaat naar de kolom ‘Doing’ als een kaart op het bord in de kaart die eerste kolom verlaat.</p>
+<h2 id="add-board">Een bord aan een kaart toevoegen</h2>
+<ol class="steps"><li>Open de kaart.</li><li>Kies in het onderdeel <strong>Board</strong> de optie <strong>Add Board</strong>.</li></ol>
+<p class="result"><strong>Resultaat:</strong> De kaart heeft een eigen bord met drie kolommen: ‘To Do’, ‘Doing’ en ‘Done’. De kaart blijft in zijn kolom. Het bord staat klein in de kaart.</p>
+<p>In de kaart toont elke kolom van het bord maximaal 3 kaarten op iPhone en maximaal 5 kaarten op Mac. Kies de regel ‘more’ onder een kolom om alle kaarten in die kolom te zien.</p>
+<p class="note"><strong>Let op:</strong> Open je een leeg bord in een kaart op het volledige scherm, dan zie je ‘Nothing here yet’ en de knop <strong>Add Your First Card</strong>.</p>
+<h2 id="use-board">Kaarten toevoegen en verplaatsen op het bord in de kaart</h2>
+<p>Je kunt kaarten op het bord in de kaart toevoegen, slepen en openen. Het kaartmenu werkt daar ook. Volg dezelfde stappen als op je hoofdbord. Zie <a href="/nl/guide/cards/">Kaarten</a>.</p>
+<p class="note"><strong>Let op:</strong> Elke kaart op een bord in een kaart telt mee voor de gratis limiet.</p>
+<h2 id="open-full-board">Het volledige bord openen</h2>
+<ol class="steps"><li>Open de kaart.</li><li>Kies in de kop <strong>Board</strong> de vergrootknop (<strong>Open Full Board</strong>).</li></ol>
+<p class="result"><strong>Resultaat:</strong> Het bord in de kaart vult het scherm. De titel ervan is de titel van de kaart.</p>
+<p>De kop <strong>Board</strong> heeft ook een knop <strong>⋯</strong>. Die opent het menu <strong>Board Actions</strong>, dat ook <strong>Open Full Board</strong> bevat.</p>
+<p>Op Mac kun je ook op <kbd>⌘⇧Return</kbd> (Command-Shift-Return) drukken.</p>
+<h2 id="go-back">Teruggaan naar het hogere bord</h2>
+<ol class="steps"><li>Gebruik de terugknop bovenaan het bord.</li></ol>
+<p>Op een bord dat twee of meer niveaus dieper ligt, staat onder de titel een pad. Kies een naam in het pad om dat bord te openen.</p>
+<h2 id="promote">Een checklistitem omzetten in een kaart</h2>
+<p>Is een checklistitem groot, zet het dan om in een kaart op het bord in de kaart.</p>
+<ol class="steps"><li>Open de kaart.</li><li>Kies de knop <strong>⋯</strong> rechts van het checklistitem.</li><li>Kies <strong>Promote to Card…</strong>.</li><li>Heeft de kaart nog geen eigen bord, kies dan <strong>Create Board &amp; Move</strong>.</li></ol>
+<p class="result"><strong>Resultaat:</strong> Het item is nu een kaart onderaan de eerste kolom die niet de kolom ‘Done’ is. De nieuwe kaart heeft de tekst, de deadline en de herinneringen van het item. Het item verdwijnt uit de checklist. Stond de projectkaart in de kolom ‘Done’, dan heropent KanKan hem.</p>
+<p class="note"><strong>Let op:</strong> De nieuwe kaart telt mee voor de gratis limiet.</p>
+<h2 id="move-to-done">Een projectkaart met open werk naar de kolom ‘Done’ verplaatsen</h2>
+<p>Verplaats je een projectkaart naar de kolom ‘Done’ terwijl het bord in de kaart nog open kaarten heeft, dan vraagt KanKan het je eerst. De melding is ‘This Card Has Open Work’. Bijvoorbeeld:</p>
+<blockquote class="ui-msg"><p>“Plan the garden” has 2 open cards on its board. Complete them, archive the card instead, or move it to Done as-is.</p></blockquote>
+<p>Kies een van deze opties:</p>
+<ul><li><strong>Complete Open Items</strong> rondt elke open kaart op het bord in de kaart af, op elk niveau.</li><li><strong>Archive Instead</strong> archiveert de projectkaart.</li><li><strong>Move to Done Anyway</strong> verplaatst de kaart naar de kolom ‘Done’. De kaarten op het bord in de kaart blijven open. De regel ‘Status’ toont ‘Marked done manually — its board still has open work.’</li><li><strong>Cancel</strong> wijzigt niets.</li></ul>
+<h2 id="reopen">Een afgeronde projectkaart heropenen</h2>
+<ol class="steps"><li>Open het volledige bord van de projectkaart.</li><li>Haal een kaart op dat bord uit de kolom ‘Done’.</li></ol>
+<p class="result"><strong>Resultaat:</strong> KanKan verplaatst de projectkaart naar de kolom ‘Doing’.</p>
+<h2 id="rename-board">Een bord in een kaart hernoemen</h2>
+<p>Een bord in een kaart heeft de titel van de kaart. Wil je het bord hernoemen, hernoem dan de kaart.</p>
+<h2 id="remove-board">Het bord uit een kaart weghalen</h2>
+<p>Haal het bord in de kaart weg als je het niet nodig hebt. De kaart blijft.</p>
+<ol class="steps"><li>Open de kaart.</li><li>Kies in de kop <strong>Board</strong> de knop <strong>⋯</strong>.</li><li>Kies <strong>Remove Board…</strong>.</li><li>Kies een van de knoppen in de melding. De tabel hieronder vertelt wat elke knop doet.</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">Situatie</th><th scope="col">Wat er gebeurt</th></tr></thead><tbody><tr><td>Het bord in de kaart is leeg, en je kiest <strong>Remove</strong>.</td><td>KanKan haalt het bord en de kolommen ervan weg. De kaart blijft in zijn kolom.</td></tr><tr><td>Het bord in de kaart bevat kaarten, en je kiest <strong>Move</strong> met het aantal kaarten, bijvoorbeeld <strong>Move 4 Cards to My Board</strong>.</td><td>De kaarten gaan naar het bord waarop de projectkaart staat. KanKan meldt hoeveel kaarten zijn verplaatst. De kaart heeft geen eigen bord meer.</td></tr><tr><td>Het bord in de kaart bevat kaarten, en je kiest <strong>Delete Board</strong> met het aantal kaarten, bijvoorbeeld <strong>Delete Board and 4 Cards</strong>.</td><td>KanKan verwijdert het bord en de kaarten erop definitief. De kaart heeft geen eigen bord meer.</td></tr><tr><td>Je kiest <strong>Cancel</strong>.</td><td>Er verandert niets.</td></tr></tbody></table></div>
+<p>Als kaarten worden verplaatst, gaan kaarten uit de kolom ‘Done’ naar de kolom ‘Done’. Kaarten uit een kolom met dezelfde naam gaan naar die kolom. Alle andere kaarten gaan naar de eerste kolom die niet de kolom ‘Done’ is.</p>
+<p class="note caution"><strong>Pas op:</strong> Wil je de kaarten houden, kies dan <strong>Move</strong>. Je kunt een verwijdering niet ongedaan maken. Je kunt verplaatste kaarten niet terugzetten op een bord in een kaart.</p>
+<p>Je kunt ook <strong>Remove Board…</strong> kiezen in het menu <strong>More</strong> van het volledige bord. Op Mac heeft de menubalk ook <strong>Card › Remove Board…</strong>.</p>
+<h2 id="related">Zie ook</h2>
+<ul><li><a href="/questions/kanban-board-inside-a-card/" hreflang="en">Kan een kaart een eigen bord bevatten? (EN)</a></li><li><a href="/questions/how-to-break-a-big-project-into-steps/" hreflang="en">Hoe verdeel ik een groot project in stappen? (EN)</a></li><li><a href="/nl/guide/inside-a-card/">Handleiding: In een kaart</a></li><li><a href="/nl/guide/archive-and-restore/">Handleiding: Archiveren en terugzetten</a></li></ul>
+<nav class="guide-pager" aria-label="Vorig en volgend onderdeel"><a class="prev" href="/nl/guide/inside-a-card/" rel="prev"><span>Vorige</span>In een kaart</a><a class="next" href="/nl/guide/due-dates-and-reminders/" rel="next"><span>Volgende</span>Deadlines en herinneringen</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/nl/guide/">KanKan-handleiding</a>: alle onderdelen</p><ol><li><a href="/nl/guide/get-started/">Aan de slag</a></li><li><a href="/nl/guide/boards-and-columns/">Borden en kolommen</a></li><li><a href="/nl/guide/cards/">Kaarten</a></li><li><a href="/nl/guide/inside-a-card/">In een kaart</a></li><li><a href="/nl/guide/board-inside-a-card/" aria-current="page">Een bord in een kaart</a></li><li><a href="/nl/guide/due-dates-and-reminders/">Deadlines en herinneringen</a></li><li><a href="/nl/guide/tags-and-filter/">Tags en filteren op tag</a></li><li><a href="/nl/guide/archive-and-restore/">Archiveren en terugzetten</a></li><li><a href="/nl/guide/sync-and-backup/">iCloud-synchronisatie en back-up</a></li><li><a href="/nl/guide/free-limit-and-unlimited/">Gratis limiet en KanKan Unlimited</a></li><li><a href="/nl/guide/siri-and-shortcuts/">Siri en Opdrachten</a></li><li><a href="/nl/guide/mac/">KanKan op de Mac</a></li><li><a href="/nl/guide/settings/">Instellingen</a></li><li><a href="/nl/guide/fix-a-problem/">Een probleem oplossen</a></li><li><a href="/nl/guide/ai-agent-access-mac/">AI-agenttoegang op de Mac (optioneel)</a></li></ol></nav>
+<p class="meta">KanKan is een persoonlijke projectmanager voor iPhone en Mac. <a href="https://apps.apple.com/app/id6819729136">Download de app in de App Store</a>. Nog vragen? Lees <a href="/questions/" hreflang="en">Vragen (EN)</a> of <a href="/nl/support.html">Support</a>, of mail naar <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">Privacybeleid (EN)</a><a href="/nl/support.html">Support</a><a href="/contact.html" hreflang="en">Probleem melden (EN)</a><a href="/mentions-legales.html" hreflang="en">Juridische informatie (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="Taal"><a href="/guide/board-inside-a-card/" hreflang="en" lang="en">English</a><a href="/de/guide/board-inside-a-card/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/board-inside-a-card/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/board-inside-a-card/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/board-inside-a-card/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/board-inside-a-card/" hreflang="it" lang="it">Italiano</a><a aria-current="page" href="/nl/guide/board-inside-a-card/" lang="nl">Nederlands</a><a href="/pt-br/guide/board-inside-a-card/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/board-inside-a-card/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/board-inside-a-card/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/board-inside-a-card/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan wordt uitgegeven door DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

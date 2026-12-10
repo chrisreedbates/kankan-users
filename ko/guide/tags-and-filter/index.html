@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>KanKan의 태그와 태그 필터 | KanKan 가이드</title>
+<meta name="description" content="KanKan에서 태그와 하위 태그를 추가하고, Focus 메뉴로 모든 보드를 태그별로 필터링하는 방법.">
+<link rel="canonical" href="https://getkankan.com/ko/guide/tags-and-filter/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ko/guide/tags-and-filter/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="태그와 태그 필터">
+<meta property="og:description" content="KanKan에서 태그와 하위 태그를 추가하고, Focus 메뉴로 모든 보드를 태그별로 필터링하는 방법.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="태그와 태그 필터">
+<meta name="twitter:description" content="KanKan에서 태그와 하위 태그를 추가하고, Focus 메뉴로 모든 보드를 태그별로 필터링하는 방법.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ko/guide/tags-and-filter/#article",
+      "headline": "태그와 태그 필터",
+      "description": "KanKan에서 태그와 하위 태그를 추가하고, Focus 메뉴로 모든 보드를 태그별로 필터링하는 방법.",
+      "url": "https://getkankan.com/ko/guide/tags-and-filter/",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://getkankan.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://getkankan.com/ko/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "태그와 태그 필터",
+          "item": "https://getkankan.com/ko/guide/tags-and-filter/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap">
+<header><nav aria-label="주 메뉴"><a href="/ko/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ko/guide/">가이드</a> <a href="/ko/support.html">지원</a> <a href="/contact.html" hreflang="en">문제 신고</a> <a href="/privacy.html" hreflang="en">개인정보</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="이동 경로"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/guide/">가이드</a></li><li><a href="/ko/guide/tags-and-filter/" aria-current="page">태그와 태그 필터</a></li></ol></nav>
+<article class="guide">
+<h1>태그와 태그 필터</h1>
+<p class="lead">태그는 카드를 업무, 집, 가족 같은 그룹으로 나눕니다. 보드를 필터링해서, 선택한 태그가 붙은 카드만 보이게 할 수 있습니다.</p>
+<p class="meta qa-updated">KanKan 1.1.1 기준. 마지막 업데이트: <time datetime="2026-12-10">2026년 12월 10일</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">이 페이지의 내용</p><ul><li><a href="#add-tag">카드에 태그 추가하기</a></li><li><a href="#remove-tag">카드에서 태그 제거하기</a></li><li><a href="#nested-tags">태그를 다른 태그 안에 넣기</a></li><li><a href="#filter">태그로 보드 필터링하기</a></li><li><a href="#filter-rules">필터의 작동 방식</a></li><li><a href="#clear-filter">모든 카드 다시 보기</a></li><li><a href="#manage-tags">태그 이름 바꾸기, 옮기기, 삭제하기</a></li><li><a href="#related">관련 항목</a></li></ul></nav>
+<h2 id="add-tag">카드에 태그 추가하기</h2>
+<h3>카드에서</h3>
+<ol class="steps"><li>카드를 여세요.</li><li><strong>Tags</strong> 섹션에서 <strong>Add tag…</strong>를 선택하세요.</li><li>태그 이름을 입력하세요.</li><li>목록에서 태그를 선택하세요. 태그가 없으면 새 이름이 붙은 <strong>Create</strong>를 선택하세요.</li></ol>
+<p>Return 키를 눌러 태그를 추가해도 됩니다.</p>
+<h3>보드에서</h3>
+<ol class="steps"><li><a href="/ko/guide/cards/#card-menu">카드 메뉴</a>를 여세요.</li><li><strong>Tags</strong>를 선택하세요.</li><li>태그를 선택하세요.</li></ol>
+<p>보드에서 새 태그를 만들려면:</p>
+<ol class="steps"><li><a href="/ko/guide/cards/#card-menu">카드 메뉴</a>를 여세요.</li><li><strong>Tags</strong>를 선택하세요.</li><li><strong>New Tag…</strong>를 선택하세요.</li><li>이름을 입력하세요.</li><li><strong>Add</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 보드의 카드에 태그가 표시됩니다. 보드의 카드에는 태그가 최대 3개까지 보입니다.</p>
+<p class="note"><strong>참고:</strong> 태그에는 색상이 없습니다.</p>
+<h2 id="remove-tag">카드에서 태그 제거하기</h2>
+<ol class="steps"><li>카드를 여세요.</li><li><strong>Tags</strong> 섹션에서 태그의 <strong>×</strong>를 선택하세요.</li></ol>
+<p>카드 메뉴를 열고 <strong>Tags</strong>를 선택한 다음, 체크된 태그를 선택해도 됩니다.</p>
+<h2 id="nested-tags">태그를 다른 태그 안에 넣기</h2>
+<p>하위 태그는 다른 태그 안에 있는 태그입니다. 예를 들어 ‘집’ 안의 ‘정원’입니다. 하위 태그를 만들려면 단계 사이에 슬래시를 입력하세요. 예: ‘집/정원’. 없는 단계는 KanKan이 만듭니다.</p>
+<ul><li>태그는 최대 4단계까지 둘 수 있습니다.</li><li>태그 이름은 1~60자이며, 슬래시나 줄 바꿈을 쓸 수 없습니다.</li><li>같은 단계에 있는 두 태그는 이름이 같을 수 없습니다.</li></ul>
+<h2 id="filter">태그로 보드 필터링하기</h2>
+<p><strong>Focus</strong> 메뉴를 쓰면 선택한 태그가 붙은 카드만 보입니다.</p>
+<ol class="steps"><li>보드 맨 위의 <strong>Focus</strong> 버튼을 선택하세요.</li><li>보고 싶은 태그를 체크하세요.</li><li>태그가 없는 카드도 보려면 <strong>No Tags</strong>를 체크하세요.</li></ol>
+<p>모든 태그를 체크하려면 <strong>Select All</strong>을 선택하세요. 메뉴에 체크한 태그 수가 표시됩니다. 예: ‘2 selected’. 태그의 하위 태그를 보려면 그 태그를 펼치세요.</p>
+<h3 class="platform">iPhone에서</h3>
+<ol class="steps"><li><strong>Done</strong>을 탭하세요.</li></ol>
+<h3 class="platform">Mac에서</h3>
+<ol class="steps"><li>Esc 키를 누르세요.</li></ol>
+<p class="result"><strong>결과:</strong> 모든 보드에 체크한 태그가 붙은 카드만 보입니다. 머리글 아래의 Focus 라벨에 태그가 표시됩니다. 예: ‘Focus: 심부름, 집’.</p>
+<p><strong>Focus</strong> 메뉴를 다시 열려면 Focus 라벨을 선택하세요.</p>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/focus-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/focus.png" width="1320" height="2868" loading="lazy" decoding="async" alt="Focus 시트가 열린 My Board, 2 selected. errands와 home 태그는 체크되어 있고 family는 체크되어 있지 않습니다. home은 펼쳐져 있어 하위 태그 garden이 보이며, 함께 체크되어 있습니다. No Tags는 체크되어 있지 않습니다. 시트 뒤에는 Focus: errands, home 라벨과 일치하는 카드만 보입니다: ‘To Do’ 열에는 Move house, Renew passport, Book dentist가 있고, ‘Doing’ 열에는 Plan the garden과 Plan a birthday party가 있습니다."></picture></figure>
+<h2 id="filter-rules">필터의 작동 방식</h2>
+<ul><li>필터는 체크한 태그가 하나도 없는 카드를 가립니다. 화면에서만 가립니다. KanKan은 카드를 삭제하거나 바꾸지 않습니다.</li><li>체크한 태그에는 그 하위 태그가 모두 포함됩니다.</li><li>안쪽 보드(카드 안의 보드)의 카드는 프로젝트 카드의 태그도 가진 것으로 간주됩니다. 프로젝트 카드는 안쪽 보드가 들어 있는 카드입니다. 예를 들어 프로젝트 카드 ‘집 페인트칠하기’에 ‘집’ 태그가 있습니다. ‘집’을 체크하면 그 안쪽 보드의 카드가 모두 화면에 남습니다.</li><li>필터는 모든 보드와 카드 안의 안쪽 보드에 적용됩니다.</li><li>필터는 진행률 숫자, 프로젝트 카드의 상태, 알림을 바꾸지 않습니다. 이것들은 가려진 카드를 포함한 모든 카드를 기준으로 합니다.</li><li>열 머리글의 숫자는 보이는 카드만 셉니다.</li><li>보관된 카드 안의 보드는 필터링되지 않습니다.</li><li>KanKan을 닫아도 필터는 이 기기에 유지됩니다. 필터는 동기화되지 않습니다.</li></ul>
+<p class="note"><strong>참고:</strong> 태그를 정확히 하나만 체크하면, 새로 추가하는 카드마다 그 태그가 붙습니다.</p>
+<h2 id="clear-filter">모든 카드 다시 보기</h2>
+<ol class="steps"><li>머리글 아래 Focus 라벨의 <strong>×</strong>를 선택하세요.</li></ol>
+<p><strong>Focus</strong> 메뉴를 열고 <strong>Unselect All</strong>을 선택해도 됩니다.</p>
+<p class="result"><strong>결과:</strong> 모든 보드에 다시 모든 카드가 보입니다.</p>
+<h2 id="manage-tags">태그 이름 바꾸기, 옮기기, 삭제하기</h2>
+<ol class="steps"><li>‘Settings’를 여세요.</li><li><strong>Tags</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> ‘Tags’ 화면에 모든 태그와, 태그마다 그 태그가 붙은 카드 수가 표시됩니다.</p>
+<h3>태그 추가하기</h3>
+<ol class="steps"><li><strong>+</strong>를 선택하세요.</li><li>이름이나 경로를 입력하세요. 예: ‘집/정원’.</li><li><strong>Create</strong>를 선택하세요.</li></ol>
+<h3>태그 이름 바꾸기</h3>
+<ol class="steps"><li>태그 이름을 선택하세요.</li><li>새 이름을 입력하세요.</li></ol>
+<h3>태그 옮기기</h3>
+<ol class="steps"><li>태그의 <strong>⋯</strong> 버튼을 선택하세요.</li><li><strong>Move Under…</strong>를 선택하세요.</li><li>태그를 선택하거나 <strong>Top Level</strong>을 선택하세요.</li></ol>
+<p>태그의 이동 핸들을 잡고 다른 태그 위로 드래그해도 됩니다.</p>
+<h3>태그 삭제하기</h3>
+<ol class="steps"><li>태그의 <strong>⋯</strong> 버튼을 선택하세요.</li><li><strong>Delete…</strong>를 선택하세요.</li><li><strong>Delete Tag</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> KanKan이 태그를 삭제합니다. 어떤 카드에도 그 태그가 없어집니다. 그 하위 태그는 한 단계 위로 옮겨집니다.</p>
+<h3 class="platform">Mac에서</h3>
+<p>태그를 오른쪽 클릭해서 메뉴를 열 수도 있습니다.</p>
+<h2 id="related">관련 항목</h2>
+<ul><li><a href="/questions/filter-kanban-board-by-tag/" hreflang="en">태그로 보드를 필터링하려면? (EN)</a></li><li><a href="/questions/create-nest-rename-delete-tags/" hreflang="en">태그를 만들고, 이름을 바꾸고, 삭제하려면? (EN)</a></li><li><a href="/questions/show-which-tasks-are-urgent/" hreflang="en">가장 급한 카드를 보려면? (EN)</a></li><li><a href="/ko/guide/fix-a-problem/#missing-cards">가이드: 보드에서 카드가 보이지 않는 경우</a></li></ul>
+<nav class="guide-pager" aria-label="이전 및 다음 섹션"><a class="prev" href="/ko/guide/due-dates-and-reminders/" rel="prev"><span>이전</span>마감일과 알림</a><a class="next" href="/ko/guide/archive-and-restore/" rel="next"><span>다음</span>보관과 복원</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ko/guide/">KanKan 가이드</a>: 모든 섹션</p><ol><li><a href="/ko/guide/get-started/">시작하기</a></li><li><a href="/ko/guide/boards-and-columns/">보드와 열</a></li><li><a href="/ko/guide/cards/">카드</a></li><li><a href="/ko/guide/inside-a-card/">카드 안의 내용</a></li><li><a href="/ko/guide/board-inside-a-card/">카드 안의 보드</a></li><li><a href="/ko/guide/due-dates-and-reminders/">마감일과 알림</a></li><li><a href="/ko/guide/tags-and-filter/" aria-current="page">태그와 태그 필터</a></li><li><a href="/ko/guide/archive-and-restore/">보관과 복원</a></li><li><a href="/ko/guide/sync-and-backup/">iCloud 동기화와 백업</a></li><li><a href="/ko/guide/free-limit-and-unlimited/">무료 한도와 KanKan Unlimited</a></li><li><a href="/ko/guide/siri-and-shortcuts/">Siri와 단축어</a></li><li><a href="/ko/guide/mac/">Mac에서 KanKan 쓰기</a></li><li><a href="/ko/guide/settings/">설정</a></li><li><a href="/ko/guide/fix-a-problem/">문제 해결</a></li><li><a href="/ko/guide/ai-agent-access-mac/">Mac의 AI 에이전트 접근(선택 사항)</a></li></ol></nav>
+<p class="meta">KanKan은 iPhone과 Mac에서 쓰는 개인 프로젝트 매니저입니다. <a href="https://apps.apple.com/app/id6819729136">App Store에서 받으세요</a>. 다른 질문이 있나요? <a href="/questions/" hreflang="en">질문 (EN)</a> 또는 <a href="/ko/support.html">지원</a> 페이지를 읽거나, <a href="mailto:support@getkankan.com">support@getkankan.com</a>으로 이메일을 보내 주세요.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">개인정보 처리방침 (EN)</a><a href="/ko/support.html">지원</a><a href="/contact.html" hreflang="en">문제 신고 (EN)</a><a href="/mentions-legales.html" hreflang="en">법적 고지 (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="언어"><a href="/guide/tags-and-filter/" hreflang="en" lang="en">English</a><a href="/de/guide/tags-and-filter/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/tags-and-filter/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/tags-and-filter/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/tags-and-filter/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/tags-and-filter/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/tags-and-filter/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/tags-and-filter/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/tags-and-filter/" hreflang="ja" lang="ja">日本語</a><a aria-current="page" href="/ko/guide/tags-and-filter/" lang="ko">한국어</a><a href="/zh-hans/guide/tags-and-filter/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan은 DECEMBER CAPITAL이 배포합니다. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

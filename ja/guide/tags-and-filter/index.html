@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>タグとFocusで絞り込み | KanKanガイド</title>
+<meta name="description" content="KanKanでカードにタグとサブタグを付け、Focusメニューですべてのボードをタグで絞り込みます。タグの名前変更、移動、削除も説明します。">
+<link rel="canonical" href="https://getkankan.com/ja/guide/tags-and-filter/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ja/guide/tags-and-filter/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="タグとタグによる絞り込み">
+<meta property="og:description" content="KanKanでカードにタグとサブタグを付け、Focusメニューですべてのボードをタグで絞り込みます。タグの名前変更、移動、削除も説明します。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="タグとタグによる絞り込み">
+<meta name="twitter:description" content="KanKanでカードにタグとサブタグを付け、Focusメニューですべてのボードをタグで絞り込みます。タグの名前変更、移動、削除も説明します。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ja/guide/tags-and-filter/#article",
+      "headline": "タグとタグによる絞り込み",
+      "description": "KanKanでカードにタグとサブタグを付け、Focusメニューですべてのボードをタグで絞り込みます。タグの名前変更、移動、削除も説明します。",
+      "url": "https://getkankan.com/ja/guide/tags-and-filter/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://getkankan.com/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://getkankan.com/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "タグとタグによる絞り込み",
+          "item": "https://getkankan.com/ja/guide/tags-and-filter/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<div class="wrap">
+<header><nav aria-label="メイン"><a href="/ja/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ja/guide/">ガイド</a> <a href="/ja/support.html">サポート</a> <a href="/contact.html" hreflang="en">問題を報告</a> <a href="/privacy.html" hreflang="en">プライバシー</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/guide/">ガイド</a></li><li><a href="/ja/guide/tags-and-filter/" aria-current="page">タグとタグによる絞り込み</a></li></ol></nav>
+<article class="guide">
+<h1>タグとタグによる絞り込み</h1>
+<p class="lead">タグを使うと、カードをグループに分けられます。たとえば「仕事」「家」「家族」などです。選んだタグが付いたカードだけを表示するように、ボードを絞り込むこともできます。</p>
+<p class="meta qa-updated">KanKan 1.1.1対応。最終更新：<time datetime="2026-12-10">2026年12月10日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#add-tag">カードにタグを追加する</a></li><li><a href="#remove-tag">カードからタグを外す</a></li><li><a href="#nested-tags">タグを別のタグの中に入れる</a></li><li><a href="#filter">ボードをタグで絞り込む</a></li><li><a href="#filter-rules">絞り込みのしくみ</a></li><li><a href="#clear-filter">すべてのカードをもう一度表示する</a></li><li><a href="#manage-tags">タグの名前を変更する・移動する・削除する</a></li><li><a href="#related">関連情報</a></li></ul></nav>
+<h2 id="add-tag">カードにタグを追加する</h2>
+<h3>カードから追加する</h3>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Tags</strong>セクションで、<strong>Add tag…</strong>を選択します。</li><li>タグの名前を入力します。</li><li>リストでタグを選択します。そのタグがない場合は、新しい名前のついた<strong>Create</strong>を選択します。</li></ol>
+<p>Returnキーを押してタグを追加することもできます。</p>
+<h3>ボードから追加する</h3>
+<ol class="steps"><li><a href="/ja/guide/cards/#card-menu">カードメニュー</a>を開きます。</li><li><strong>Tags</strong>を選択します。</li><li>タグを選択します。</li></ol>
+<p>ボードから新しいタグを作成するには：</p>
+<ol class="steps"><li><a href="/ja/guide/cards/#card-menu">カードメニュー</a>を開きます。</li><li><strong>Tags</strong>を選択します。</li><li><strong>New Tag…</strong>を選択します。</li><li>名前を入力します。</li><li><strong>Add</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>ボード上のカードにタグが表示されます。ボード上のカードに表示されるタグは3つまでです。</p>
+<p class="note"><strong>注：</strong>タグに色はありません。</p>
+<h2 id="remove-tag">カードからタグを外す</h2>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Tags</strong>セクションで、タグの<strong>×</strong>を選択します。</li></ol>
+<p>カードメニューを開いて<strong>Tags</strong>を選択し、チェックが付いたタグを選択することもできます。</p>
+<h2 id="nested-tags">タグを別のタグの中に入れる</h2>
+<p>サブタグとは、別のタグの中にあるタグです。たとえば「家」の中の「庭」です。サブタグを作成するには、階層の間にスラッシュを入力します。たとえば「家/庭」です。足りない階層はKanKanが作成します。</p>
+<ul><li>タグは4階層まで作れます。</li><li>タグの名前は1〜60文字で、スラッシュや改行は使えません。</li><li>同じ階層にある2つのタグに、同じ名前は付けられません。</li></ul>
+<h2 id="filter">ボードをタグで絞り込む</h2>
+<p><strong>Focus</strong>メニューを使うと、選んだタグが付いたカードだけを表示できます。</p>
+<ol class="steps"><li>ボード上部の<strong>Focus</strong>ボタンを選択します。</li><li>見たいタグにチェックを付けます。</li><li>タグのないカードも表示するには、<strong>No Tags</strong>にチェックを付けます。</li></ol>
+<p>すべてのタグにチェックを付けるには、<strong>Select All</strong>を選択します。メニューには、チェックを付けたタグの数が表示されます。たとえば「2 selected」です。タグのサブタグを見るには、そのタグを展開します。</p>
+<h3 class="platform">iPhoneの場合</h3>
+<ol class="steps"><li><strong>Done</strong>をタップします。</li></ol>
+<h3 class="platform">Macの場合</h3>
+<ol class="steps"><li>Escキーを押します。</li></ol>
+<p class="result"><strong>結果：</strong>どのボードにも、チェックを付けたタグのあるカードだけが表示されます。ヘッダーの下のFocusラベルにタグが表示されます。たとえば「Focus: 用事, 家」です。</p>
+<p><strong>Focus</strong>メニューをもう一度開くには、Focusラベルを選択します。</p>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/focus-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/focus.png" width="1320" height="2868" loading="lazy" decoding="async" alt="「My Board」でFocusシートが開いていて、「2 selected」と表示されています。タグ「errands」と「home」にチェックが付いていて、「family」には付いていません。「home」は展開されていて、サブタグ「garden」にも一緒にチェックが付いています。「No Tags」にはチェックが付いていません。シートの後ろには「Focus: errands, home」というラベルと、条件に合うカードだけが見えます：「To Do」列に「Move house」「Renew passport」「Book dentist」、「Doing」列に「Plan the garden」と「Plan a birthday party」。"></picture></figure>
+<h2 id="filter-rules">絞り込みのしくみ</h2>
+<ul><li>チェックを付けたタグが1つもないカードは、絞り込みで隠れます。隠れるのは画面上だけです。KanKanはカードを削除も変更もしません。</li><li>チェックを付けたタグには、そのすべてのサブタグが含まれます。</li><li>中のボード（カードの中のボード）のカードは、プロジェクトカードのタグも付いているものとして扱われます。プロジェクトカードとは、中のボードを含むカードです。たとえば、プロジェクトカード「家を塗装する」にタグ「家」が付いているとします。「家」にチェックを付けると、その中のボードのカードはすべて画面に残ります。</li><li>絞り込みは、すべてのボードと、カードの中のボードに適用されます。</li><li>絞り込みは、進み具合の数、プロジェクトカードのステータス、リマインダーを変えません。これらには、隠れたカードも含めてすべてのカードが使われます。</li><li>列のヘッダーの数は、表示されているカードだけを数えます。</li><li>アーカイブしたカードの中のボードは、絞り込まれることはありません。</li><li>KanKanを閉じても、絞り込みはこのデバイスで有効なままです。同期はされません。</li></ul>
+<p class="note"><strong>注：</strong>タグに1つだけチェックを付けているときは、新しく追加するカードにそのタグが付きます。</p>
+<h2 id="clear-filter">すべてのカードをもう一度表示する</h2>
+<ol class="steps"><li>ヘッダーの下にあるFocusラベルの<strong>×</strong>を選択します。</li></ol>
+<p><strong>Focus</strong>メニューを開いて、<strong>Unselect All</strong>を選択することもできます。</p>
+<p class="result"><strong>結果：</strong>どのボードにも、またすべてのカードが表示されます。</p>
+<h2 id="manage-tags">タグの名前を変更する・移動する・削除する</h2>
+<ol class="steps"><li>「Settings」を開きます。</li><li><strong>Tags</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>「Tags」画面に、すべてのタグと、各タグが付いたカードの枚数が表示されます。</p>
+<h3>タグを追加する</h3>
+<ol class="steps"><li><strong>+</strong>を選択します。</li><li>名前またはパスを入力します。たとえば「家/庭」です。</li><li><strong>Create</strong>を選択します。</li></ol>
+<h3>タグの名前を変更する</h3>
+<ol class="steps"><li>タグの名前を選択します。</li><li>新しい名前を入力します。</li></ol>
+<h3>タグを移動する</h3>
+<ol class="steps"><li>タグの<strong>⋯</strong>ボタンを選択します。</li><li><strong>Move Under…</strong>を選択します。</li><li>タグ、または<strong>Top Level</strong>を選択します。</li></ol>
+<p>タグの移動ハンドルをドラッグして、別のタグの上に置くこともできます。</p>
+<h3>タグを削除する</h3>
+<ol class="steps"><li>タグの<strong>⋯</strong>ボタンを選択します。</li><li><strong>Delete…</strong>を選択します。</li><li><strong>Delete Tag</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanはタグを削除します。そのタグはどのカードからもなくなります。サブタグは1つ上の階層に移動します。</p>
+<h3 class="platform">Macの場合</h3>
+<p>タグを右クリックして、そのメニューを開くこともできます。</p>
+<h2 id="related">関連情報</h2>
+<ul><li><a href="/questions/filter-kanban-board-by-tag/" hreflang="en">ボードをタグで絞り込むには？（EN）</a></li><li><a href="/questions/create-nest-rename-delete-tags/" hreflang="en">タグを作成、名前変更、削除するには？（EN）</a></li><li><a href="/questions/show-which-tasks-are-urgent/" hreflang="en">いちばん急ぐカードを確認するには？（EN）</a></li><li><a href="/ja/guide/fix-a-problem/#missing-cards">ガイド：ボードにカードが見当たらない場合</a></li></ul>
+<nav class="guide-pager" aria-label="前後のセクション"><a class="prev" href="/ja/guide/due-dates-and-reminders/" rel="prev"><span>前へ</span>期限とリマインダー</a><a class="next" href="/ja/guide/archive-and-restore/" rel="next"><span>次へ</span>アーカイブと復元</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ja/guide/">KanKanガイド</a>：すべてのセクション</p><ol><li><a href="/ja/guide/get-started/">はじめに</a></li><li><a href="/ja/guide/boards-and-columns/">ボードと列</a></li><li><a href="/ja/guide/cards/">カード</a></li><li><a href="/ja/guide/inside-a-card/">カードの中身</a></li><li><a href="/ja/guide/board-inside-a-card/">カードの中のボード</a></li><li><a href="/ja/guide/due-dates-and-reminders/">期限とリマインダー</a></li><li><a href="/ja/guide/tags-and-filter/" aria-current="page">タグとタグによる絞り込み</a></li><li><a href="/ja/guide/archive-and-restore/">アーカイブと復元</a></li><li><a href="/ja/guide/sync-and-backup/">iCloud同期とバックアップ</a></li><li><a href="/ja/guide/free-limit-and-unlimited/">無料の上限とKanKan Unlimited</a></li><li><a href="/ja/guide/siri-and-shortcuts/">Siriとショートカット</a></li><li><a href="/ja/guide/mac/">Mac版KanKan</a></li><li><a href="/ja/guide/settings/">設定</a></li><li><a href="/ja/guide/fix-a-problem/">問題を解決する</a></li><li><a href="/ja/guide/ai-agent-access-mac/">MacのAIエージェントアクセス（オプション）</a></li></ol></nav>
+<p class="meta">KanKanは、iPhoneとMacで使える個人向けのプロジェクト管理アプリです。<a href="https://apps.apple.com/app/id6819729136">App Storeからダウンロード</a>できます。ほかに質問がある場合は、<a href="/questions/" hreflang="en">よくある質問（EN）</a>または<a href="/ja/support.html">サポート</a>をご覧ください。<a href="mailto:support@getkankan.com">support@getkankan.com</a>までメールでお問い合わせいただくこともできます。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">プライバシーポリシー（EN）</a><a href="/ja/support.html">サポート</a><a href="/contact.html" hreflang="en">問題を報告（EN）</a><a href="/mentions-legales.html" hreflang="en">法的情報（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="言語"><a href="/guide/tags-and-filter/" hreflang="en" lang="en">English</a><a href="/de/guide/tags-and-filter/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/tags-and-filter/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/tags-and-filter/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/tags-and-filter/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/tags-and-filter/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/tags-and-filter/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/tags-and-filter/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a aria-current="page" href="/ja/guide/tags-and-filter/" lang="ja">日本語</a><a href="/ko/guide/tags-and-filter/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/tags-and-filter/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKanはDECEMBER CAPITALが提供しています。&copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

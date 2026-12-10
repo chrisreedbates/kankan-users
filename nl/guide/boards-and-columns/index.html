@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Borden en kolommen beheren | KanKan-handleiding</title>
+<meta name="description" content="Geef je bord een andere naam, en voeg kolommen toe, hernoem, verplaats of verwijder ze. Zo werkt de kolom ‘Done’ en zo ga je van bord naar bord.">
+<link rel="canonical" href="https://getkankan.com/nl/guide/boards-and-columns/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/nl/guide/boards-and-columns/">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Borden en kolommen">
+<meta property="og:description" content="Geef je bord een andere naam, en voeg kolommen toe, hernoem, verplaats of verwijder ze. Zo werkt de kolom ‘Done’ en zo ga je van bord naar bord.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Het app-icoon van KanKan, de Engelse kop &ldquo;Pick up exactly where you left off.&rdquo; en de regel: Personal project manager for iPhone and Mac.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="Borden en kolommen">
+<meta name="twitter:description" content="Geef je bord een andere naam, en voeg kolommen toe, hernoem, verplaats of verwijder ze. Zo werkt de kolom ‘Done’ en zo ga je van bord naar bord.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="Het app-icoon van KanKan, de Engelse kop &ldquo;Pick up exactly where you left off.&rdquo; en de regel: Personal project manager for iPhone and Mac.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/nl/guide/boards-and-columns/#article",
+      "headline": "Borden en kolommen",
+      "description": "Geef je bord een andere naam, en voeg kolommen toe, hernoem, verplaats of verwijder ze. Zo werkt de kolom ‘Done’ en zo ga je van bord naar bord.",
+      "url": "https://getkankan.com/nl/guide/boards-and-columns/",
+      "inLanguage": "nl",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://getkankan.com/nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Handleiding",
+          "item": "https://getkankan.com/nl/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Borden en kolommen",
+          "item": "https://getkankan.com/nl/guide/boards-and-columns/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a>
+<div class="wrap">
+<header><nav aria-label="Hoofdmenu"><a href="/nl/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/nl/guide/">Handleiding</a> <a href="/nl/support.html">Support</a> <a href="/contact.html" hreflang="en">Probleem melden</a> <a href="/privacy.html" hreflang="en">Privacy</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Kruimelpad"><ol><li><a href="/nl/">Home</a></li><li><a href="/nl/guide/">Handleiding</a></li><li><a href="/nl/guide/boards-and-columns/" aria-current="page">Borden en kolommen</a></li></ol></nav>
+<article class="guide">
+<h1>Borden en kolommen</h1>
+<p class="lead">Een bord bevat je kaarten in kolommen. Deze pagina laat zien hoe je je bord en de kolommen ervan wijzigt.</p>
+<p class="meta qa-updated">Voor KanKan 1.1.1. Laatst bijgewerkt: <time datetime="2026-12-10">10 december 2026</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">Op deze pagina</p><ul><li><a href="#about-boards">Over borden</a></li><li><a href="#rename-board">Het hoofdbord hernoemen</a></li><li><a href="#move-between-boards">Van bord naar bord gaan</a></li><li><a href="#add-column">Een kolom toevoegen</a></li><li><a href="#column-menu">Het kolommenu openen</a></li><li><a href="#rename-column">Een kolom hernoemen</a></li><li><a href="#move-column">Een kolom verplaatsen</a></li><li><a href="#done-column">Een kolom instellen als kolom ‘Done’</a></li><li><a href="#delete-column">Een kolom verwijderen</a></li><li><a href="#related">Zie ook</a></li></ul></nav>
+<h2 id="about-boards">Over borden</h2>
+<p>KanKan heeft één hoofdbord. Het heet My Board tot je het een andere naam geeft.</p>
+<p>Een kaart kan ook een eigen bord bevatten: het bord in de kaart. Het bord in de kaart heeft dezelfde naam als de kaart. Zie <a href="/nl/guide/board-inside-a-card/">Een bord in een kaart</a>.</p>
+<p>Op een bord zie je de knop <strong>Focus</strong>, de knop <strong>+</strong> en het menu <strong>More</strong>. Het hoofdbord heeft ook de knop <strong>Today</strong>, met een zonsymbool.</p>
+<h3 class="platform">Op iPhone</h3>
+<p>Je ziet twee kolommen en een deel van de volgende kolom. Scrol opzij om de andere kolommen te zien.</p>
+<h3 class="platform">Op Mac</h3>
+<p>Alle kolommen zijn even breed, en samen vullen ze het venster. Is het venster niet breed genoeg, scrol dan opzij.</p>
+<h2 id="rename-board">Het hoofdbord hernoemen</h2>
+<ol class="steps"><li>Open het hoofdbord.</li><li>Open het menu <strong>More</strong>.</li><li>Kies <strong>Rename Board</strong>.</li><li>Typ de nieuwe naam.</li><li>Kies <strong>Rename</strong>.</li></ol>
+<p class="result"><strong>Resultaat:</strong> De nieuwe naam staat bovenaan het bord.</p>
+<p class="note"><strong>Let op:</strong> Wil je een bord in een kaart hernoemen, hernoem dan de kaart.</p>
+<h2 id="move-between-boards">Van bord naar bord gaan</h2>
+<p>Heb je een bord in een kaart geopend, gebruik dan de terugknop bovenaan om terug te gaan.</p>
+<p>Op een bord dat twee of meer niveaus dieper ligt, staat onder de titel een pad, bijvoorbeeld ‘My Board › Verhuizen › Inpakken’. Kies een naam in het pad om dat bord te openen.</p>
+<h2 id="add-column">Een kolom toevoegen</h2>
+<ol class="steps"><li>Open het menu <strong>More</strong>.</li><li>Kies <strong>Add Column</strong>.</li><li>Typ een naam voor de kolom.</li><li>Kies <strong>Add</strong>.</li></ol>
+<p class="result"><strong>Resultaat:</strong> De nieuwe kolom staat helemaal rechts op het bord, na de kolom ‘Done’. Zie <a href="#move-column">Een kolom verplaatsen</a> om hem te verplaatsen.</p>
+<h2 id="column-menu">Het kolommenu openen</h2>
+<p>Elke kolom heeft een menu met de acties voor de kolom.</p>
+<ol class="steps"><li>Kies de knop <strong>⋯</strong> in de kop van de kolom.</li></ol>
+<h3 class="platform">Op iPhone</h3>
+<p>Je kunt ook de kop van de kolom aanraken en vasthouden.</p>
+<h3 class="platform">Op Mac</h3>
+<p>Je kunt ook met de rechtermuisknop op de kop van de kolom klikken.</p>
+<p class="result"><strong>Resultaat:</strong> Het menu bevat <strong>Rename</strong>, <strong>Move Left</strong>, <strong>Move Right</strong>, <strong>Make Done Column</strong> en <strong>Delete Column</strong>.</p>
+<h2 id="rename-column">Een kolom hernoemen</h2>
+<ol class="steps"><li>Open het <a href="/nl/guide/boards-and-columns/#column-menu">kolommenu</a>.</li><li>Kies <strong>Rename</strong>.</li><li>Typ de nieuwe naam.</li><li>Kies <strong>Rename</strong>.</li></ol>
+<p class="result"><strong>Resultaat:</strong> De kolom heeft de nieuwe naam. Hernoem je de kolom ‘Done’, dan blijft hij de kolom ‘Done’.</p>
+<h2 id="move-column">Een kolom verplaatsen</h2>
+<ol class="steps"><li>Open het <a href="/nl/guide/boards-and-columns/#column-menu">kolommenu</a>.</li><li>Kies <strong>Move Left</strong> of <strong>Move Right</strong>.</li></ol>
+<p class="result"><strong>Resultaat:</strong> De kolom gaat één plaats op.</p>
+<p class="note"><strong>Let op:</strong> Je kunt een kolom niet slepen. Gebruik <strong>Move Left</strong> en <strong>Move Right</strong>.</p>
+<h2 id="done-column">Een kolom instellen als kolom ‘Done’</h2>
+<p>Elk bord heeft één kolom ‘Done’. Naast de naam ervan staat een groen vinkje. Een kaart in de kolom ‘Done’ is afgerond.</p>
+<ol class="steps"><li>Open het menu van de kolom die je wilt gebruiken.</li><li>Kies <strong>Make Done Column</strong>.</li></ol>
+<p class="result"><strong>Resultaat:</strong> Deze kolom is nu de kolom ‘Done’. Er wordt geen kaart verplaatst.</p>
+<p class="note"><strong>Let op:</strong> Op een bord in een kaart kan deze actie de status van de projectkaart wijzigen (de kaart die het bord bevat).</p>
+<h2 id="delete-column">Een kolom verwijderen</h2>
+<p class="before"><strong>Voordat je begint:</strong> Een bord moet minstens twee kolommen hebben. Je kunt de kolom ‘Done’ niet verwijderen.</p>
+<ol class="steps"><li>Open het <a href="/nl/guide/boards-and-columns/#column-menu">kolommenu</a>.</li><li>Kies <strong>Delete Column</strong>.</li><li>Kies een van de knoppen in de melding. De tabel hieronder vertelt wat elke knop doet.</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">Situatie</th><th scope="col">Wat er gebeurt</th></tr></thead><tbody><tr><td>De kolom is de kolom ‘Done’.</td><td>KanKan toont ‘Can't Do That’ en ‘This is the Done column. Make another column the Done column first, then delete this one.’</td></tr><tr><td>Het bord heeft maar twee kolommen.</td><td>KanKan toont ‘Can't Do That’ en ‘A board needs at least two columns: the Done column and one other.’</td></tr><tr><td>De kolom is leeg.</td><td>Kies <strong>Delete Column</strong> om te bevestigen. KanKan verwijdert de kolom.</td></tr><tr><td>De kolom bevat kaarten, en je kiest <strong>Move Cards to</strong> en de naam van een kolom.</td><td>De kaarten gaan naar die kolom. Elke kaart krijgt een regel ‘Moved:’ in zijn activiteitenlog. KanKan verwijdert de kolom.</td></tr><tr><td>De kolom bevat kaarten, en je kiest <strong>Delete</strong> met het aantal kaarten, bijvoorbeeld <strong>Delete 3 Cards</strong>.</td><td>KanKan verwijdert de kolom en de kaarten erin definitief.</td></tr><tr><td>Een kaart in de kolom bevat een bord met kaarten.</td><td>Nadat je <strong>Delete</strong> hebt gekozen, vraagt KanKan ‘Delete Nested Work?’. Kies <strong>Delete All</strong> of <strong>Cancel</strong>.</td></tr></tbody></table></div>
+<p class="note caution"><strong>Pas op:</strong> Wil je de kaarten houden, kies dan <strong>Move Cards to</strong>. Verwijder je een kolom met zijn kaarten, dan verwijdert KanKan de kaarten en alles erin definitief.</p>
+<h2 id="related">Zie ook</h2>
+<ul><li><a href="/questions/what-are-boards-cards-and-columns/" hreflang="en">Wat zijn borden, kaarten en kolommen in KanKan? (EN)</a></li><li><a href="/questions/kanban-board-inside-a-card/" hreflang="en">Kan een kaart een eigen bord bevatten? (EN)</a></li><li><a href="/nl/guide/cards/">Handleiding: Kaarten</a></li><li><a href="/nl/guide/board-inside-a-card/">Handleiding: Een bord in een kaart</a></li></ul>
+<nav class="guide-pager" aria-label="Vorig en volgend onderdeel"><a class="prev" href="/nl/guide/get-started/" rel="prev"><span>Vorige</span>Aan de slag</a><a class="next" href="/nl/guide/cards/" rel="next"><span>Volgende</span>Kaarten</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/nl/guide/">KanKan-handleiding</a>: alle onderdelen</p><ol><li><a href="/nl/guide/get-started/">Aan de slag</a></li><li><a href="/nl/guide/boards-and-columns/" aria-current="page">Borden en kolommen</a></li><li><a href="/nl/guide/cards/">Kaarten</a></li><li><a href="/nl/guide/inside-a-card/">In een kaart</a></li><li><a href="/nl/guide/board-inside-a-card/">Een bord in een kaart</a></li><li><a href="/nl/guide/due-dates-and-reminders/">Deadlines en herinneringen</a></li><li><a href="/nl/guide/tags-and-filter/">Tags en filteren op tag</a></li><li><a href="/nl/guide/archive-and-restore/">Archiveren en terugzetten</a></li><li><a href="/nl/guide/sync-and-backup/">iCloud-synchronisatie en back-up</a></li><li><a href="/nl/guide/free-limit-and-unlimited/">Gratis limiet en KanKan Unlimited</a></li><li><a href="/nl/guide/siri-and-shortcuts/">Siri en Opdrachten</a></li><li><a href="/nl/guide/mac/">KanKan op de Mac</a></li><li><a href="/nl/guide/settings/">Instellingen</a></li><li><a href="/nl/guide/fix-a-problem/">Een probleem oplossen</a></li><li><a href="/nl/guide/ai-agent-access-mac/">AI-agenttoegang op de Mac (optioneel)</a></li></ol></nav>
+<p class="meta">KanKan is een persoonlijke projectmanager voor iPhone en Mac. <a href="https://apps.apple.com/app/id6819729136">Download de app in de App Store</a>. Nog vragen? Lees <a href="/questions/" hreflang="en">Vragen (EN)</a> of <a href="/nl/support.html">Support</a>, of mail naar <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">Privacybeleid (EN)</a><a href="/nl/support.html">Support</a><a href="/contact.html" hreflang="en">Probleem melden (EN)</a><a href="/mentions-legales.html" hreflang="en">Juridische informatie (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="Taal"><a href="/guide/boards-and-columns/" hreflang="en" lang="en">English</a><a href="/de/guide/boards-and-columns/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/boards-and-columns/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/boards-and-columns/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/boards-and-columns/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/boards-and-columns/" hreflang="it" lang="it">Italiano</a><a aria-current="page" href="/nl/guide/boards-and-columns/" lang="nl">Nederlands</a><a href="/pt-br/guide/boards-and-columns/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/boards-and-columns/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/boards-and-columns/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/boards-and-columns/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan wordt uitgegeven door DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

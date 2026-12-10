@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Mac의 선택형 AI 에이전트 접근 | KanKan 가이드</title>
+<meta name="description" content="선택 기능이며 Mac 전용: 토큰으로 Mac의 AI 어시스턴트에게 KanKan 보드 접근 권한을 주거나 취소하는 방법.">
+<link rel="canonical" href="https://getkankan.com/ko/guide/ai-agent-access-mac/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ko/guide/ai-agent-access-mac/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="Mac의 AI 에이전트 접근(선택 사항)">
+<meta property="og:description" content="선택 기능이며 Mac 전용: 토큰으로 Mac의 AI 어시스턴트에게 KanKan 보드 접근 권한을 주거나 취소하는 방법.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="Mac의 AI 에이전트 접근(선택 사항)">
+<meta name="twitter:description" content="선택 기능이며 Mac 전용: 토큰으로 Mac의 AI 어시스턴트에게 KanKan 보드 접근 권한을 주거나 취소하는 방법.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ko/guide/ai-agent-access-mac/#article",
+      "headline": "Mac의 AI 에이전트 접근(선택 사항)",
+      "description": "선택 기능이며 Mac 전용: 토큰으로 Mac의 AI 어시스턴트에게 KanKan 보드 접근 권한을 주거나 취소하는 방법.",
+      "url": "https://getkankan.com/ko/guide/ai-agent-access-mac/",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://getkankan.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://getkankan.com/ko/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mac의 AI 에이전트 접근(선택 사항)",
+          "item": "https://getkankan.com/ko/guide/ai-agent-access-mac/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap">
+<header><nav aria-label="주 메뉴"><a href="/ko/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ko/guide/">가이드</a> <a href="/ko/support.html">지원</a> <a href="/contact.html" hreflang="en">문제 신고</a> <a href="/privacy.html" hreflang="en">개인정보</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="이동 경로"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/guide/">가이드</a></li><li><a href="/ko/guide/ai-agent-access-mac/" aria-current="page">Mac의 AI 에이전트 접근(선택 사항)</a></li></ol></nav>
+<article class="guide">
+<h1>Mac의 AI 에이전트 접근(선택 사항)</h1>
+<p class="lead">KanKan은 AI 없이 작동합니다. 원하면 Mac의 AI 어시스턴트에게 보드 접근 권한을 줄 수 있습니다. 접근 권한은 Mac에서 KanKan의 ‘Settings’에서 줍니다.</p>
+<p class="meta qa-updated">KanKan 1.1.1 기준. 마지막 업데이트: <time datetime="2026-12-10">2026년 12월 10일</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">이 페이지의 내용</p><ul><li><a href="#words">이 페이지의 용어</a></li><li><a href="#about">‘Agent Access’에 대하여</a></li><li><a href="#create-token">어시스턴트에게 접근 권한 주기</a></li><li><a href="#scope">어시스턴트가 할 수 있는 일 고르기</a></li><li><a href="#ask-first">어시스턴트가 먼저 묻게 하기</a></li><li><a href="#revoke">접근 권한 제거하기</a></li><li><a href="#check-activity">어시스턴트가 한 일 보기</a></li><li><a href="#export-audit">에이전트 감사 로그 내보내고 지우기</a></li><li><a href="#related">관련 항목</a></li></ul></nav>
+<h2 id="words">이 페이지의 용어</h2>
+<ul><li><strong>AI 어시스턴트</strong>: 내 보드로 작업할 수 있는 Mac의 AI 앱.</li><li><strong>MCP 클라이언트</strong>: KanKan 같은 다른 앱에 연결할 수 있는 Mac의 AI 앱. MCP는 연결 방식의 이름입니다.</li><li><strong>토큰</strong>: KanKan이 어시스턴트 하나를 위해 만드는 비밀 코드. 암호처럼 다루세요.</li><li><strong>Endpoint</strong>(엔드포인트): 어시스턴트가 KanKan에 연결하는 Mac 안의 주소. KanKan은 이 주소를 <strong>Endpoint</strong> 줄에 보여 줍니다.</li><li><strong>Scope</strong>(범위): 토큰으로 어시스턴트가 할 수 있는 일. 범위는 <strong>Read-only</strong> 또는 <strong>Read &amp; write</strong>입니다.</li><li><strong>에이전트 감사 로그</strong>: 어시스턴트의 동작을 KanKan이 남긴 기록. ‘Settings’의 <strong>Evidence log</strong> 줄은 이 로그가 얼마나 찼는지 보여 줍니다. <strong>Export &amp; Clear Agent Audit Log…</strong> 버튼은 이 로그를 파일로 저장합니다. 이 페이지에서는 이를 에이전트 감사 로그라고 합니다.</li></ul>
+<h2 id="about">‘Agent Access’에 대하여</h2>
+<ul><li>‘Agent Access’는 선택 기능입니다. KanKan을 쓰는 데 필요하지 않습니다.</li><li>‘Agent Access’는 Mac에서 KanKan의 ‘Settings’에만 있습니다.</li><li>어시스턴트는 내가 만든 토큰이 있어야만 접근할 수 있습니다. 토큰이 없으면 접근할 수 없습니다.</li><li>어시스턴트는 같은 Mac의 MCP 클라이언트를 통해 연결합니다.</li><li>어시스턴트를 쓰는 동안 Mac에서 KanKan이 열려 있어야 합니다.</li><li>어시스턴트가 바꾼 내용은 카드의 활동 기록에 그 어시스턴트의 이름과 함께 표시됩니다.</li></ul>
+<h2 id="create-token">어시스턴트에게 접근 권한 주기</h2>
+<p class="before"><strong>시작하기 전에:</strong> 어시스턴트마다 토큰을 따로 만드세요.</p>
+<ol class="steps"><li>Mac에서 KanKan의 ‘Settings’를 여세요.</li><li>‘Settings’ 맨 끝에 있는 <strong>Agent Access</strong> 섹션을 찾으세요.</li><li><strong>Name</strong>에 어시스턴트의 이름을 입력하세요.</li><li><strong>Scope</strong>에서 <strong>Read-only</strong> 또는 <strong>Read &amp; write</strong>를 선택하세요.</li><li><strong>Create Access Token…</strong>을 선택하세요.</li><li><strong>Copy</strong>를 선택하세요. 토큰은 한 번만 보입니다.</li><li><strong>Done</strong>을 선택하세요.</li><li>어시스턴트의 MCP 설정에 KanKan의 <strong>Endpoint</strong>를 추가하세요.</li><li>같은 곳에 토큰을 추가하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 토큰이 이름, 범위와 함께 목록에 표시됩니다. 자세한 내용은 같은 섹션의 <strong>How to connect</strong>를 여세요.</p>
+<h2 id="scope">어시스턴트가 할 수 있는 일 고르기</h2>
+<ul><li><strong>Read-only</strong>: 어시스턴트가 보드를 읽을 수 있습니다. 바꿀 수는 없습니다.</li><li><strong>Read &amp; write</strong>: 어시스턴트가 보드를 바꿀 수도 있습니다. 예를 들어 카드를 추가하고, 편집하고, 마감일을 정할 수 있습니다.</li></ul>
+<h2 id="ask-first">어시스턴트가 먼저 묻게 하기</h2>
+<p><strong>Read &amp; write</strong> 토큰마다 <strong>Ask before risky actions</strong> 스위치가 있습니다. 기본적으로 켜져 있습니다. 켜져 있으면 어시스턴트는 다음 동작을 하기 전에 채팅에서 나에게 물어야 합니다.</p>
+<ul><li>카드, 열, 보드, 태그, 체크리스트 항목을 영구적으로 삭제하기</li><li>보드의 ‘Done’ 열을 정하기</li><li>끝나지 않은 항목을 완료하기(카드 10개 넘게 바뀌는 경우)</li></ul>
+<p>어시스턴트는 카드를 보관하기 전에는 묻지 않아도 됩니다. 스위치를 끄거나 켜려면 스위치를 선택하세요.</p>
+<h2 id="revoke">접근 권한 제거하기</h2>
+<ol class="steps"><li>Mac에서 KanKan의 ‘Settings’를 여세요.</li><li><strong>Agent Access</strong>에서 토큰을 찾으세요.</li><li><strong>Revoke</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 토큰에 ‘Revoked’가 표시됩니다. 어시스턴트는 그 토큰을 다시 쓸 수 없습니다.</p>
+<p class="note"><strong>참고:</strong> 이 동작은 취소할 수 없습니다. 다시 접근 권한을 주려면 새 토큰을 만드세요.</p>
+<h2 id="check-activity">어시스턴트가 한 일 보기</h2>
+<ul><li>카드의 활동 기록에서 어시스턴트가 쓴 줄은 어시스턴트의 이름으로 시작합니다. 예: ‘My assistant — Ticked: Order the cake’.</li><li><strong>Agent Access</strong>의 <strong>Last rejected</strong> 줄은 KanKan이 마지막으로 요청을 거부한 때와 그 이유를 보여 줍니다.</li><li><strong>Evidence log</strong> 줄은 에이전트 감사 로그가 얼마나 찼는지 보여 줍니다. 로그가 가득 차면 KanKan은 어시스턴트의 파괴적인 동작을 거부합니다.</li></ul>
+<h2 id="export-audit">에이전트 감사 로그 내보내고 지우기</h2>
+<ol class="steps"><li>Mac에서 KanKan의 ‘Settings’를 여세요.</li><li><strong>Agent Access</strong>에서 <strong>Export &amp; Clear Agent Audit Log…</strong>를 선택하세요.</li><li>폴더를 선택하세요.</li><li>파일을 저장하세요.</li></ol>
+<p class="result"><strong>결과:</strong> KanKan이 에이전트 감사 로그를 파일로 저장합니다. 그런 다음 KanKan이 로그를 지우고, 지운 항목 수를 알려 줍니다.</p>
+<h2 id="related">관련 항목</h2>
+<ul><li><a href="/questions/do-i-need-ai-to-use-kankan/" hreflang="en">KanKan을 쓰려면 AI가 필요한가요? (EN)</a></li><li><a href="/ko/guide/inside-a-card/#log-contents">가이드: 활동 기록에 담기는 내용</a></li><li><a href="/ko/guide/settings/">가이드: 설정</a></li><li><a href="/ko/guide/mac/">가이드: Mac에서 KanKan 쓰기</a></li></ul>
+<nav class="guide-pager" aria-label="이전 및 다음 섹션"><a class="prev" href="/ko/guide/fix-a-problem/" rel="prev"><span>이전</span>문제 해결</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ko/guide/">KanKan 가이드</a>: 모든 섹션</p><ol><li><a href="/ko/guide/get-started/">시작하기</a></li><li><a href="/ko/guide/boards-and-columns/">보드와 열</a></li><li><a href="/ko/guide/cards/">카드</a></li><li><a href="/ko/guide/inside-a-card/">카드 안의 내용</a></li><li><a href="/ko/guide/board-inside-a-card/">카드 안의 보드</a></li><li><a href="/ko/guide/due-dates-and-reminders/">마감일과 알림</a></li><li><a href="/ko/guide/tags-and-filter/">태그와 태그 필터</a></li><li><a href="/ko/guide/archive-and-restore/">보관과 복원</a></li><li><a href="/ko/guide/sync-and-backup/">iCloud 동기화와 백업</a></li><li><a href="/ko/guide/free-limit-and-unlimited/">무료 한도와 KanKan Unlimited</a></li><li><a href="/ko/guide/siri-and-shortcuts/">Siri와 단축어</a></li><li><a href="/ko/guide/mac/">Mac에서 KanKan 쓰기</a></li><li><a href="/ko/guide/settings/">설정</a></li><li><a href="/ko/guide/fix-a-problem/">문제 해결</a></li><li><a href="/ko/guide/ai-agent-access-mac/" aria-current="page">Mac의 AI 에이전트 접근(선택 사항)</a></li></ol></nav>
+<p class="meta">KanKan은 iPhone과 Mac에서 쓰는 개인 프로젝트 매니저입니다. <a href="https://apps.apple.com/app/id6819729136">App Store에서 받으세요</a>. 다른 질문이 있나요? <a href="/questions/" hreflang="en">질문 (EN)</a> 또는 <a href="/ko/support.html">지원</a> 페이지를 읽거나, <a href="mailto:support@getkankan.com">support@getkankan.com</a>으로 이메일을 보내 주세요.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">개인정보 처리방침 (EN)</a><a href="/ko/support.html">지원</a><a href="/contact.html" hreflang="en">문제 신고 (EN)</a><a href="/mentions-legales.html" hreflang="en">법적 고지 (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="언어"><a href="/guide/ai-agent-access-mac/" hreflang="en" lang="en">English</a><a href="/de/guide/ai-agent-access-mac/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/ai-agent-access-mac/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/ai-agent-access-mac/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/ai-agent-access-mac/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/ai-agent-access-mac/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/ai-agent-access-mac/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/ai-agent-access-mac/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/ai-agent-access-mac/" hreflang="ja" lang="ja">日本語</a><a aria-current="page" href="/ko/guide/ai-agent-access-mac/" lang="ko">한국어</a><a href="/zh-hans/guide/ai-agent-access-mac/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan은 DECEMBER CAPITAL이 배포합니다. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

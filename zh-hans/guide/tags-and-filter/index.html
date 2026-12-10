@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>KanKan 中的标签和按标签筛选 | KanKan 指南</title>
+<meta name="description" content="为卡片添加标签，用斜杠把标签放进其他标签，并用 Focus 菜单按标签筛选每个看板。在“Settings”中重命名、移动和删除标签。">
+<link rel="canonical" href="https://getkankan.com/zh-hans/guide/tags-and-filter/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/zh-hans/guide/tags-and-filter/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="标签和按标签筛选">
+<meta property="og:description" content="为卡片添加标签，用斜杠把标签放进其他标签，并用 Focus 菜单按标签筛选每个看板。在“Settings”中重命名、移动和删除标签。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="标签和按标签筛选">
+<meta name="twitter:description" content="为卡片添加标签，用斜杠把标签放进其他标签，并用 Focus 菜单按标签筛选每个看板。在“Settings”中重命名、移动和删除标签。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 的 App 图标、英文标题“Pick up exactly where you left off.”，以及一行文字“Personal project manager for iPhone and Mac.”。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/zh-hans/guide/tags-and-filter/#article",
+      "headline": "标签和按标签筛选",
+      "description": "为卡片添加标签，用斜杠把标签放进其他标签，并用 Focus 菜单按标签筛选每个看板。在“Settings”中重命名、移动和删除标签。",
+      "url": "https://getkankan.com/zh-hans/guide/tags-and-filter/",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://getkankan.com/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "指南",
+          "item": "https://getkankan.com/zh-hans/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "标签和按标签筛选",
+          "item": "https://getkankan.com/zh-hans/guide/tags-and-filter/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="wrap">
+<header><nav aria-label="主导航"><a href="/zh-hans/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/zh-hans/guide/">指南</a> <a href="/zh-hans/support.html">支持</a> <a href="/contact.html" hreflang="en">报告问题</a> <a href="/privacy.html" hreflang="en">隐私</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="面包屑导航"><ol><li><a href="/zh-hans/">首页</a></li><li><a href="/zh-hans/guide/">指南</a></li><li><a href="/zh-hans/guide/tags-and-filter/" aria-current="page">标签和按标签筛选</a></li></ol></nav>
+<article class="guide">
+<h1>标签和按标签筛选</h1>
+<p class="lead">标签可以把卡片分组，例如工作、家居或家庭。你可以筛选看板，只显示带有你所选标签的卡片。</p>
+<p class="meta qa-updated">适用于 KanKan 1.1.1。最后更新：<time datetime="2026-12-10">2026 年 12 月 10 日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">本页内容</p><ul><li><a href="#add-tag">为卡片添加标签</a></li><li><a href="#remove-tag">从卡片上移除标签</a></li><li><a href="#nested-tags">把一个标签放进另一个标签</a></li><li><a href="#filter">按标签筛选看板</a></li><li><a href="#filter-rules">筛选如何运作</a></li><li><a href="#clear-filter">再次显示所有卡片</a></li><li><a href="#manage-tags">重命名、移动或删除标签</a></li><li><a href="#related">相关内容</a></li></ul></nav>
+<h2 id="add-tag">为卡片添加标签</h2>
+<h3>在卡片中添加</h3>
+<ol class="steps"><li>打开卡片。</li><li>在 <strong>Tags</strong> 部分，选择 <strong>Add tag…</strong>。</li><li>输入标签名称。</li><li>在列表中选择该标签。如果该标签不存在，请选择带有新名称的 <strong>Create</strong>。</li></ol>
+<p>你也可以按下 Return 键来添加标签。</p>
+<h3>在看板上添加</h3>
+<ol class="steps"><li>打开<a href="/zh-hans/guide/cards/#card-menu">卡片菜单</a>。</li><li>选择 <strong>Tags</strong>。</li><li>选择一个标签。</li></ol>
+<p>要在看板上创建新标签：</p>
+<ol class="steps"><li>打开<a href="/zh-hans/guide/cards/#card-menu">卡片菜单</a>。</li><li>选择 <strong>Tags</strong>。</li><li>选择 <strong>New Tag…</strong>。</li><li>输入名称。</li><li>选择 <strong>Add</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>标签显示在看板上的卡片上。看板上的卡片最多显示 3 个标签。</p>
+<p class="note"><strong>注意：</strong>标签没有颜色。</p>
+<h2 id="remove-tag">从卡片上移除标签</h2>
+<ol class="steps"><li>打开卡片。</li><li>在 <strong>Tags</strong> 部分，选择标签上的 <strong>×</strong>。</li></ol>
+<p>你也可以打开卡片菜单，选择 <strong>Tags</strong>，然后选择已勾选的标签。</p>
+<h2 id="nested-tags">把一个标签放进另一个标签</h2>
+<p>子标签是位于另一个标签之内的标签，例如“家居”里的“花园”。要创建子标签，请在各层级之间输入斜杠，例如“家居/花园”。KanKan 会创建缺少的层级。</p>
+<ul><li>标签最多可以有 4 个层级。</li><li>标签名称可以有 1 到 60 个字符，不能包含斜杠或换行。</li><li>同一层级的两个标签不能同名。</li></ul>
+<h2 id="filter">按标签筛选看板</h2>
+<p>使用 <strong>Focus</strong> 菜单，只显示带有你所选标签的卡片。</p>
+<ol class="steps"><li>选择看板顶部的 <strong>Focus</strong> 按钮。</li><li>勾选你想查看的标签。</li><li>如果还要显示没有标签的卡片，请勾选 <strong>No Tags</strong>。</li></ol>
+<p>要勾选所有标签，请选择 <strong>Select All</strong>。菜单会显示你勾选了多少个标签，例如“2 selected”。要查看某个标签的子标签，请展开该标签。</p>
+<h3 class="platform">在 iPhone 上</h3>
+<ol class="steps"><li>轻点 <strong>Done</strong>。</li></ol>
+<h3 class="platform">在 Mac 上</h3>
+<ol class="steps"><li>按下 Esc 键。</li></ol>
+<p class="result"><strong>结果：</strong>每个看板只显示带有已勾选标签的卡片。标题下方的 Focus 标签条会显示这些标签，例如“Focus: 杂事, 家居”。</p>
+<p>要再次打开 <strong>Focus</strong> 菜单，请选择 Focus 标签条。</p>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/focus-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/focus.png" width="1320" height="2868" loading="lazy" decoding="async" alt="看板“My Board”，Focus 面板已打开，显示“2 selected”。标签 errands 和 home 已勾选，family 未勾选；home 已展开，显示它的子标签 garden，也一并勾选。“No Tags”未勾选。面板后方是标签条“Focus: errands, home”，以及只符合条件的卡片：“To Do”列中有 Move house、Renew passport 和 Book dentist；“Doing”列中有 Plan the garden 和 Plan a birthday party。"></picture></figure>
+<h2 id="filter-rules">筛选如何运作</h2>
+<ul><li>筛选会隐藏所有不带任何已勾选标签的卡片。它只是在屏幕上隐藏卡片。KanKan 不会删除或更改卡片。</li><li>勾选一个标签，也就包括了它的所有子标签。</li><li>内部看板（卡片里的看板）上的卡片，也视为带有其项目卡片的标签。项目卡片是包含该内部看板的卡片。例如，项目卡片“粉刷房子”带有标签“家居”。当你勾选“家居”时，它内部看板上的所有卡片都会留在屏幕上。</li><li>筛选适用于每个看板，也适用于卡片中的内部看板。</li><li>筛选不会改变进度数字、项目卡片的状态或提醒。这些都基于所有卡片计算，包括被隐藏的卡片。</li><li>列标题中的数字只统计你能看到的卡片。</li><li>已归档卡片中的看板永远不会被筛选。</li><li>关闭 KanKan 后，筛选在这台设备上仍然保留。它不会同步。</li></ul>
+<p class="note"><strong>注意：</strong>当你只勾选一个标签时，你添加的每张新卡片都会带有该标签。</p>
+<h2 id="clear-filter">再次显示所有卡片</h2>
+<ol class="steps"><li>选择标题下方 Focus 标签条上的 <strong>×</strong>。</li></ol>
+<p>你也可以打开 <strong>Focus</strong> 菜单并选择 <strong>Unselect All</strong>。</p>
+<p class="result"><strong>结果：</strong>每个看板再次显示其所有卡片。</p>
+<h2 id="manage-tags">重命名、移动或删除标签</h2>
+<ol class="steps"><li>打开“Settings”。</li><li>选择 <strong>Tags</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>“Tags”界面显示你的所有标签，以及带有每个标签的卡片数量。</p>
+<h3>添加标签</h3>
+<ol class="steps"><li>选择 <strong>+</strong>。</li><li>输入名称或路径，例如“家居/花园”。</li><li>选择 <strong>Create</strong>。</li></ol>
+<h3>重命名标签</h3>
+<ol class="steps"><li>选择标签的名称。</li><li>输入新名称。</li></ol>
+<h3>移动标签</h3>
+<ol class="steps"><li>选择标签的 <strong>⋯</strong> 按钮。</li><li>选择 <strong>Move Under…</strong>。</li><li>选择一个标签，或选择 <strong>Top Level</strong>。</li></ol>
+<p>你也可以按住标签的移动手柄，把它拖到另一个标签上。</p>
+<h3>删除标签</h3>
+<ol class="steps"><li>选择标签的 <strong>⋯</strong> 按钮。</li><li>选择 <strong>Delete…</strong>。</li><li>选择 <strong>Delete Tag</strong>。</li></ol>
+<p class="result"><strong>结果：</strong>KanKan 会删除该标签。任何卡片都不再带有该标签。它的子标签会上移一级。</p>
+<h3 class="platform">在 Mac 上</h3>
+<p>你也可以右键点按标签来打开它的菜单。</p>
+<h2 id="related">相关内容</h2>
+<ul><li><a href="/questions/filter-kanban-board-by-tag/" hreflang="en">如何按标签筛选看板？（EN）</a></li><li><a href="/questions/create-nest-rename-delete-tags/" hreflang="en">如何创建、重命名或删除标签？（EN）</a></li><li><a href="/questions/show-which-tasks-are-urgent/" hreflang="en">如何查看哪些卡片最紧急？（EN）</a></li><li><a href="/zh-hans/guide/fix-a-problem/#missing-cards">指南：如果看板上缺少卡片</a></li></ul>
+<nav class="guide-pager" aria-label="上一节和下一节"><a class="prev" href="/zh-hans/guide/due-dates-and-reminders/" rel="prev"><span>上一节</span>截止日期和提醒</a><a class="next" href="/zh-hans/guide/archive-and-restore/" rel="next"><span>下一节</span>归档和恢复</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/zh-hans/guide/">KanKan 指南</a>：所有章节</p><ol><li><a href="/zh-hans/guide/get-started/">入门</a></li><li><a href="/zh-hans/guide/boards-and-columns/">看板和列</a></li><li><a href="/zh-hans/guide/cards/">卡片</a></li><li><a href="/zh-hans/guide/inside-a-card/">卡片内部</a></li><li><a href="/zh-hans/guide/board-inside-a-card/">卡片里的看板</a></li><li><a href="/zh-hans/guide/due-dates-and-reminders/">截止日期和提醒</a></li><li><a href="/zh-hans/guide/tags-and-filter/" aria-current="page">标签和按标签筛选</a></li><li><a href="/zh-hans/guide/archive-and-restore/">归档和恢复</a></li><li><a href="/zh-hans/guide/sync-and-backup/">iCloud 同步和备份</a></li><li><a href="/zh-hans/guide/free-limit-and-unlimited/">免费额度和 KanKan Unlimited</a></li><li><a href="/zh-hans/guide/siri-and-shortcuts/">Siri 和快捷指令</a></li><li><a href="/zh-hans/guide/mac/">Mac 版 KanKan</a></li><li><a href="/zh-hans/guide/settings/">设置</a></li><li><a href="/zh-hans/guide/fix-a-problem/">解决问题</a></li><li><a href="/zh-hans/guide/ai-agent-access-mac/">Mac 上的 AI 智能体访问（可选）</a></li></ol></nav>
+<p class="meta">KanKan 是一款适用于 iPhone 和 Mac 的个人项目管理工具。<a href="https://apps.apple.com/app/id6819729136">在 App Store 下载</a>。还有其他问题？请阅读<a href="/questions/" hreflang="en">问答（EN）</a>或<a href="/zh-hans/support.html">支持</a>页面，或发送邮件至 <a href="mailto:support@getkankan.com">support@getkankan.com</a>。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">隐私政策（EN）</a><a href="/zh-hans/support.html">支持</a><a href="/contact.html" hreflang="en">报告问题（EN）</a><a href="/mentions-legales.html" hreflang="en">法律声明（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="语言"><a href="/guide/tags-and-filter/" hreflang="en" lang="en">English</a><a href="/de/guide/tags-and-filter/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/tags-and-filter/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/tags-and-filter/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/tags-and-filter/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/tags-and-filter/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/tags-and-filter/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/tags-and-filter/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/tags-and-filter/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/tags-and-filter/" hreflang="ko" lang="ko">한국어</a><a aria-current="page" href="/zh-hans/guide/tags-and-filter/" lang="zh-Hans">简体中文</a></nav><p>KanKan 由 DECEMBER CAPITAL 发布。&copy; 2026 DECEMBER CAPITAL。</p></footer>
+</div>
+</body>
+</html>

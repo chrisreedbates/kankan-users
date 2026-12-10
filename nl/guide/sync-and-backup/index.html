@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Synchroniseren via iCloud en back-up | KanKan-handleiding</title>
+<meta name="description" content="Zet iCloud-synchronisatie aan om KanKan op iPhone en Mac te gebruiken, zie wat er wel en niet synchroniseert en exporteer een back-up van je borden.">
+<link rel="canonical" href="https://getkankan.com/nl/guide/sync-and-backup/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/nl/guide/sync-and-backup/">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="iCloud-synchronisatie en back-up">
+<meta property="og:description" content="Zet iCloud-synchronisatie aan om KanKan op iPhone en Mac te gebruiken, zie wat er wel en niet synchroniseert en exporteer een back-up van je borden.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Het app-icoon van KanKan, de Engelse kop &ldquo;Pick up exactly where you left off.&rdquo; en de regel: Personal project manager for iPhone and Mac.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="iCloud-synchronisatie en back-up">
+<meta name="twitter:description" content="Zet iCloud-synchronisatie aan om KanKan op iPhone en Mac te gebruiken, zie wat er wel en niet synchroniseert en exporteer een back-up van je borden.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="Het app-icoon van KanKan, de Engelse kop &ldquo;Pick up exactly where you left off.&rdquo; en de regel: Personal project manager for iPhone and Mac.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/nl/guide/sync-and-backup/#article",
+      "headline": "iCloud-synchronisatie en back-up",
+      "description": "Zet iCloud-synchronisatie aan om KanKan op iPhone en Mac te gebruiken, zie wat er wel en niet synchroniseert en exporteer een back-up van je borden.",
+      "url": "https://getkankan.com/nl/guide/sync-and-backup/",
+      "inLanguage": "nl",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://getkankan.com/nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Handleiding",
+          "item": "https://getkankan.com/nl/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "iCloud-synchronisatie en back-up",
+          "item": "https://getkankan.com/nl/guide/sync-and-backup/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a>
+<div class="wrap">
+<header><nav aria-label="Hoofdmenu"><a href="/nl/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/nl/guide/">Handleiding</a> <a href="/nl/support.html">Support</a> <a href="/contact.html" hreflang="en">Probleem melden</a> <a href="/privacy.html" hreflang="en">Privacy</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Kruimelpad"><ol><li><a href="/nl/">Home</a></li><li><a href="/nl/guide/">Handleiding</a></li><li><a href="/nl/guide/sync-and-backup/" aria-current="page">iCloud-synchronisatie en back-up</a></li></ol></nav>
+<article class="guide">
+<h1>iCloud-synchronisatie en back-up</h1>
+<p class="lead">Met iCloud-synchronisatie hebben je iPhone en je Mac dezelfde borden. Synchronisatie gebruikt je eigen, privé iCloud. Het staat uit tot je het aanzet.</p>
+<p class="meta qa-updated">Voor KanKan 1.1.1. Laatst bijgewerkt: <time datetime="2026-12-10">10 december 2026</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">Op deze pagina</p><ul><li><a href="#turn-on-sync">iCloud-synchronisatie aanzetten</a></li><li><a href="#what-syncs">Wat er wel en niet synchroniseert</a></li><li><a href="#sync-status">De status van de synchronisatie controleren</a></li><li><a href="#turn-off-sync">iCloud-synchronisatie uitzetten</a></li><li><a href="#reset-icloud">KanKan-gegevens uit iCloud verwijderen</a></li><li><a href="#export-backup">Een back-up exporteren</a></li><li><a href="#related">Zie ook</a></li></ul></nav>
+<h2 id="turn-on-sync">iCloud-synchronisatie aanzetten</h2>
+<p class="before"><strong>Voordat je begint:</strong> Log op elk apparaat in bij iCloud.</p>
+<ol class="steps"><li>Open ‘Settings’ in KanKan.</li><li>Zet in het onderdeel <strong>iCloud Sync</strong> de optie <strong>iCloud Sync</strong> aan.</li><li>Staan er al kaarten op dit apparaat, dan vraagt KanKan ‘Merge This Device's Data?’. Kies <strong>Merge and Sync</strong>.</li><li>Sluit KanKan. Stop KanKan op de Mac.</li><li>Open KanKan opnieuw.</li><li>Herhaal stap 1 tot en met 5 op je andere apparaat.</li></ol>
+<p class="result"><strong>Resultaat:</strong> De synchronisatie begint nadat je KanKan opnieuw hebt geopend. In het onderdeel staat altijd ‘Takes effect after you reopen KanKan.’</p>
+<p><strong>Merge and Sync</strong> voegt de gegevens op dit apparaat samen met je borden in iCloud. De twee hoofdborden worden één bord. KanKan gebruikt de kolommen van het hoofdbord met de meeste kaarten. De kaarten van het andere hoofdbord gaan naar de eerste kolom van het hoofdbord met de meeste kaarten.</p>
+<h2 id="what-syncs">Wat er wel en niet synchroniseert</h2>
+<p>iCloud-synchronisatie kopieert je borden, kolommen, kaarten, checklists, notities, activiteitenlogs en tags.</p>
+<p>Deze instellingen blijven op elk apparaat en synchroniseren niet:</p>
+<ul><li>het tagfilter van het menu <strong>Focus</strong>,</li><li>de standaardherinneringen,</li><li>de instelling voor het dagoverzicht,</li><li>de schakelaar <strong>iCloud Sync</strong>.</li></ul>
+<h2 id="sync-status">De status van de synchronisatie controleren</h2>
+<p>Onder de schakelaar <strong>iCloud Sync</strong> toont KanKan de status. Begint de synchronisatie niet, dan zie je misschien een van deze meldingen:</p>
+<blockquote class="ui-msg"><p>iCloud Sync: waiting for iCloud account.</p></blockquote>
+<blockquote class="ui-msg"><p>iCloud Sync: could not start — running local-only.</p></blockquote>
+<p>Wat je dan doet, lees je in <a href="/nl/guide/fix-a-problem/#sync">Als de synchronisatie niet begint</a>.</p>
+<h2 id="turn-off-sync">iCloud-synchronisatie uitzetten</h2>
+<ol class="steps"><li>Open ‘Settings’ in KanKan.</li><li>Zet <strong>iCloud Sync</strong> uit.</li><li>Sluit KanKan. Stop KanKan op de Mac.</li><li>Open KanKan opnieuw.</li></ol>
+<p class="result"><strong>Resultaat:</strong> Dit apparaat stopt met synchroniseren nadat je KanKan opnieuw hebt geopend.</p>
+<h2 id="reset-icloud">KanKan-gegevens uit iCloud verwijderen</h2>
+<p class="before"><strong>Voordat je begint:</strong> De knop <strong>Reset iCloud Data…</strong> verschijnt alleen als synchronisatie uit staat. Zet iCloud-synchronisatie uit. Sluit KanKan. Open KanKan opnieuw.</p>
+<p class="note caution"><strong>Pas op:</strong> Lees de melding voordat je bevestigt. Gebruiken andere apparaten nog iCloud-synchronisatie, dan uploaden die hun gegevens opnieuw.</p>
+<ol class="steps"><li>Open ‘Settings’ in KanKan.</li><li>Kies in het onderdeel <strong>iCloud Sync</strong> de optie <strong>Reset iCloud Data…</strong>.</li><li>Lees de melding ‘Reset iCloud Data?’.</li><li>Kies <strong>Reset iCloud Data</strong> om te bevestigen.</li></ol>
+<p class="result"><strong>Resultaat:</strong> KanKan verwijdert zijn gegevens uit iCloud.</p>
+<h2 id="export-backup">Een back-up exporteren</h2>
+<p>Een back-up is een kopie van je gegevens in één bestand dat je bewaart. Het bevat al je borden, kaarten, checklists en instellingen. KanKan 1.1.1 kan dit bestand niet importeren. Bewaar het bestand op een veilige plek.</p>
+<ol class="steps"><li>Open ‘Settings’ in KanKan.</li><li>Kies in het onderdeel <strong>Backup</strong> de optie <strong>Export Backup…</strong>.</li></ol>
+<h3 class="platform">Op iPhone</h3>
+<ol class="steps"><li>Tik op de plek waar je het bestand wilt bewaren of naartoe wilt sturen.</li></ol>
+<h3 class="platform">Op Mac</h3>
+<ol class="steps"><li>Klik op een map.</li><li>Bewaar het bestand.</li></ol>
+<p class="result"><strong>Resultaat:</strong> KanKan maakt een bestand. De naam begint met ‘KanKan-Backup-’ en bevat de datum. Het bestand is in JSON-formaat, een tekstformaat.</p>
+<p>Kan KanKan de back-up niet maken, dan toont het ‘Couldn't Create Backup’. KanKan wijzigt niets. Probeer het opnieuw.</p>
+<h2 id="related">Zie ook</h2>
+<ul><li><a href="/questions/sync-kankan-between-iphone-and-mac/" hreflang="en">Hoe synchroniseer ik KanKan tussen iPhone en Mac? (EN)</a></li><li><a href="/questions/do-i-need-an-account/" hreflang="en">Heb ik een account nodig voor KanKan? (EN)</a></li><li><a href="/nl/guide/fix-a-problem/#sync">Handleiding: Als de synchronisatie niet begint</a></li><li><a href="/nl/guide/settings/">Handleiding: Instellingen</a></li></ul>
+<nav class="guide-pager" aria-label="Vorig en volgend onderdeel"><a class="prev" href="/nl/guide/archive-and-restore/" rel="prev"><span>Vorige</span>Archiveren en terugzetten</a><a class="next" href="/nl/guide/free-limit-and-unlimited/" rel="next"><span>Volgende</span>Gratis limiet en KanKan Unlimited</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/nl/guide/">KanKan-handleiding</a>: alle onderdelen</p><ol><li><a href="/nl/guide/get-started/">Aan de slag</a></li><li><a href="/nl/guide/boards-and-columns/">Borden en kolommen</a></li><li><a href="/nl/guide/cards/">Kaarten</a></li><li><a href="/nl/guide/inside-a-card/">In een kaart</a></li><li><a href="/nl/guide/board-inside-a-card/">Een bord in een kaart</a></li><li><a href="/nl/guide/due-dates-and-reminders/">Deadlines en herinneringen</a></li><li><a href="/nl/guide/tags-and-filter/">Tags en filteren op tag</a></li><li><a href="/nl/guide/archive-and-restore/">Archiveren en terugzetten</a></li><li><a href="/nl/guide/sync-and-backup/" aria-current="page">iCloud-synchronisatie en back-up</a></li><li><a href="/nl/guide/free-limit-and-unlimited/">Gratis limiet en KanKan Unlimited</a></li><li><a href="/nl/guide/siri-and-shortcuts/">Siri en Opdrachten</a></li><li><a href="/nl/guide/mac/">KanKan op de Mac</a></li><li><a href="/nl/guide/settings/">Instellingen</a></li><li><a href="/nl/guide/fix-a-problem/">Een probleem oplossen</a></li><li><a href="/nl/guide/ai-agent-access-mac/">AI-agenttoegang op de Mac (optioneel)</a></li></ol></nav>
+<p class="meta">KanKan is een persoonlijke projectmanager voor iPhone en Mac. <a href="https://apps.apple.com/app/id6819729136">Download de app in de App Store</a>. Nog vragen? Lees <a href="/questions/" hreflang="en">Vragen (EN)</a> of <a href="/nl/support.html">Support</a>, of mail naar <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">Privacybeleid (EN)</a><a href="/nl/support.html">Support</a><a href="/contact.html" hreflang="en">Probleem melden (EN)</a><a href="/mentions-legales.html" hreflang="en">Juridische informatie (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="Taal"><a href="/guide/sync-and-backup/" hreflang="en" lang="en">English</a><a href="/de/guide/sync-and-backup/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/sync-and-backup/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/sync-and-backup/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/sync-and-backup/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/sync-and-backup/" hreflang="it" lang="it">Italiano</a><a aria-current="page" href="/nl/guide/sync-and-backup/" lang="nl">Nederlands</a><a href="/pt-br/guide/sync-and-backup/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/sync-and-backup/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/sync-and-backup/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/sync-and-backup/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan wordt uitgegeven door DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

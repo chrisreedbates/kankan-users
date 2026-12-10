@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Una bacheca Kanban dentro una scheda | Guida di KanKan</title>
+<meta name="description" content="Dai a un progetto grande una sua bacheca. Scopri come KanKan imposta lo stato della scheda progetto e come aprire, usare e rimuovere la bacheca.">
+<link rel="canonical" href="https://getkankan.com/it/guide/board-inside-a-card/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/it/guide/board-inside-a-card/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Una bacheca dentro una scheda">
+<meta property="og:description" content="Dai a un progetto grande una sua bacheca. Scopri come KanKan imposta lo stato della scheda progetto e come aprire, usare e rimuovere la bacheca.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’icona dell’app KanKan, il titolo in inglese &ldquo;Pick up exactly where you left off.&rdquo; (Riprendi esattamente da dove eri rimasto) e la riga: Personal project manager for iPhone and Mac.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="Una bacheca dentro una scheda">
+<meta name="twitter:description" content="Dai a un progetto grande una sua bacheca. Scopri come KanKan imposta lo stato della scheda progetto e come aprire, usare e rimuovere la bacheca.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="L’icona dell’app KanKan, il titolo in inglese &ldquo;Pick up exactly where you left off.&rdquo; (Riprendi esattamente da dove eri rimasto) e la riga: Personal project manager for iPhone and Mac.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/it/guide/board-inside-a-card/#article",
+      "headline": "Una bacheca dentro una scheda",
+      "description": "Dai a un progetto grande una sua bacheca. Scopri come KanKan imposta lo stato della scheda progetto e come aprire, usare e rimuovere la bacheca.",
+      "url": "https://getkankan.com/it/guide/board-inside-a-card/",
+      "inLanguage": "it",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://getkankan.com/it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guida",
+          "item": "https://getkankan.com/it/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Una bacheca dentro una scheda",
+          "item": "https://getkankan.com/it/guide/board-inside-a-card/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="wrap">
+<header><nav aria-label="Principale"><a href="/it/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/it/guide/">Guida</a> <a href="/it/support.html">Assistenza</a> <a href="/contact.html" hreflang="en">Segnala un problema</a> <a href="/privacy.html" hreflang="en">Privacy</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Percorso di navigazione"><ol><li><a href="/it/">Home</a></li><li><a href="/it/guide/">Guida</a></li><li><a href="/it/guide/board-inside-a-card/" aria-current="page">Una bacheca dentro una scheda</a></li></ol></nav>
+<article class="guide">
+<h1>Una bacheca dentro una scheda</h1>
+<p class="lead">Un progetto grande può contenere una sua bacheca, la bacheca interna. Una scheda con una bacheca interna è una scheda progetto. Tu sposti le schede sulla bacheca interna. La scheda progetto la sposta KanKan.</p>
+<p class="meta qa-updated">Per KanKan 1.1.1. Ultimo aggiornamento: <time datetime="2026-12-10">10 dicembre 2026</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">In questa pagina</p><ul><li><a href="#status">Come KanKan imposta lo stato di una scheda progetto</a></li><li><a href="#add-board">Aggiungi una bacheca a una scheda</a></li><li><a href="#use-board">Aggiungi e sposta schede sulla bacheca interna</a></li><li><a href="#open-full-board">Apri la bacheca completa</a></li><li><a href="#go-back">Torna alla bacheca superiore</a></li><li><a href="#promote">Trasforma una voce della checklist in una scheda</a></li><li><a href="#move-to-done">Sposta nella colonna “Done” una scheda progetto con lavoro aperto</a></li><li><a href="#reopen">Riapri una scheda progetto finita</a></li><li><a href="#rename-board">Rinomina una bacheca interna</a></li><li><a href="#remove-board">Rimuovi la bacheca da una scheda</a></li><li><a href="#related">Vedi anche</a></li></ul></nav>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/sub-board-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/sub-board.png" width="1320" height="2868" loading="lazy" decoding="async" alt="La scheda Plan the garden. Il suo stato è Doing, impostato dalla sua bacheca. Sotto, la bacheca della scheda, 2 su 4 completate: la colonna “To Do” contiene Plant tomatoes, la colonna “Doing” contiene Build raised beds, con scadenza 21 novembre 2026 e checklist a 2 su 4, e la colonna “Done” inizia sul bordo destro. Sotto la bacheca: Add Due Date e i tag home e home/garden."></picture></figure>
+<h2 id="status">Come KanKan imposta lo stato di una scheda progetto</h2>
+<p>La scheda progetto mostra l’avanzamento della sua bacheca interna, per esempio “2 / 4”.</p>
+<p>Esempio: la scheda “Imbiancare la casa” è nella colonna “To Do” di “My Board”. Le aggiungi una bacheca interna, con le schede “Comprare la vernice” e “Imbiancare la cucina”. Ora “Imbiancare la casa” è una scheda progetto.</p>
+<p>KanKan segue queste regole:</p>
+<ol><li>Finché la bacheca interna ha schede, KanKan imposta lo stato di “Imbiancare la casa”. La sua riga <strong>Status</strong> riporta “Set by its board.”</li><li>Una bacheca interna vuota non cambia lo stato.</li><li>Sposti “Comprare la vernice” dalla colonna “To Do” alla colonna “Doing” della bacheca interna. KanKan sposta “Imbiancare la casa” nella colonna “Doing” di “My Board”.</li><li>Sposti entrambe le schede nella colonna “Done” della bacheca interna. KanKan sposta “Imbiancare la casa” nella colonna “Done” di “My Board”.</li><li>Le schede archiviate sulla bacheca interna non contano.</li><li>Non puoi spostare a mano “Imbiancare la casa” fuori dalla colonna “Done”. KanKan mostra “Can't Do That” e “Reopen a card on its board to reopen this card.”</li><li>Per riaprire “Imbiancare la casa”, sposta una delle sue schede fuori dalla colonna “Done” della bacheca interna. KanKan sposta “Imbiancare la casa” nella colonna “Doing”.</li><li>“Imbiancare la casa” può a sua volta stare sulla bacheca interna di una scheda progetto più grande, per esempio “Ristrutturare la casa”. Quando “Imbiancare la casa” va nella colonna “Done” come ultima scheda aperta di quella bacheca, KanKan sposta anche “Ristrutturare la casa” nella colonna “Done”.</li><li>Se sposti “Imbiancare la casa” nella colonna “Done” mentre “Comprare la vernice” è aperta, KanKan te lo chiede prima. Vedi <a href="#move-to-done">Sposta nella colonna “Done” una scheda progetto con lavoro aperto</a>.</li><li>KanKan non aggiunge nessuna riga al registro attività quando sposta una scheda progetto.</li></ol>
+<p>In queste regole, la prima colonna è la prima colonna che non è la colonna “Done”. Una scheda progetto va nella colonna “Doing” quando una scheda della sua bacheca interna lascia quella prima colonna.</p>
+<h2 id="add-board">Aggiungi una bacheca a una scheda</h2>
+<ol class="steps"><li>Apri la scheda.</li><li>Nella sezione <strong>Board</strong>, seleziona <strong>Add Board</strong>.</li></ol>
+<p class="result"><strong>Risultato:</strong> La scheda ha una bacheca interna con tre colonne: “To Do”, “Doing” e “Done”. La scheda resta nella sua colonna. La bacheca interna appare in piccolo dentro la scheda.</p>
+<p>Nella scheda, ogni colonna della bacheca interna mostra fino a 3 schede su iPhone e fino a 5 schede su Mac. Per vedere tutte le schede di una colonna, seleziona la riga “more” sotto la colonna.</p>
+<p class="note"><strong>Nota:</strong> Quando apri a schermo intero una bacheca interna vuota, vedi “Nothing here yet” e il pulsante <strong>Add Your First Card</strong>.</p>
+<h2 id="use-board">Aggiungi e sposta schede sulla bacheca interna</h2>
+<p>Puoi aggiungere, trascinare e aprire schede sulla bacheca interna dentro la scheda. Lì funziona anche il menu della scheda. Usa gli stessi passi della tua bacheca principale. Vedi <a href="/it/guide/cards/">Schede</a>.</p>
+<p class="note"><strong>Nota:</strong> Ogni scheda su una bacheca interna conta per il limite gratuito.</p>
+<h2 id="open-full-board">Apri la bacheca completa</h2>
+<ol class="steps"><li>Apri la scheda.</li><li>Nell’intestazione <strong>Board</strong>, seleziona il pulsante per espandere (<strong>Open Full Board</strong>).</li></ol>
+<p class="result"><strong>Risultato:</strong> La bacheca interna riempie lo schermo. Il suo titolo è il titolo della scheda.</p>
+<p>L’intestazione <strong>Board</strong> ha anche un pulsante <strong>⋯</strong>. Apre il menu <strong>Board Actions</strong>, che contiene anche <strong>Open Full Board</strong>.</p>
+<p>Su Mac puoi anche premere <kbd>⌘⇧Invio</kbd> (Comando-Maiusc-Invio).</p>
+<h2 id="go-back">Torna alla bacheca superiore</h2>
+<ol class="steps"><li>Usa il pulsante Indietro in cima alla bacheca.</li></ol>
+<p>Su una bacheca a due o più livelli di profondità, sotto il titolo appare un percorso. Seleziona un nome nel percorso per aprire quella bacheca.</p>
+<h2 id="promote">Trasforma una voce della checklist in una scheda</h2>
+<p>Quando una voce della checklist è grande, trasformala in una scheda sulla bacheca interna.</p>
+<ol class="steps"><li>Apri la scheda.</li><li>Seleziona il pulsante <strong>⋯</strong> a destra della voce della checklist.</li><li>Seleziona <strong>Promote to Card…</strong>.</li><li>Se la scheda non ha ancora una bacheca interna, seleziona <strong>Create Board &amp; Move</strong>.</li></ol>
+<p class="result"><strong>Risultato:</strong> La voce ora è una scheda in fondo alla prima colonna che non è la colonna “Done”. La nuova scheda ha il testo, la scadenza e i promemoria della voce. La voce esce dalla checklist. Se la scheda progetto era nella colonna “Done”, KanKan la riapre.</p>
+<p class="note"><strong>Nota:</strong> La nuova scheda conta per il limite gratuito.</p>
+<h2 id="move-to-done">Sposta nella colonna “Done” una scheda progetto con lavoro aperto</h2>
+<p>Se sposti una scheda progetto nella colonna “Done” mentre la sua bacheca interna ha schede aperte, KanKan te lo chiede prima. Il messaggio è “This Card Has Open Work”. Per esempio:</p>
+<blockquote class="ui-msg"><p>“Plan the garden” has 2 open cards on its board. Complete them, archive the card instead, or move it to Done as-is.</p></blockquote>
+<p>Seleziona una di queste opzioni:</p>
+<ul><li><strong>Complete Open Items</strong> completa tutte le schede aperte sulla bacheca interna, a ogni livello.</li><li><strong>Archive Instead</strong> archivia la scheda progetto.</li><li><strong>Move to Done Anyway</strong> sposta la scheda nella colonna “Done”. Le schede della sua bacheca interna restano aperte. La riga “Status” riporta “Marked done manually — its board still has open work.”</li><li><strong>Cancel</strong> non cambia nulla.</li></ul>
+<h2 id="reopen">Riapri una scheda progetto finita</h2>
+<ol class="steps"><li>Apri la bacheca completa della scheda progetto.</li><li>Sposta una scheda di quella bacheca fuori dalla colonna “Done”.</li></ol>
+<p class="result"><strong>Risultato:</strong> KanKan sposta la scheda progetto nella colonna “Doing”.</p>
+<h2 id="rename-board">Rinomina una bacheca interna</h2>
+<p>Una bacheca interna ha il titolo della sua scheda. Per rinominare la bacheca interna, rinomina la scheda.</p>
+<h2 id="remove-board">Rimuovi la bacheca da una scheda</h2>
+<p>Rimuovi la bacheca interna quando non ti serve. La scheda resta.</p>
+<ol class="steps"><li>Apri la scheda.</li><li>Nell’intestazione <strong>Board</strong>, seleziona il pulsante <strong>⋯</strong>.</li><li>Seleziona <strong>Remove Board…</strong>.</li><li>Seleziona uno dei pulsanti del messaggio. La tabella qui sotto spiega cosa fa ciascuno.</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">Situazione</th><th scope="col">Cosa succede</th></tr></thead><tbody><tr><td>La bacheca interna è vuota e selezioni <strong>Remove</strong>.</td><td>KanKan rimuove la bacheca interna e le sue colonne. La scheda resta nella sua colonna.</td></tr><tr><td>La bacheca interna ha schede e selezioni <strong>Move</strong> con il numero di schede, per esempio <strong>Move 4 Cards to My Board</strong>.</td><td>Le schede vanno sulla bacheca che contiene la scheda progetto. KanKan ti dice quante schede ha spostato. La scheda non ha più una bacheca interna.</td></tr><tr><td>La bacheca interna ha schede e selezioni <strong>Delete Board</strong> con il numero di schede, per esempio <strong>Delete Board and 4 Cards</strong>.</td><td>KanKan elimina in modo definitivo la bacheca interna e le sue schede. La scheda non ha più una bacheca interna.</td></tr><tr><td>Selezioni <strong>Cancel</strong>.</td><td>Non cambia nulla.</td></tr></tbody></table></div>
+<p>Quando le schede si spostano, le schede della colonna “Done” vanno nella colonna “Done”. Le schede di una colonna con lo stesso nome vanno in quella colonna. Tutte le altre schede vanno nella prima colonna che non è la colonna “Done”.</p>
+<p class="note caution"><strong>Attenzione:</strong> Per tenere le schede, seleziona <strong>Move</strong>. Non puoi annullare un’eliminazione. Non puoi riportare le schede spostate in una bacheca interna.</p>
+<p>Puoi anche selezionare <strong>Remove Board…</strong> nel menu <strong>More</strong> della bacheca completa. Su Mac, anche la barra dei menu ha <strong>Card › Remove Board…</strong>.</p>
+<h2 id="related">Vedi anche</h2>
+<ul><li><a href="/questions/kanban-board-inside-a-card/" hreflang="en">Una scheda può avere una sua bacheca? (EN)</a></li><li><a href="/questions/how-to-break-a-big-project-into-steps/" hreflang="en">Come divido un progetto grande in passi? (EN)</a></li><li><a href="/it/guide/inside-a-card/">Guida: Dentro una scheda</a></li><li><a href="/it/guide/archive-and-restore/">Guida: Archiviare e ripristinare</a></li></ul>
+<nav class="guide-pager" aria-label="Sezione precedente e successiva"><a class="prev" href="/it/guide/inside-a-card/" rel="prev"><span>Precedente</span>Dentro una scheda</a><a class="next" href="/it/guide/due-dates-and-reminders/" rel="next"><span>Successiva</span>Scadenze e promemoria</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/it/guide/">Guida di KanKan</a>: tutte le sezioni</p><ol><li><a href="/it/guide/get-started/">Primi passi</a></li><li><a href="/it/guide/boards-and-columns/">Bacheche e colonne</a></li><li><a href="/it/guide/cards/">Schede</a></li><li><a href="/it/guide/inside-a-card/">Dentro una scheda</a></li><li><a href="/it/guide/board-inside-a-card/" aria-current="page">Una bacheca dentro una scheda</a></li><li><a href="/it/guide/due-dates-and-reminders/">Scadenze e promemoria</a></li><li><a href="/it/guide/tags-and-filter/">Tag e filtro per tag</a></li><li><a href="/it/guide/archive-and-restore/">Archiviare e ripristinare</a></li><li><a href="/it/guide/sync-and-backup/">Sincronizzazione iCloud e backup</a></li><li><a href="/it/guide/free-limit-and-unlimited/">Limite gratuito e KanKan Unlimited</a></li><li><a href="/it/guide/siri-and-shortcuts/">Siri e Comandi Rapidi</a></li><li><a href="/it/guide/mac/">KanKan su Mac</a></li><li><a href="/it/guide/settings/">Impostazioni</a></li><li><a href="/it/guide/fix-a-problem/">Risolvere un problema</a></li><li><a href="/it/guide/ai-agent-access-mac/">Accesso agenti IA su Mac (facoltativo)</a></li></ol></nav>
+<p class="meta">KanKan gestisce i tuoi progetti personali su iPhone e Mac. <a href="https://apps.apple.com/app/id6819729136">Scaricala dall’App Store</a>. Altre domande? Leggi <a href="/questions/" hreflang="en">Domande (EN)</a> o <a href="/it/support.html">Assistenza</a>, oppure scrivi a <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">Informativa sulla privacy (EN)</a><a href="/it/support.html">Assistenza</a><a href="/contact.html" hreflang="en">Segnala un problema (EN)</a><a href="/mentions-legales.html" hreflang="en">Note legali (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="Lingua"><a href="/guide/board-inside-a-card/" hreflang="en" lang="en">English</a><a href="/de/guide/board-inside-a-card/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/board-inside-a-card/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/board-inside-a-card/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/board-inside-a-card/" hreflang="fr" lang="fr">Français</a><a aria-current="page" href="/it/guide/board-inside-a-card/" lang="it">Italiano</a><a href="/nl/guide/board-inside-a-card/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/board-inside-a-card/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/board-inside-a-card/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/board-inside-a-card/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/board-inside-a-card/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan è pubblicata da DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

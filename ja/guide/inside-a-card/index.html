@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>カードのチェックリスト、メモ、ログ | KanKanガイド</title>
+<meta name="description" content="KanKanのカードの中身：チェックリストを追加して項目にチェックを付け、電話番号などをメモに書き、日付入りのアクティビティログにやったことを記録します。">
+<link rel="canonical" href="https://getkankan.com/ja/guide/inside-a-card/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ja/guide/inside-a-card/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="カードの中身：チェックリスト、メモ、アクティビティログ">
+<meta property="og:description" content="KanKanのカードの中身：チェックリストを追加して項目にチェックを付け、電話番号などをメモに書き、日付入りのアクティビティログにやったことを記録します。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="カードの中身：チェックリスト、メモ、アクティビティログ">
+<meta name="twitter:description" content="KanKanのカードの中身：チェックリストを追加して項目にチェックを付け、電話番号などをメモに書き、日付入りのアクティビティログにやったことを記録します。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ja/guide/inside-a-card/#article",
+      "headline": "カードの中身：チェックリスト、メモ、アクティビティログ",
+      "description": "KanKanのカードの中身：チェックリストを追加して項目にチェックを付け、電話番号などをメモに書き、日付入りのアクティビティログにやったことを記録します。",
+      "url": "https://getkankan.com/ja/guide/inside-a-card/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://getkankan.com/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://getkankan.com/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "カードの中身",
+          "item": "https://getkankan.com/ja/guide/inside-a-card/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<div class="wrap">
+<header><nav aria-label="メイン"><a href="/ja/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ja/guide/">ガイド</a> <a href="/ja/support.html">サポート</a> <a href="/contact.html" hreflang="en">問題を報告</a> <a href="/privacy.html" hreflang="en">プライバシー</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/guide/">ガイド</a></li><li><a href="/ja/guide/inside-a-card/" aria-current="page">カードの中身</a></li></ol></nav>
+<article class="guide">
+<h1>カードの中身：チェックリスト、メモ、アクティビティログ</h1>
+<p class="lead">カードの中には、カードを完了するためのタスク、大切なメモ、やったことの記録を書けます。そうすれば、次に続きから始める場所がわかります。</p>
+<p class="meta qa-updated">KanKan 1.1.1対応。最終更新：<time datetime="2026-12-10">2026年12月10日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#add-item">チェックリストの項目を追加する</a></li><li><a href="#check-off">チェックリストの項目にチェックを付ける</a></li><li><a href="#show-done">チェック済みの項目を表示・非表示にする</a></li><li><a href="#edit-item">チェックリストの項目を編集する</a></li><li><a href="#order-items">チェックリストの項目の順番を変える</a></li><li><a href="#delete-item">チェックリストの項目を削除する</a></li><li><a href="#item-to-card">チェックリストの項目をカードにする</a></li><li><a href="#add-notes">メモを追加する</a></li><li><a href="#add-log-line">アクティビティログに1行追加する</a></li><li><a href="#log-contents">アクティビティログに記録されるもの</a></li><li><a href="#edit-log-line">アクティビティログの行を編集・削除する</a></li><li><a href="#related">関連情報</a></li></ul></nav>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/card-detail-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/card-detail.png" width="1320" height="2868" loading="lazy" decoding="async" alt="カード「Plan a birthday party」：タグ「family」と「home」、メモ「Saturday, 3 pm. Twelve guests」、5件中3件完了のチェックリスト。未完了の項目「Buy decorations」と「Buy candles」が上にあります。チェック済みの項目「Send invitations」「Book the venue」「Order the cake」が下にあります。"></picture></figure>
+<h2 id="add-item">チェックリストの項目を追加する</h2>
+<p>チェックリストには、このカードを完了するためにやるべきタスクを書きます。チェックリストの項目は、1つが1つのタスクです。</p>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Checklist</strong>セクションで、<strong>Add item</strong>を選択します。</li><li>項目を入力します。</li><li>Returnキーを押します。</li><li>項目をもう1つ追加するには、それを入力します。</li><li>Returnキーを押します。</li></ol>
+<p class="result"><strong>結果：</strong>チェックリストのヘッダーに2つの数が表示されます。チェック済みの項目数と、すべての項目数です。たとえば「0 / 3」です。ボード上のカードにも同じ数が表示されます。</p>
+<p class="note"><strong>注：</strong>チェックリストの項目は、無料の上限の数に含まれません。</p>
+<h2 id="check-off">チェックリストの項目にチェックを付ける</h2>
+<ol class="steps"><li>項目の左にある丸を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>項目は未完了の項目の下に移動します。KanKanはアクティビティログに「Ticked: Book the venue」のような行を1行追加します。iPhoneでは、その項目のリマインダーが止まります。</p>
+<p>チェックを外すには、丸をもう一度選択します。KanKanは「Un-ticked: Book the venue」のような行を追加します。</p>
+<p class="note"><strong>注：</strong>すべての項目にチェックを付けても、カードは移動しません。カードは自分で「Done」列に移動してください。</p>
+<h2 id="show-done">チェック済みの項目を表示・非表示にする</h2>
+<p>項目にチェックを付けると、未完了の項目の下に「3 done」のような行が表示されます。この行を選択すると、チェック済みの項目を表示したり隠したりできます。</p>
+<p>チェック済みの項目が3つを超えると、KanKanはチェック済みの項目を隠します。KanKanは、このデバイス上でカードごとにあなたの選択を覚えています。</p>
+<h2 id="edit-item">チェックリストの項目を編集する</h2>
+<ol class="steps"><li>項目のテキストを選択します。</li><li>変更を入力します。</li></ol>
+<p class="result"><strong>結果：</strong>入力をやめてから1.5秒後に、KanKanは変更を保存します。Returnキーを押したときや、入力欄から離れたときにも保存されます。</p>
+<h2 id="order-items">チェックリストの項目の順番を変える</h2>
+<h3 class="platform">iPhoneの場合</h3>
+<ol class="steps"><li>項目を長押しします。</li><li>上または下にドラッグします。</li></ol>
+<p>チェックリストに項目が2つ以上ある場合は、チェックリストのヘッダーで<strong>Edit</strong>をタップすることもできます。</p>
+<h3 class="platform">Macの場合</h3>
+<ol class="steps"><li>項目の右にある<strong>⋯</strong>ボタンをクリックします。</li><li><strong>Move Up</strong>または<strong>Move Down</strong>をクリックします。</li></ol>
+<p class="note"><strong>注：</strong>項目は、自分のグループ（未完了の項目、またはチェック済みの項目）の中でだけ移動します。</p>
+<h2 id="delete-item">チェックリストの項目を削除する</h2>
+<h3 class="platform">iPhoneの場合</h3>
+<ol class="steps"><li>項目を左にスワイプします。</li><li><strong>Delete</strong>をタップします。</li></ol>
+<h3 class="platform">Macの場合</h3>
+<ol class="steps"><li>項目を右クリックします。項目の右にある<strong>⋯</strong>ボタンをクリックすることもできます。</li><li><strong>Delete</strong>をクリックします。</li></ol>
+<h2 id="item-to-card">チェックリストの項目をカードにする</h2>
+<p>チェックリストの項目が大きい場合は、その項目を、このカードの中のボードのカードにできます。中のボードとは、カードの中のボードのことです。<a href="/ja/guide/board-inside-a-card/#promote">チェックリストの項目をカードにする</a>をご覧ください。</p>
+<h2 id="add-notes">メモを追加する</h2>
+<p>メモには、連絡先、注文番号、大切な名前など、残しておきたい情報を書きます。</p>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Notes</strong>セクションで、空の入力欄を選択します。入力欄には<strong>Add notes…</strong>と表示されています。</li><li>メモを入力します。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanはメモを自動で保存します。保存ボタンはありません。</p>
+<p class="note"><strong>注：</strong>2台のデバイスで同時にメモが変更された場合、KanKanは両方のバージョンを保存し、そのことをお知らせします。</p>
+<h2 id="add-log-line">アクティビティログに1行追加する</h2>
+<p>アクティビティログは、このカードでやったことの日付入りの記録です。作業をやめる前に1行書いておきましょう。そうすれば、次にどこから始めればよいかがわかります。</p>
+<ol class="steps"><li>カードを開きます。</li><li><strong>Activity</strong>セクションで、<strong>What did you do?</strong>と表示された入力欄を選択します。</li><li>やったことを入力します。たとえば「業者に電話した。部品は来週届く。」です。</li><li>Returnキーを押します。上向き矢印のボタンを選択することもできます。</li></ol>
+<p class="result"><strong>結果：</strong>その行が、日付と時刻つきでログのいちばん上に表示されます。たとえば「28-Aug-2026 14:32」です。</p>
+<h2 id="log-contents">アクティビティログに記録されるもの</h2>
+<ul><li>あなたが入力した行。</li><li>カードを別の列に移動するたびに記録される「Moved:」の行。KanKanがプロジェクトカード（中のボードがあるカード）を自動で移動したときは、行は追加されません。</li><li>チェックリストの項目にチェックを付けたり外したりするたびに記録される「Ticked:」または「Un-ticked:」の行。</li><li>AIアシスタントによる変更（アシスタントの名前つき）。これは、Mac上でAIアシスタントにアクセスを与えた場合にだけ記録されます。<a href="/ja/guide/ai-agent-access-mac/">MacのAIエージェントアクセス</a>をご覧ください。</li></ul>
+<p>あなたが行うほかの変更では、行は追加されません。たとえば、メモ、タグ、期限を変更しても、行は追加されません。</p>
+<p>いちばん新しい行が上に表示されます。KanKanは最初に3行を表示します。もっと見るには、<strong>Show more</strong>または<strong>Show all</strong>を選択します。</p>
+<h2 id="edit-log-line">アクティビティログの行を編集・削除する</h2>
+<h3 class="platform">iPhoneの場合</h3>
+<ol class="steps"><li>行を長押しします。</li><li><strong>Edit</strong>または<strong>Delete</strong>をタップします。</li></ol>
+<h3 class="platform">Macの場合</h3>
+<ol class="steps"><li>行を右クリックします。</li><li><strong>Edit</strong>または<strong>Delete</strong>をクリックします。</li></ol>
+<p>編集するには、テキストを変更します。次に<strong>Save</strong>を選択します。削除するには、メッセージ「Delete this line?」で<strong>Delete</strong>を選択します。</p>
+<p class="result"><strong>結果：</strong>編集した行では、日付の横に「edited」と表示されます。</p>
+<p class="note"><strong>注：</strong>編集できるのは、自分で入力した行だけです。自分で入力した行は、どれでも削除できます。「Moved:」など、KanKanが書いた行は編集も削除もできません。削除した行は復元できません。</p>
+<h2 id="related">関連情報</h2>
+<ul><li><a href="/questions/how-to-break-a-big-project-into-steps/" hreflang="en">大きなプロジェクトを手順に分けるには？（EN）</a></li><li><a href="/questions/pick-up-a-project-where-you-left-off/" hreflang="en">中断したプロジェクトを続けるには？（EN）</a></li><li><a href="/questions/work-log-app-for-mac/" hreflang="en">MacとiPhoneで使える作業記録アプリはありますか？（EN）</a></li><li><a href="/ja/guide/board-inside-a-card/">ガイド：カードの中のボード</a></li></ul>
+<nav class="guide-pager" aria-label="前後のセクション"><a class="prev" href="/ja/guide/cards/" rel="prev"><span>前へ</span>カード</a><a class="next" href="/ja/guide/board-inside-a-card/" rel="next"><span>次へ</span>カードの中のボード</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ja/guide/">KanKanガイド</a>：すべてのセクション</p><ol><li><a href="/ja/guide/get-started/">はじめに</a></li><li><a href="/ja/guide/boards-and-columns/">ボードと列</a></li><li><a href="/ja/guide/cards/">カード</a></li><li><a href="/ja/guide/inside-a-card/" aria-current="page">カードの中身</a></li><li><a href="/ja/guide/board-inside-a-card/">カードの中のボード</a></li><li><a href="/ja/guide/due-dates-and-reminders/">期限とリマインダー</a></li><li><a href="/ja/guide/tags-and-filter/">タグとタグによる絞り込み</a></li><li><a href="/ja/guide/archive-and-restore/">アーカイブと復元</a></li><li><a href="/ja/guide/sync-and-backup/">iCloud同期とバックアップ</a></li><li><a href="/ja/guide/free-limit-and-unlimited/">無料の上限とKanKan Unlimited</a></li><li><a href="/ja/guide/siri-and-shortcuts/">Siriとショートカット</a></li><li><a href="/ja/guide/mac/">Mac版KanKan</a></li><li><a href="/ja/guide/settings/">設定</a></li><li><a href="/ja/guide/fix-a-problem/">問題を解決する</a></li><li><a href="/ja/guide/ai-agent-access-mac/">MacのAIエージェントアクセス（オプション）</a></li></ol></nav>
+<p class="meta">KanKanは、iPhoneとMacで使える個人向けのプロジェクト管理アプリです。<a href="https://apps.apple.com/app/id6819729136">App Storeからダウンロード</a>できます。ほかに質問がある場合は、<a href="/questions/" hreflang="en">よくある質問（EN）</a>または<a href="/ja/support.html">サポート</a>をご覧ください。<a href="mailto:support@getkankan.com">support@getkankan.com</a>までメールでお問い合わせいただくこともできます。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">プライバシーポリシー（EN）</a><a href="/ja/support.html">サポート</a><a href="/contact.html" hreflang="en">問題を報告（EN）</a><a href="/mentions-legales.html" hreflang="en">法的情報（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="言語"><a href="/guide/inside-a-card/" hreflang="en" lang="en">English</a><a href="/de/guide/inside-a-card/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/inside-a-card/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/inside-a-card/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/inside-a-card/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/inside-a-card/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/inside-a-card/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/inside-a-card/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a aria-current="page" href="/ja/guide/inside-a-card/" lang="ja">日本語</a><a href="/ko/guide/inside-a-card/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/inside-a-card/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKanはDECEMBER CAPITALが提供しています。&copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>
