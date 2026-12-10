@@ -12,7 +12,7 @@
       <link>https://getkankan.com/updates/kanban-board-for-claude-code-mcp/</link>
       <guid isPermaLink="true">https://getkankan.com/updates/kanban-board-for-claude-code-mcp/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>A devlog note. What works today with KanKan MCP on Mac, what an AI agent can and cannot do on your board, and what we are working on next.</description>
+      <description>A devlog note. What works today on Mac with KanKan's MCP server: Claude Code can read and change your board, and its changes to cards are written to the card's activity log with the agent's name. Also: what an agent cannot do, and what we are working on next.</description>
     </item>
     <item>
       <title>KanKan 1.1.1: a clearer App Store page - project planner and work log</title>

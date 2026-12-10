@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>A Kanban board Claude Code can work on, through MCP</title>
-<meta name="description" content="KanKan for Mac has a local MCP server. Claude Code can read your Kanban board and change cards, and every change goes in the card&rsquo;s activity log.">
+<meta name="description" content="Claude Code can work on your KanKan Kanban board through MCP, and its changes to cards are written to the card&rsquo;s activity log with the agent&rsquo;s name.">
 <link rel="canonical" href="https://getkankan.com/updates/kanban-board-for-claude-code-mcp/">
 <link rel="alternate" type="application/rss+xml" title="KanKan Devlog" href="https://getkankan.com/updates/feed.xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://getkankan.com/updates/kanban-board-for-claude-code-mcp/">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="A Kanban board Claude Code can work on, through MCP">
-<meta property="og:description" content="KanKan for Mac has a local MCP server. Claude Code can read your Kanban board and change cards, and every change goes in the card&rsquo;s activity log.">
+<meta property="og:description" content="Claude Code can work on your KanKan Kanban board through MCP, and its changes to cards are written to the card&rsquo;s activity log with the agent&rsquo;s name.">
 <meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,7 +29,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@kankan_app">
 <meta name="twitter:title" content="A Kanban board Claude Code can work on, through MCP">
-<meta name="twitter:description" content="KanKan for Mac has a local MCP server. Claude Code can read your Kanban board and change cards, and every change goes in the card&rsquo;s activity log.">
+<meta name="twitter:description" content="Claude Code can work on your KanKan Kanban board through MCP, and its changes to cards are written to the card&rsquo;s activity log with the agent&rsquo;s name.">
 <meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
 <meta name="twitter:image:alt" content="The KanKan app icon, the headline &ldquo;Pick up exactly where you left off.&rdquo; and the line: Personal project manager for iPhone and Mac.">
 <link rel="stylesheet" href="/style.css">
@@ -40,7 +40,7 @@
     {
       "@type": "BlogPosting",
       "headline": "A Kanban board Claude Code can work on, through MCP",
-      "description": "KanKan for Mac has a local MCP server. Claude Code can read your Kanban board and change cards, and every change goes in the card's activity log.",
+      "description": "Claude Code can work on your KanKan Kanban board through MCP, and its changes to cards are written to the card's activity log with the agent's name.",
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "inLanguage": "en",
@@ -72,27 +72,29 @@
 <article>
 <h1>A Kanban board Claude Code can work on, through MCP</h1>
 <p class="meta">Devlog note &middot; <time datetime="2026-12-10">10 December 2026</time> &middot; Mac</p>
-<p class="lead">KanKan is a personal project manager on a Kanban board, for iPhone and Mac. Each card is a task, or a whole project with its tasks inside, and every card keeps an activity log of what was done. On Mac, you can let Claude Code work on the same board through MCP (Model Context Protocol): this is KanKan MCP, called Agent Access in the app. This note says what works today in KanKan 1.1.1, what an AI agent can and cannot do, and what we are working on next.</p>
+<p class="lead">KanKan is a personal project manager on a Kanban board, for iPhone and Mac. On Mac, you can let Claude Code work on the same board through MCP (Model Context Protocol), with KanKan&rsquo;s MCP server, called Agent Access in the app.</p>
 <p><a class="soon" href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-other&amp;mt=8"><span class="dot" aria-hidden="true"></span>See KanKan on the App Store</a></p>
 
-<h2>What works today</h2>
+<h2>What works today in KanKan 1.1.1</h2>
 <p>Agent Access is in the KanKan Mac app. It is not in the iPhone app. It is optional: KanKan works without any AI. Nothing can connect until you create an access token in KanKan&rsquo;s Settings on the Mac.</p>
-<p>Agent Access is a local MCP server inside the Mac app. An AI app can reach it only from the same Mac, and only while KanKan is open. Agent Access works with AI apps on the same Mac that support MCP over HTTP, such as Claude Code. Nothing leaves your Mac through KanKan: no KanKan server is involved.</p>
+<p>Agent Access is a local MCP server inside the Mac app. An AI app can reach it only from the same Mac, and only while KanKan is open. Agent Access works with AI apps on the same Mac that support MCP over HTTP, such as Claude Code. KanKan sends nothing to a KanKan server for this: the connection stays on your Mac. What the AI app does with the board data it reads is up to that app.</p>
 
 <h2>How it works</h2>
 <ol>
 <li>On your Mac, open Settings in KanKan and find the Agent Access section.</li>
-<li>Create an access token for one assistant. For each token, you choose Read-only or Read &amp; write.</li>
-<li>In the MCP settings of Claude Code, add the endpoint that KanKan shows, and the token.</li>
-<li>While KanKan is open, Claude Code can read your boards. With a Read &amp; write token, it can also change them for you.</li>
-<li>Every change the agent makes goes into the activity log of the card, with the agent&rsquo;s name.</li>
-<li>When you no longer want an assistant to have access, revoke its token.</li>
+<li>Type a name for the assistant. In Scope, select Read-only or Read &amp; write. Then select Create Access Token&hellip; and copy the token.</li>
+<li>In the MCP settings of Claude Code, add the address from the Endpoint row in KanKan, and the token.</li>
+<li>Most changes the agent makes to a card, such as moving it, ticking an item, editing it, setting a due date or adding a tag, go into the card&rsquo;s activity log with the agent&rsquo;s name.</li>
+<li>When you no longer want an assistant to have access, select Revoke next to its token.</li>
 </ol>
+<p>For step 3, you can type a command like this one in your terminal, with your own token in place of &lt;token&gt;:</p>
+<p><code>claude mcp add --transport http kankan http://127.0.0.1:4741/mcp --header "Authorization: Bearer &lt;token&gt;"</code></p>
 <p>The steps with every button name are in the guide: <a href="/guide/ai-agent-access-mac/">AI agent access on Mac</a>. The short version is in <a href="/support.html#agent-access">Support: What is Agent Access on Mac?</a></p>
 
 <h2>What an agent can and cannot do</h2>
-<p>With a Read-only token, an agent can read your boards. It cannot change them.</p>
-<p>With a Read &amp; write token, an agent can also change cards, checklists, due dates and tags. For example, you can ask Claude Code &ldquo;What is on my plate today?&rdquo;, &ldquo;Add a card to call the bank on Friday&rdquo; or &ldquo;Move the cards I finished to the Done column&rdquo;. You see the result on the same board, and you see in each card&rsquo;s log what the agent did.</p>
+<p>With a Read-only token, an agent can only read your boards. It cannot change them.</p>
+<p>With a Read &amp; write token, an agent can also change cards, checklists, due dates and tags. For example, you can ask Claude Code &ldquo;What is on my plate today?&rdquo; or &ldquo;Tick &lsquo;Book the venue&rsquo; on the birthday card&rdquo;.</p>
+<p>A Read &amp; write token can also delete cards, columns, sub-boards, tags and checklist items. By default KanKan makes the agent ask you in its chat first, and you can switch that off for each token. Archiving a card runs at once and can be undone: you restore the card from Archived, in the board&rsquo;s More menu.</p>
 <p>An agent cannot:</p>
 <ul>
 <li>reach KanKan when the app is closed, or from another device;</li>
@@ -104,11 +106,11 @@
 <!-- IN-PROGRESS-SECTION start -->
 <section aria-labelledby="next-h">
 <h2 id="next-h">What we are working on next: in development, not in the App Store version</h2>
-<p>This part is in development. It is not in the App Store version of KanKan. We are building a way for AI assistants to work with your board when your Mac is off, and from the assistant apps you already use. It is in private testing.</p>
-<p>It will keep the same rules as the Mac feature above:</p>
+<p>This part is in development. It is not in the App Store version of KanKan. We are building a way for AI assistants to work with your board when your Mac is off, and from AI assistant apps. It is in private testing.</p>
+<p>It is built on these rules:</p>
 <ul>
-<li>Nothing can connect until you give access, and you can take access away at any time.</li>
-<li>Every change an assistant makes is logged on the card.</li>
+<li>You turn it on, and you can turn it off.</li>
+<li>Changes to cards are written to the card&rsquo;s activity log with the assistant&rsquo;s name.</li>
 <li>Deleting or archiving asks you first.</li>
 </ul>
 <p>We will write about it on this devlog when it is ready.</p>
@@ -117,13 +119,13 @@
 
 <h2>Questions</h2>
 <h3>Is there a Kanban board for Claude Code?</h3>
-<p>Yes. KanKan for Mac lets Claude Code read your Kanban board and change cards, checklists, due dates and tags, after you give it a token in KanKan&rsquo;s Settings. Every change is written to the card&rsquo;s activity log with the agent&rsquo;s name.</p>
+<p>Yes. KanKan for Mac lets Claude Code read and change your Kanban board through MCP, and its changes to cards are written to the card&rsquo;s activity log with the agent&rsquo;s name.</p>
 <h3>Does KanKan have an MCP server?</h3>
-<p>Yes. The KanKan Mac app has a local MCP server called Agent Access. Claude Code on the same Mac can connect to it while KanKan is open, with a token that you create.</p>
+<p>Yes. KanKan&rsquo;s MCP server is in the Mac app, and it is called Agent Access. Claude Code on the same Mac can connect to it while KanKan is open, with a token that you create.</p>
 <h3>Can an AI agent use KanKan on iPhone?</h3>
 <p>No. Agent Access is only in the Mac app. You can use KanKan on iPhone without any AI.</p>
 <h3>Do I need AI to use KanKan?</h3>
-<p>No. Agent Access is optional, and KanKan works the same without it. Read <a href="/questions/do-i-need-ai-to-use-kankan/">Do I need to use AI to use KanKan?</a> KanKan is free for up to 10 cards; then a subscription, price shown in the App Store. If you are still choosing an app, read <a href="/questions/best-kanban-app-for-iphone-and-mac/">Best Kanban app for iPhone and Mac</a>.</p>
+<p>No. <a href="/questions/do-i-need-ai-to-use-kankan/">Agent Access is optional</a>, and KanKan works the same without it. You can use KanKan free for up to 10 cards that are not archived; then a subscription, price shown in the App Store. If you are still choosing an app, read <a href="/questions/best-kanban-app-for-iphone-and-mac/">Best Kanban app for iPhone and Mac</a>.</p>
 
 <p><a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-other&amp;mt=8">KanKan on the App Store</a> &middot; <a href="/updates/">All updates</a> &middot; <a href="/updates/kankan-1-1-1/">KanKan 1.1.1</a> &middot; <a href="/support.html">Support</a></p>
 <section class="feedback" aria-labelledby="feedback-h">
