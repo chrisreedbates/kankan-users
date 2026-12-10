@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>ボードと列：追加、名前変更、移動 | KanKanガイド</title>
+<meta name="description" content="KanKanでボードの名前を変更し、列を追加・名前変更・移動・削除します。「Done」列のしくみと、ボード間の移動方法も説明します。">
+<link rel="canonical" href="https://getkankan.com/ja/guide/boards-and-columns/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/boards-and-columns/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/boards-and-columns/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/boards-and-columns/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/boards-and-columns/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/boards-and-columns/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/boards-and-columns/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/boards-and-columns/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/boards-and-columns/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/boards-and-columns/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/boards-and-columns/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/boards-and-columns/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/boards-and-columns/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ja/guide/boards-and-columns/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ボードと列">
+<meta property="og:description" content="KanKanでボードの名前を変更し、列を追加・名前変更・移動・削除します。「Done」列のしくみと、ボード間の移動方法も説明します。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="ボードと列">
+<meta name="twitter:description" content="KanKanでボードの名前を変更し、列を追加・名前変更・移動・削除します。「Done」列のしくみと、ボード間の移動方法も説明します。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ja/guide/boards-and-columns/#article",
+      "headline": "ボードと列",
+      "description": "KanKanでボードの名前を変更し、列を追加・名前変更・移動・削除します。「Done」列のしくみと、ボード間の移動方法も説明します。",
+      "url": "https://getkankan.com/ja/guide/boards-and-columns/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://getkankan.com/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://getkankan.com/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ボードと列",
+          "item": "https://getkankan.com/ja/guide/boards-and-columns/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<div class="wrap">
+<header><nav aria-label="メイン"><a href="/ja/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ja/guide/">ガイド</a> <a href="/ja/support.html">サポート</a> <a href="/contact.html" hreflang="en">問題を報告</a> <a href="/privacy.html" hreflang="en">プライバシー</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/guide/">ガイド</a></li><li><a href="/ja/guide/boards-and-columns/" aria-current="page">ボードと列</a></li></ol></nav>
+<article class="guide">
+<h1>ボードと列</h1>
+<p class="lead">ボードには、カードが列ごとに並んでいます。このページでは、ボードとその列を変更する方法を説明します。</p>
+<p class="meta qa-updated">KanKan 1.1.1対応。最終更新：<time datetime="2026-12-10">2026年12月10日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#about-boards">ボードについて</a></li><li><a href="#rename-board">メインボードの名前を変更する</a></li><li><a href="#move-between-boards">ボード間を移動する</a></li><li><a href="#add-column">列を追加する</a></li><li><a href="#column-menu">列のメニューを開く</a></li><li><a href="#rename-column">列の名前を変更する</a></li><li><a href="#move-column">列を移動する</a></li><li><a href="#done-column">列を「Done」列にする</a></li><li><a href="#delete-column">列を削除する</a></li><li><a href="#related">関連情報</a></li></ul></nav>
+<h2 id="about-boards">ボードについて</h2>
+<p>KanKanには、メインボードが1つあります。名前を変更するまで、その名前は「My Board」です。</p>
+<p>カードの中に、専用のボード（中のボード）を持たせることもできます。中のボードの名前は、そのカードと同じです。<a href="/ja/guide/board-inside-a-card/">カードの中のボード</a>をご覧ください。</p>
+<p>ボードには、<strong>Focus</strong>ボタン、<strong>+</strong>ボタン、<strong>More</strong>メニューがあります。メインボードには、太陽の記号の<strong>Today</strong>ボタンもあります。</p>
+<h3 class="platform">iPhoneの場合</h3>
+<p>2つの列と、次の列の一部が表示されます。ほかの列を見るには、横にスクロールします。</p>
+<h3 class="platform">Macの場合</h3>
+<p>すべての列は同じ幅で、合わせてウインドウいっぱいに表示されます。ウインドウの幅が足りない場合は、横にスクロールします。</p>
+<h2 id="rename-board">メインボードの名前を変更する</h2>
+<ol class="steps"><li>メインボードを開きます。</li><li><strong>More</strong>メニューを開きます。</li><li><strong>Rename Board</strong>を選択します。</li><li>新しい名前を入力します。</li><li><strong>Rename</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>新しい名前がボードの上部に表示されます。</p>
+<p class="note"><strong>注：</strong>中のボードの名前を変更するには、そのカードの名前を変更します。</p>
+<h2 id="move-between-boards">ボード間を移動する</h2>
+<p>中のボードを開いたときは、上部の戻るボタンで元のボードに戻ります。</p>
+<p>2階層以上下のボードでは、タイトルの下にパスが表示されます。たとえば「My Board › Move house › Packing」です。パスの中の名前を選択すると、そのボードが開きます。</p>
+<h2 id="add-column">列を追加する</h2>
+<ol class="steps"><li><strong>More</strong>メニューを開きます。</li><li><strong>Add Column</strong>を選択します。</li><li>列の名前を入力します。</li><li><strong>Add</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>新しい列は、ボードの右端（「Done」列の後ろ）に入ります。移動するには、<a href="#move-column">列を移動する</a>をご覧ください。</p>
+<h2 id="column-menu">列のメニューを開く</h2>
+<p>列にはそれぞれ、列の操作をまとめたメニューがあります。</p>
+<ol class="steps"><li>列のヘッダーにある<strong>⋯</strong>ボタンを選択します。</li></ol>
+<h3 class="platform">iPhoneの場合</h3>
+<p>列のヘッダーを長押しすることもできます。</p>
+<h3 class="platform">Macの場合</h3>
+<p>列のヘッダーを右クリックすることもできます。</p>
+<p class="result"><strong>結果：</strong>メニューには、<strong>Rename</strong>、<strong>Move Left</strong>、<strong>Move Right</strong>、<strong>Make Done Column</strong>、<strong>Delete Column</strong>があります。</p>
+<h2 id="rename-column">列の名前を変更する</h2>
+<ol class="steps"><li><a href="/ja/guide/boards-and-columns/#column-menu">列のメニュー</a>を開きます。</li><li><strong>Rename</strong>を選択します。</li><li>新しい名前を入力します。</li><li><strong>Rename</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>列の名前が新しくなります。「Done」列の名前を変更しても、その列は「Done」列のままです。</p>
+<h2 id="move-column">列を移動する</h2>
+<ol class="steps"><li><a href="/ja/guide/boards-and-columns/#column-menu">列のメニュー</a>を開きます。</li><li><strong>Move Left</strong>または<strong>Move Right</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>列が1つ分移動します。</p>
+<p class="note"><strong>注：</strong>列はドラッグできません。<strong>Move Left</strong>と<strong>Move Right</strong>を使ってください。</p>
+<h2 id="done-column">列を「Done」列にする</h2>
+<p>ボードにはそれぞれ「Done」列が1つあります。その名前の横に緑のチェックマークが表示されます。「Done」列にあるカードは完了しています。</p>
+<ol class="steps"><li>使いたい列のメニューを開きます。</li><li><strong>Make Done Column</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>この列が「Done」列になります。カードは移動しません。</p>
+<p class="note"><strong>注：</strong>中のボードでは、この操作でプロジェクトカード（中のボードを含むカード）のステータスが変わることがあります。</p>
+<h2 id="delete-column">列を削除する</h2>
+<p class="before"><strong>始める前に：</strong>ボードには少なくとも2つの列が必要です。「Done」列は削除できません。</p>
+<ol class="steps"><li><a href="/ja/guide/boards-and-columns/#column-menu">列のメニュー</a>を開きます。</li><li><strong>Delete Column</strong>を選択します。</li><li>メッセージのボタンを1つ選択します。それぞれのボタンの動作は、下の表のとおりです。</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">状況</th><th scope="col">結果</th></tr></thead><tbody><tr><td>その列が「Done」列である。</td><td>KanKanは「Can't Do That」と「This is the Done column. Make another column the Done column first, then delete this one.」を表示します。</td></tr><tr><td>ボードに列が2つしかない。</td><td>KanKanは「Can't Do That」と「A board needs at least two columns: the Done column and one other.」を表示します。</td></tr><tr><td>列が空である。</td><td>確認のため<strong>Delete Column</strong>を選択します。KanKanは列を削除します。</td></tr><tr><td>列にカードがあり、<strong>Move Cards to</strong>と列の名前を選択した。</td><td>カードはその列に移動します。各カードのアクティビティログに「Moved:」の行が追加されます。KanKanは列を削除します。</td></tr><tr><td>列にカードがあり、カードの枚数がついた<strong>Delete</strong>（たとえば<strong>Delete 3 Cards</strong>）を選択した。</td><td>KanKanは列とそのカードを完全に削除します。</td></tr><tr><td>列のカードの中に、カードのある中のボードがある。</td><td><strong>Delete</strong>を選択すると、KanKanは「Delete Nested Work?」と確認します。<strong>Delete All</strong>または<strong>Cancel</strong>を選択します。</td></tr></tbody></table></div>
+<p class="note caution"><strong>注意：</strong>カードを残すには、<strong>Move Cards to</strong>を選択してください。カードごと列を削除すると、KanKanはカードとその中身をすべて完全に削除します。</p>
+<h2 id="related">関連情報</h2>
+<ul><li><a href="/questions/what-are-boards-cards-and-columns/" hreflang="en">KanKanのボード、カード、列とは？（EN）</a></li><li><a href="/questions/kanban-board-inside-a-card/" hreflang="en">カードの中に専用のボードを持たせられますか？（EN）</a></li><li><a href="/ja/guide/cards/">ガイド：カード</a></li><li><a href="/ja/guide/board-inside-a-card/">ガイド：カードの中のボード</a></li></ul>
+<nav class="guide-pager" aria-label="前後のセクション"><a class="prev" href="/ja/guide/get-started/" rel="prev"><span>前へ</span>はじめに</a><a class="next" href="/ja/guide/cards/" rel="next"><span>次へ</span>カード</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ja/guide/">KanKanガイド</a>：すべてのセクション</p><ol><li><a href="/ja/guide/get-started/">はじめに</a></li><li><a href="/ja/guide/boards-and-columns/" aria-current="page">ボードと列</a></li><li><a href="/ja/guide/cards/">カード</a></li><li><a href="/ja/guide/inside-a-card/">カードの中身</a></li><li><a href="/ja/guide/board-inside-a-card/">カードの中のボード</a></li><li><a href="/ja/guide/due-dates-and-reminders/">期限とリマインダー</a></li><li><a href="/ja/guide/tags-and-filter/">タグとタグによる絞り込み</a></li><li><a href="/ja/guide/archive-and-restore/">アーカイブと復元</a></li><li><a href="/ja/guide/sync-and-backup/">iCloud同期とバックアップ</a></li><li><a href="/ja/guide/free-limit-and-unlimited/">無料の上限とKanKan Unlimited</a></li><li><a href="/ja/guide/siri-and-shortcuts/">Siriとショートカット</a></li><li><a href="/ja/guide/mac/">Mac版KanKan</a></li><li><a href="/ja/guide/settings/">設定</a></li><li><a href="/ja/guide/fix-a-problem/">問題を解決する</a></li><li><a href="/ja/guide/ai-agent-access-mac/">MacのAIエージェントアクセス（オプション）</a></li></ol></nav>
+<p class="meta">KanKanは、iPhoneとMacで使える個人向けのプロジェクト管理アプリです。<a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">App Storeからダウンロード</a>できます。ほかに質問がある場合は、<a href="/questions/" hreflang="en">よくある質問（EN）</a>または<a href="/ja/support.html">サポート</a>をご覧ください。<a href="mailto:support@getkankan.com">support@getkankan.com</a>までメールでお問い合わせいただくこともできます。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">プライバシーポリシー（EN）</a><a href="/ja/support.html">サポート</a><a href="/contact.html" hreflang="en">問題を報告（EN）</a><a href="/mentions-legales.html" hreflang="en">法的情報（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="言語"><a href="/guide/boards-and-columns/" hreflang="en" lang="en">English</a><a href="/de/guide/boards-and-columns/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/boards-and-columns/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/boards-and-columns/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/boards-and-columns/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/boards-and-columns/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/boards-and-columns/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/boards-and-columns/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a aria-current="page" href="/ja/guide/boards-and-columns/" lang="ja">日本語</a><a href="/ko/guide/boards-and-columns/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/boards-and-columns/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKanはDECEMBER CAPITALが提供しています。&copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>KanKan 카드 추가·이동·삭제 | KanKan 가이드</title>
+<meta name="description" content="KanKan에서 카드를 추가하고, 열고, 이름을 바꾸고, 다른 열로 옮기고, 정렬하고, 삭제하는 방법.">
+<link rel="canonical" href="https://getkankan.com/ko/guide/cards/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/cards/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/cards/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/cards/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/cards/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/cards/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/cards/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/cards/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/cards/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/cards/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/cards/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/cards/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/cards/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ko/guide/cards/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="카드">
+<meta property="og:description" content="KanKan에서 카드를 추가하고, 열고, 이름을 바꾸고, 다른 열로 옮기고, 정렬하고, 삭제하는 방법.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="카드">
+<meta name="twitter:description" content="KanKan에서 카드를 추가하고, 열고, 이름을 바꾸고, 다른 열로 옮기고, 정렬하고, 삭제하는 방법.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKan 앱 아이콘, 영어 헤드라인 &ldquo;Pick up exactly where you left off.&rdquo;(멈춘 곳부터 정확히 이어가세요), 그리고 문구 Personal project manager for iPhone and Mac(iPhone과 Mac에서 쓰는 개인 프로젝트 매니저).">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ko/guide/cards/#article",
+      "headline": "카드",
+      "description": "KanKan에서 카드를 추가하고, 열고, 이름을 바꾸고, 다른 열로 옮기고, 정렬하고, 삭제하는 방법.",
+      "url": "https://getkankan.com/ko/guide/cards/",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://getkankan.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://getkankan.com/ko/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "카드",
+          "item": "https://getkankan.com/ko/guide/cards/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap">
+<header><nav aria-label="주 메뉴"><a href="/ko/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ko/guide/">가이드</a> <a href="/ko/support.html">지원</a> <a href="/contact.html" hreflang="en">문제 신고</a> <a href="/privacy.html" hreflang="en">개인정보</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="이동 경로"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/guide/">가이드</a></li><li><a href="/ko/guide/cards/" aria-current="page">카드</a></li></ol></nav>
+<article class="guide">
+<h1>카드</h1>
+<p class="lead">카드는 하나의 작업이거나, 작업들을 안에 담은 프로젝트 전체입니다. 이 페이지에서는 카드를 추가하고, 옮기고, 삭제하는 방법을 알려 줍니다.</p>
+<p class="meta qa-updated">KanKan 1.1.1 기준. 마지막 업데이트: <time datetime="2026-12-10">2026년 12월 10일</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">이 페이지의 내용</p><ul><li><a href="#add-card">카드 추가하기</a></li><li><a href="#card-menu">카드 메뉴 열기</a></li><li><a href="#open-card">카드 열기</a></li><li><a href="#card-on-board">보드의 카드에 보이는 내용</a></li><li><a href="#rename-card">카드 이름 바꾸기</a></li><li><a href="#move-card">카드를 다른 열로 옮기기</a></li><li><a href="#order-cards">열 안에서 카드 순서 바꾸기</a></li><li><a href="#delete-card">카드 삭제하기</a></li><li><a href="#related">관련 항목</a></li></ul></nav>
+<h2 id="add-card">카드 추가하기</h2>
+<p>열마다 맨 아래에 <strong>Add Card</strong> 줄이 있습니다.</p>
+<ol class="steps"><li>열 맨 아래의 <strong>Add Card</strong>를 선택하세요.</li><li><strong>Card title</strong> 필드에 제목을 입력하세요.</li><li>Return 키를 누르세요.</li><li>카드를 하나 더 추가하려면 다음 제목을 입력하세요.</li><li>Return 키를 누르세요.</li><li>더 추가할 카드가 없으면 빈 필드에서 Return 키를 누르세요.</li></ol>
+<p class="result"><strong>결과:</strong> 새 카드가 열의 맨 아래에 있습니다.</p>
+<p>보드 맨 위의 <strong>+</strong> 버튼을 선택해도 됩니다. 그러면 카드가 ‘Done’ 열이 아닌 첫 번째 열로 들어갑니다.</p>
+<h3 class="platform">iPhone에서</h3>
+<p>필드 바깥을 탭하면, 필드에 제목이 있는 경우 KanKan이 카드를 저장합니다.</p>
+<h3 class="platform">Mac에서</h3>
+<p>필드 바깥을 클릭하면, 필드에 제목이 있는 경우 KanKan이 카드를 저장합니다.</p>
+<p>Esc 키를 누르면 KanKan은 카드를 추가하지 않습니다. 입력한 텍스트를 지웁니다.</p>
+<p class="note"><strong>참고:</strong> ‘Done’ 열에 카드를 추가하면 KanKan이 그 카드를 바로 완료로 표시합니다.</p>
+<h2 id="card-menu">카드 메뉴 열기</h2>
+<p>카드 메뉴에는 카드 하나에 대한 동작이 있습니다.</p>
+<h3 class="platform">iPhone에서</h3>
+<ol class="steps"><li>카드를 길게 터치하세요.</li></ol>
+<h3 class="platform">Mac에서</h3>
+<ol class="steps"><li>카드를 오른쪽 클릭하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 메뉴에 <strong>Open</strong>, <strong>Move to…</strong>, <strong>Move Up</strong>, <strong>Move Down</strong>, <strong>Tags</strong>, <strong>Archive</strong>, <strong>Delete</strong>가 있습니다.</p>
+<h2 id="open-card">카드 열기</h2>
+<ol class="steps"><li>카드를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 카드가 열립니다. 카드의 제목과 상태, 보드, 마감일, 태그, 메모, 체크리스트, 활동 기록이 보입니다.</p>
+<p>보드로 돌아가려면 맨 위의 뒤로 버튼을 쓰세요.</p>
+<p class="note"><strong>참고:</strong> KanKan 1.1.1에는 검색 기능이 없습니다. 카드를 찾으려면 <strong>Focus</strong> 메뉴로 태그별로 필터링하거나, <strong>Archived</strong> 목록을 확인하세요.</p>
+<h2 id="card-on-board">보드의 카드에 보이는 내용</h2>
+<ul><li>제목.</li><li>카드에 안쪽 보드(카드 안의 보드)가 있으면 보드 기호.</li><li>마감일. 마감일이 지나면 빨간색입니다. 24시간 안에 마감이면 주황색입니다.</li><li>체크리스트 개수. 예: ‘2 / 5’.</li><li>안쪽 보드의 진행률. 예: ‘2 / 4’.</li><li>태그 최대 3개. 태그가 더 있으면 ‘+’와 나머지 태그 수가 보입니다.</li></ul>
+<p class="note"><strong>참고:</strong> ‘Done’ 열의 카드에는 마감일이 빨간색이나 주황색으로 표시되지 않습니다.</p>
+<h2 id="rename-card">카드 이름 바꾸기</h2>
+<ol class="steps"><li>카드를 여세요.</li><li>제목을 선택하세요.</li><li>새 제목을 입력하세요.</li><li>Return 키를 누르세요.</li></ol>
+<p class="result"><strong>결과:</strong> KanKan이 새 제목을 저장합니다. 텍스트를 모두 지우면 KanKan은 제목을 바꾸지 않습니다.</p>
+<h2 id="move-card">카드를 다른 열로 옮기기</h2>
+<p>카드를 옮기는 방법은 세 가지입니다. 카드를 다른 열로 옮길 때마다 KanKan이 그 카드의 활동 기록에 한 줄을 추가합니다. 예: ‘Moved: To Do → Doing’.</p>
+<h3>카드 드래그하기</h3>
+<ol class="steps"><li>카드를 다른 열로 드래그하세요.</li><li>선이 나타나는 곳에 놓으세요.</li></ol>
+<h3>카드 메뉴 쓰기</h3>
+<ol class="steps"><li><a href="/ko/guide/cards/#card-menu">카드 메뉴</a>를 여세요.</li><li><strong>Move to…</strong>를 선택하세요.</li><li>열을 선택하세요.</li></ol>
+<h3>카드 안의 ‘Status’ 줄 쓰기</h3>
+<ol class="steps"><li>카드를 여세요.</li><li><strong>Status</strong>를 선택하세요.</li><li>열을 선택하세요.</li></ol>
+<p class="note"><strong>참고:</strong> 카드는 자신이 속한 보드에 머뭅니다. 카드를 다른 보드로 옮길 수는 없습니다. 보관된 카드는 옮길 수 없습니다.</p>
+<p>카드에 아직 끝나지 않은 카드가 있는 안쪽 보드가 있으면, KanKan은 그 카드를 ‘Done’ 열로 옮기기 전에 먼저 묻습니다. <a href="/ko/guide/board-inside-a-card/#move-to-done">남은 작업이 있는 프로젝트 카드를 ‘Done’ 열로 옮기기</a>를 참고하세요.</p>
+<h2 id="order-cards">열 안에서 카드 순서 바꾸기</h2>
+<p>다음에 할 카드를 그 열의 맨 위에 두세요.</p>
+<ol class="steps"><li>카드를 열 안에서 위나 아래로 드래그하세요.</li></ol>
+<p>카드 메뉴를 쓸 수도 있습니다.</p>
+<ol class="steps"><li><a href="/ko/guide/cards/#card-menu">카드 메뉴</a>를 여세요.</li><li><strong>Move Up</strong> 또는 <strong>Move Down</strong>을 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> 카드가 한 칸 위나 아래로 옮겨집니다.</p>
+<h2 id="delete-card">카드 삭제하기</h2>
+<p class="note caution"><strong>주의:</strong> 나중에 카드가 필요할 것 같으면 보관하세요. KanKan은 삭제한 카드를 복원할 수 없습니다.</p>
+<ol class="steps"><li>카드 메뉴를 열거나 카드를 여세요.</li><li><strong>Delete</strong>를 선택하세요.</li><li><strong>Delete Card</strong>를 선택하세요.</li></ol>
+<p class="result"><strong>결과:</strong> KanKan이 카드와 그 체크리스트를 삭제합니다.</p>
+<p>카드에 카드가 있는 안쪽 보드가 있으면 KanKan이 다른 메시지를 보여 줍니다. 다음 중 하나를 선택하세요.</p>
+<ul><li><strong>Archive Project</strong>는 카드와 그 안의 모든 것을 보관함에 넣습니다.</li><li><strong>Delete Permanently</strong>는 카드와 그 안의 모든 것을 삭제합니다.</li><li><strong>Cancel</strong>은 아무것도 바꾸지 않습니다.</li></ul>
+<h2 id="related">관련 항목</h2>
+<ul><li><a href="/questions/move-a-card-to-another-column/" hreflang="en">카드를 다른 열로 옮기려면? (EN)</a></li><li><a href="/questions/clear-finished-cards-from-done/" hreflang="en">끝난 카드를 ‘Done’ 열에서 치우려면? (EN)</a></li><li><a href="/ko/guide/inside-a-card/">가이드: 카드 안의 내용</a></li><li><a href="/ko/guide/archive-and-restore/">가이드: 보관과 복원</a></li></ul>
+<nav class="guide-pager" aria-label="이전 및 다음 섹션"><a class="prev" href="/ko/guide/boards-and-columns/" rel="prev"><span>이전</span>보드와 열</a><a class="next" href="/ko/guide/inside-a-card/" rel="next"><span>다음</span>카드 안의 내용</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ko/guide/">KanKan 가이드</a>: 모든 섹션</p><ol><li><a href="/ko/guide/get-started/">시작하기</a></li><li><a href="/ko/guide/boards-and-columns/">보드와 열</a></li><li><a href="/ko/guide/cards/" aria-current="page">카드</a></li><li><a href="/ko/guide/inside-a-card/">카드 안의 내용</a></li><li><a href="/ko/guide/board-inside-a-card/">카드 안의 보드</a></li><li><a href="/ko/guide/due-dates-and-reminders/">마감일과 알림</a></li><li><a href="/ko/guide/tags-and-filter/">태그와 태그 필터</a></li><li><a href="/ko/guide/archive-and-restore/">보관과 복원</a></li><li><a href="/ko/guide/sync-and-backup/">iCloud 동기화와 백업</a></li><li><a href="/ko/guide/free-limit-and-unlimited/">무료 한도와 KanKan Unlimited</a></li><li><a href="/ko/guide/siri-and-shortcuts/">Siri와 단축어</a></li><li><a href="/ko/guide/mac/">Mac에서 KanKan 쓰기</a></li><li><a href="/ko/guide/settings/">설정</a></li><li><a href="/ko/guide/fix-a-problem/">문제 해결</a></li><li><a href="/ko/guide/ai-agent-access-mac/">Mac의 AI 에이전트 접근(선택 사항)</a></li></ol></nav>
+<p class="meta">KanKan은 iPhone과 Mac에서 쓰는 개인 프로젝트 매니저입니다. <a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">App Store에서 받으세요</a>. 다른 질문이 있나요? <a href="/questions/" hreflang="en">질문 (EN)</a> 또는 <a href="/ko/support.html">지원</a> 페이지를 읽거나, <a href="mailto:support@getkankan.com">support@getkankan.com</a>으로 이메일을 보내 주세요.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">개인정보 처리방침 (EN)</a><a href="/ko/support.html">지원</a><a href="/contact.html" hreflang="en">문제 신고 (EN)</a><a href="/mentions-legales.html" hreflang="en">법적 고지 (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="언어"><a href="/guide/cards/" hreflang="en" lang="en">English</a><a href="/de/guide/cards/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/cards/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/cards/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/cards/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/cards/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/cards/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/cards/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/cards/" hreflang="ja" lang="ja">日本語</a><a aria-current="page" href="/ko/guide/cards/" lang="ko">한국어</a><a href="/zh-hans/guide/cards/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKan은 DECEMBER CAPITAL이 배포합니다. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>iCloud同期とバックアップ | KanKanガイド</title>
+<meta name="description" content="KanKanのiCloud同期をiPhoneとMacでオンにし、同期されるものとされないものを確認し、バックアップファイルを書き出します。">
+<link rel="canonical" href="https://getkankan.com/ja/guide/sync-and-backup/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/sync-and-backup/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/sync-and-backup/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/sync-and-backup/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/sync-and-backup/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/sync-and-backup/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/sync-and-backup/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/sync-and-backup/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/sync-and-backup/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/sync-and-backup/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/sync-and-backup/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/sync-and-backup/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/sync-and-backup/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/ja/guide/sync-and-backup/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="iCloud同期とバックアップ">
+<meta property="og:description" content="KanKanのiCloud同期をiPhoneとMacでオンにし、同期されるものとされないものを確認し、バックアップファイルを書き出します。">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="iCloud同期とバックアップ">
+<meta name="twitter:description" content="KanKanのiCloud同期をiPhoneとMacでオンにし、同期されるものとされないものを確認し、バックアップファイルを書き出します。">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="KanKanのアプリアイコンと、英語の見出し「Pick up exactly where you left off.」、そして「Personal project manager for iPhone and Mac.」という一文。">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/ja/guide/sync-and-backup/#article",
+      "headline": "iCloud同期とバックアップ",
+      "description": "KanKanのiCloud同期をiPhoneとMacでオンにし、同期されるものとされないものを確認し、バックアップファイルを書き出します。",
+      "url": "https://getkankan.com/ja/guide/sync-and-backup/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://getkankan.com/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://getkankan.com/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "iCloud同期とバックアップ",
+          "item": "https://getkankan.com/ja/guide/sync-and-backup/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<div class="wrap">
+<header><nav aria-label="メイン"><a href="/ja/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/ja/guide/">ガイド</a> <a href="/ja/support.html">サポート</a> <a href="/contact.html" hreflang="en">問題を報告</a> <a href="/privacy.html" hreflang="en">プライバシー</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="/ja/">ホーム</a></li><li><a href="/ja/guide/">ガイド</a></li><li><a href="/ja/guide/sync-and-backup/" aria-current="page">iCloud同期とバックアップ</a></li></ol></nav>
+<article class="guide">
+<h1>iCloud同期とバックアップ</h1>
+<p class="lead">iCloud同期を使うと、iPhoneとMacに同じボードが表示されます。同期には、あなた自身のプライベートなiCloudを使います。オンにするまではオフです。</p>
+<p class="meta qa-updated">KanKan 1.1.1対応。最終更新：<time datetime="2026-12-10">2026年12月10日</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#turn-on-sync">iCloud同期をオンにする</a></li><li><a href="#what-syncs">同期されるものとされないもの</a></li><li><a href="#sync-status">同期の状態を確認する</a></li><li><a href="#turn-off-sync">iCloud同期をオフにする</a></li><li><a href="#reset-icloud">iCloudからKanKanのデータを削除する</a></li><li><a href="#export-backup">バックアップを書き出す</a></li><li><a href="#related">関連情報</a></li></ul></nav>
+<h2 id="turn-on-sync">iCloud同期をオンにする</h2>
+<p class="before"><strong>始める前に：</strong>各デバイスでiCloudにサインインします。</p>
+<ol class="steps"><li>KanKanで「Settings」を開きます。</li><li><strong>iCloud Sync</strong>セクションで、<strong>iCloud Sync</strong>をオンにします。</li><li>このデバイスにすでにカードがある場合、KanKanは「Merge This Device's Data?」と確認します。<strong>Merge and Sync</strong>を選択します。</li><li>KanKanを閉じます。Macでは、KanKanを終了します。</li><li>KanKanをもう一度開きます。</li><li>もう1台のデバイスで、手順1〜5を繰り返します。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanをもう一度開くと、同期が始まります。このセクションには常に「Takes effect after you reopen KanKan.」と表示されます。</p>
+<p><strong>Merge and Sync</strong>は、このデバイスのデータとiCloud上のボードを1つにまとめます。2つのメインボードは1つのボードになります。KanKanは、カードが多いほうのメインボードの列を使います。もう一方のメインボードのカードは、カードが多いほうのメインボードの最初の列に入ります。</p>
+<h2 id="what-syncs">同期されるものとされないもの</h2>
+<p>iCloud同期では、ボード、列、カード、チェックリスト、メモ、アクティビティログ、タグがコピーされます。</p>
+<p>次の設定はデバイスごとに保存され、同期されません。</p>
+<ul><li><strong>Focus</strong>メニューのタグの絞り込み</li><li>初期設定のリマインダー</li><li>毎日のサマリーの設定</li><li><strong>iCloud Sync</strong>のスイッチ</li></ul>
+<h2 id="sync-status">同期の状態を確認する</h2>
+<p><strong>iCloud Sync</strong>のスイッチの下に、KanKanが状態を表示します。同期が始まらない場合は、次のいずれかのメッセージが表示されることがあります。</p>
+<blockquote class="ui-msg"><p>iCloud Sync: waiting for iCloud account.</p></blockquote>
+<blockquote class="ui-msg"><p>iCloud Sync: could not start — running local-only.</p></blockquote>
+<p>対処方法は、<a href="/ja/guide/fix-a-problem/#sync">同期が始まらない場合</a>をご覧ください。</p>
+<h2 id="turn-off-sync">iCloud同期をオフにする</h2>
+<ol class="steps"><li>KanKanで「Settings」を開きます。</li><li><strong>iCloud Sync</strong>をオフにします。</li><li>KanKanを閉じます。Macでは、KanKanを終了します。</li><li>KanKanをもう一度開きます。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanをもう一度開くと、このデバイスの同期が止まります。</p>
+<h2 id="reset-icloud">iCloudからKanKanのデータを削除する</h2>
+<p class="before"><strong>始める前に：</strong><strong>Reset iCloud Data…</strong>ボタンは、同期がオフのときだけ表示されます。iCloud同期をオフにします。KanKanを閉じます。KanKanをもう一度開きます。</p>
+<p class="note caution"><strong>注意：</strong>確認する前にメッセージを読んでください。ほかのデバイスでまだiCloud同期を使っている場合、それらのデバイスがデータをもう一度アップロードします。</p>
+<ol class="steps"><li>KanKanで「Settings」を開きます。</li><li><strong>iCloud Sync</strong>セクションで、<strong>Reset iCloud Data…</strong>を選択します。</li><li>メッセージ「Reset iCloud Data?」を読みます。</li><li>確認のため<strong>Reset iCloud Data</strong>を選択します。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanはiCloudからそのデータを削除します。</p>
+<h2 id="export-backup">バックアップを書き出す</h2>
+<p>バックアップとは、データのコピーを1つのファイルにして保存したものです。すべてのボード、カード、チェックリスト、設定が含まれます。KanKan 1.1.1では、このファイルを読み込むことはできません。ファイルは安全な場所に保管してください。</p>
+<ol class="steps"><li>KanKanで「Settings」を開きます。</li><li><strong>Backup</strong>セクションで、<strong>Export Backup…</strong>を選択します。</li></ol>
+<h3 class="platform">iPhoneの場合</h3>
+<ol class="steps"><li>ファイルの保存先または送信先をタップします。</li></ol>
+<h3 class="platform">Macの場合</h3>
+<ol class="steps"><li>フォルダをクリックします。</li><li>ファイルを保存します。</li></ol>
+<p class="result"><strong>結果：</strong>KanKanがファイルを作成します。ファイル名は「KanKan-Backup-」で始まり、日付が入っています。ファイルはテキスト形式の一種であるJSON形式です。</p>
+<p>KanKanがバックアップを作成できない場合は、「Couldn't Create Backup」と表示されます。KanKanは何も変更しません。もう一度試してください。</p>
+<h2 id="related">関連情報</h2>
+<ul><li><a href="/questions/sync-kankan-between-iphone-and-mac/" hreflang="en">iPhoneとMacの間でKanKanを同期するには？（EN）</a></li><li><a href="/questions/do-i-need-an-account/" hreflang="en">KanKanを使うのにアカウントは必要ですか？（EN）</a></li><li><a href="/ja/guide/fix-a-problem/#sync">ガイド：同期が始まらない場合</a></li><li><a href="/ja/guide/settings/">ガイド：設定</a></li></ul>
+<nav class="guide-pager" aria-label="前後のセクション"><a class="prev" href="/ja/guide/archive-and-restore/" rel="prev"><span>前へ</span>アーカイブと復元</a><a class="next" href="/ja/guide/free-limit-and-unlimited/" rel="next"><span>次へ</span>無料の上限とKanKan Unlimited</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/ja/guide/">KanKanガイド</a>：すべてのセクション</p><ol><li><a href="/ja/guide/get-started/">はじめに</a></li><li><a href="/ja/guide/boards-and-columns/">ボードと列</a></li><li><a href="/ja/guide/cards/">カード</a></li><li><a href="/ja/guide/inside-a-card/">カードの中身</a></li><li><a href="/ja/guide/board-inside-a-card/">カードの中のボード</a></li><li><a href="/ja/guide/due-dates-and-reminders/">期限とリマインダー</a></li><li><a href="/ja/guide/tags-and-filter/">タグとタグによる絞り込み</a></li><li><a href="/ja/guide/archive-and-restore/">アーカイブと復元</a></li><li><a href="/ja/guide/sync-and-backup/" aria-current="page">iCloud同期とバックアップ</a></li><li><a href="/ja/guide/free-limit-and-unlimited/">無料の上限とKanKan Unlimited</a></li><li><a href="/ja/guide/siri-and-shortcuts/">Siriとショートカット</a></li><li><a href="/ja/guide/mac/">Mac版KanKan</a></li><li><a href="/ja/guide/settings/">設定</a></li><li><a href="/ja/guide/fix-a-problem/">問題を解決する</a></li><li><a href="/ja/guide/ai-agent-access-mac/">MacのAIエージェントアクセス（オプション）</a></li></ol></nav>
+<p class="meta">KanKanは、iPhoneとMacで使える個人向けのプロジェクト管理アプリです。<a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">App Storeからダウンロード</a>できます。ほかに質問がある場合は、<a href="/questions/" hreflang="en">よくある質問（EN）</a>または<a href="/ja/support.html">サポート</a>をご覧ください。<a href="mailto:support@getkankan.com">support@getkankan.com</a>までメールでお問い合わせいただくこともできます。</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">プライバシーポリシー（EN）</a><a href="/ja/support.html">サポート</a><a href="/contact.html" hreflang="en">問題を報告（EN）</a><a href="/mentions-legales.html" hreflang="en">法的情報（EN）</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="言語"><a href="/guide/sync-and-backup/" hreflang="en" lang="en">English</a><a href="/de/guide/sync-and-backup/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/sync-and-backup/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/sync-and-backup/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/sync-and-backup/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/sync-and-backup/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/sync-and-backup/" hreflang="nl" lang="nl">Nederlands</a><a href="/pt-br/guide/sync-and-backup/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a aria-current="page" href="/ja/guide/sync-and-backup/" lang="ja">日本語</a><a href="/ko/guide/sync-and-backup/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/sync-and-backup/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>KanKanはDECEMBER CAPITALが提供しています。&copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>

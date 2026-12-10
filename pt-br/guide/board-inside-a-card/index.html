@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Um quadro Kanban dentro de um cartão | Guia do KanKan</title>
+<meta name="description" content="Dê a um projeto grande um quadro próprio dentro do cartão. Veja como o KanKan define o status do cartão de projeto e como abrir, usar e remover o quadro.">
+<link rel="canonical" href="https://getkankan.com/pt-br/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="en" href="https://getkankan.com/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="de" href="https://getkankan.com/de/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="es" href="https://getkankan.com/es/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="es-MX" href="https://getkankan.com/es-mx/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="fr" href="https://getkankan.com/fr/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="it" href="https://getkankan.com/it/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="nl" href="https://getkankan.com/nl/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="pt-BR" href="https://getkankan.com/pt-br/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="ja" href="https://getkankan.com/ja/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="ko" href="https://getkankan.com/ko/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="zh-Hans" href="https://getkankan.com/zh-hans/guide/board-inside-a-card/">
+<link rel="alternate" hreflang="x-default" href="https://getkankan.com/guide/board-inside-a-card/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1312" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KanKan">
+<meta property="og:url" content="https://getkankan.com/pt-br/guide/board-inside-a-card/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Um quadro dentro de um cartão">
+<meta property="og:description" content="Dê a um projeto grande um quadro próprio dentro do cartão. Veja como o KanKan define o status do cartão de projeto e como abrir, usar e remover o quadro.">
+<meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O ícone do app KanKan, o título &ldquo;Pick up exactly where you left off.&rdquo; e a linha &ldquo;Personal project manager for iPhone and Mac&rdquo; (em inglês).">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kankan_app">
+<meta name="twitter:title" content="Um quadro dentro de um cartão">
+<meta name="twitter:description" content="Dê a um projeto grande um quadro próprio dentro do cartão. Veja como o KanKan define o status do cartão de projeto e como abrir, usar e remover o quadro.">
+<meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
+<meta name="twitter:image:alt" content="O ícone do app KanKan, o título &ldquo;Pick up exactly where you left off.&rdquo; e a linha &ldquo;Personal project manager for iPhone and Mac&rdquo; (em inglês).">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://getkankan.com/pt-br/guide/board-inside-a-card/#article",
+      "headline": "Um quadro dentro de um cartão",
+      "description": "Dê a um projeto grande um quadro próprio dentro do cartão. Veja como o KanKan define o status do cartão de projeto e como abrir, usar e remover o quadro.",
+      "url": "https://getkankan.com/pt-br/guide/board-inside-a-card/",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DECEMBER CAPITAL",
+        "url": "https://getkankan.com/"
+      },
+      "image": "https://getkankan.com/og-image.png?v=2",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "KanKan",
+        "operatingSystem": "iOS, macOS",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://getkankan.com/",
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "KanKan",
+        "url": "https://getkankan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://getkankan.com/pt-br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guia",
+          "item": "https://getkankan.com/pt-br/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Um quadro dentro de um cartão",
+          "item": "https://getkankan.com/pt-br/guide/board-inside-a-card/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<div class="wrap">
+<header><nav aria-label="Principal"><a href="/pt-br/"><strong>KanKan</strong></a> <a href="/updates/" hreflang="en">Devlog</a> <a href="/pt-br/guide/">Guia</a> <a href="/pt-br/support.html">Suporte</a> <a href="/contact.html" hreflang="en">Relatar um problema</a> <a href="/privacy.html" hreflang="en">Privacidade</a></nav></header>
+<main id="main">
+<nav class="crumbs" aria-label="Trilha de navegação"><ol><li><a href="/pt-br/">Início</a></li><li><a href="/pt-br/guide/">Guia</a></li><li><a href="/pt-br/guide/board-inside-a-card/" aria-current="page">Um quadro dentro de um cartão</a></li></ol></nav>
+<article class="guide">
+<h1>Um quadro dentro de um cartão</h1>
+<p class="lead">Um projeto grande pode conter um quadro próprio, o quadro interno. Um cartão com um quadro interno é um cartão de projeto. Você move os cartões no quadro interno. O KanKan move o cartão de projeto.</p>
+<p class="meta qa-updated">Para o KanKan 1.1.1. Última atualização: <time datetime="2026-12-10">10 de dezembro de 2026</time></p>
+<nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">Nesta página</p><ul><li><a href="#status">Como o KanKan define o status de um cartão de projeto</a></li><li><a href="#add-board">Adicionar um quadro a um cartão</a></li><li><a href="#use-board">Adicionar e mover cartões no quadro interno</a></li><li><a href="#open-full-board">Abrir o quadro inteiro</a></li><li><a href="#go-back">Voltar ao quadro de cima</a></li><li><a href="#promote">Transformar um item da checklist num cartão</a></li><li><a href="#move-to-done">Mover para a coluna “Done” um cartão de projeto com trabalho aberto</a></li><li><a href="#reopen">Reabrir um cartão de projeto concluído</a></li><li><a href="#rename-board">Renomear um quadro interno</a></li><li><a href="#remove-board">Remover o quadro de um cartão</a></li><li><a href="#related">Veja também</a></li></ul></nav>
+<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/sub-board-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/sub-board.png" width="1320" height="2868" loading="lazy" decoding="async" alt="O cartão Plan the garden. O status dele é Doing, definido pelo quadro dele. Abaixo, o quadro próprio do cartão, 2 de 4 concluídos: a coluna “To Do” contém Plant tomatoes, a coluna “Doing” contém Build raised beds, com prazo em 21 de novembro de 2026 e checklist 2 de 4, e a coluna “Done” começa na borda direita. Abaixo do quadro: Add Due Date e as tags home e home/garden."></picture></figure>
+<h2 id="status">Como o KanKan define o status de um cartão de projeto</h2>
+<p>O cartão de projeto mostra o progresso do quadro interno dele, por exemplo “2 / 4”.</p>
+<p>Exemplo: o cartão “Pintar a casa” está na coluna “To Do” do quadro “My Board”. Você adiciona um quadro interno a ele, com os cartões “Comprar tinta” e “Pintar a cozinha”. Agora “Pintar a casa” é um cartão de projeto.</p>
+<p>O KanKan usa estas regras:</p>
+<ol><li>Enquanto o quadro interno tem cartões, o KanKan define o status de “Pintar a casa”. A linha <strong>Status</strong> dele diz “Set by its board.”</li><li>Um quadro interno vazio não muda o status.</li><li>Você move “Comprar tinta” da coluna “To Do” para a coluna “Doing” do quadro interno. O KanKan move “Pintar a casa” para a coluna “Doing” do quadro “My Board”.</li><li>Você move os dois cartões para a coluna “Done” do quadro interno. O KanKan move “Pintar a casa” para a coluna “Done” do quadro “My Board”.</li><li>Cartões arquivados no quadro interno não contam.</li><li>Não é possível tirar “Pintar a casa” da coluna “Done” manualmente. O KanKan mostra “Can't Do That” e “Reopen a card on its board to reopen this card.”</li><li>Para reabrir “Pintar a casa”, tire um dos cartões dele da coluna “Done” do quadro interno. O KanKan move “Pintar a casa” para a coluna “Doing”.</li><li>“Pintar a casa” pode estar, ele mesmo, no quadro interno de um cartão de projeto maior, por exemplo “Reformar a casa”. Quando “Pintar a casa” vai para a coluna “Done” como o último cartão aberto ali, o KanKan também move “Reformar a casa” para a coluna “Done”.</li><li>Se você mover “Pintar a casa” para a coluna “Done” enquanto “Comprar tinta” está aberto, o KanKan pergunta antes. Veja <a href="#move-to-done">Mover para a coluna “Done” um cartão de projeto com trabalho aberto</a>.</li><li>O KanKan não adiciona nenhuma linha ao registro de atividades quando move um cartão de projeto.</li></ol>
+<p>Nestas regras, a primeira coluna é a primeira coluna que não é a coluna “Done”. Um cartão de projeto vai para a coluna “Doing” quando um cartão do quadro interno dele sai dessa primeira coluna.</p>
+<h2 id="add-board">Adicionar um quadro a um cartão</h2>
+<ol class="steps"><li>Abra o cartão.</li><li>Na seção <strong>Board</strong>, escolha <strong>Add Board</strong>.</li></ol>
+<p class="result"><strong>Resultado:</strong> O cartão tem um quadro interno com três colunas: “To Do”, “Doing” e “Done”. O cartão fica na coluna dele. O quadro interno aparece em tamanho pequeno dentro do cartão.</p>
+<p>Dentro do cartão, cada coluna do quadro interno mostra até 3 cartões no iPhone e até 5 cartões no Mac. Para ver todos os cartões de uma coluna, escolha a linha “more” abaixo dela.</p>
+<p class="note"><strong>Observação:</strong> Quando você abre um quadro interno vazio em tela cheia, você vê “Nothing here yet” e o botão <strong>Add Your First Card</strong>.</p>
+<h2 id="use-board">Adicionar e mover cartões no quadro interno</h2>
+<p>Você pode adicionar, arrastar e abrir cartões no quadro interno dentro do cartão. O menu do cartão também funciona ali. Use os mesmos passos do seu quadro principal. Veja <a href="/pt-br/guide/cards/">Cartões</a>.</p>
+<p class="note"><strong>Observação:</strong> Cada cartão de um quadro interno conta para o limite grátis.</p>
+<h2 id="open-full-board">Abrir o quadro inteiro</h2>
+<ol class="steps"><li>Abra o cartão.</li><li>No cabeçalho <strong>Board</strong>, escolha o botão de expandir (<strong>Open Full Board</strong>).</li></ol>
+<p class="result"><strong>Resultado:</strong> O quadro interno ocupa a tela inteira. O título dele é o título do cartão.</p>
+<p>O cabeçalho <strong>Board</strong> também tem um botão <strong>⋯</strong>. Ele abre o menu <strong>Board Actions</strong>, que também contém <strong>Open Full Board</strong>.</p>
+<p>No Mac, você também pode pressionar <kbd>⌘⇧Return</kbd> (Command-Shift-Return).</p>
+<h2 id="go-back">Voltar ao quadro de cima</h2>
+<ol class="steps"><li>Use o botão de voltar no topo do quadro.</li></ol>
+<p>Num quadro dois ou mais níveis abaixo, um caminho aparece embaixo do título. Escolha um nome no caminho para abrir aquele quadro.</p>
+<h2 id="promote">Transformar um item da checklist num cartão</h2>
+<p>Quando um item da checklist é grande, transforme-o num cartão no quadro interno.</p>
+<ol class="steps"><li>Abra o cartão.</li><li>Escolha o botão <strong>⋯</strong> à direita do item da checklist.</li><li>Escolha <strong>Promote to Card…</strong>.</li><li>Se o cartão ainda não tiver um quadro interno, escolha <strong>Create Board &amp; Move</strong>.</li></ol>
+<p class="result"><strong>Resultado:</strong> Agora o item é um cartão no fim da primeira coluna que não é a coluna “Done”. O novo cartão tem o texto, o prazo e os lembretes do item. O item sai da checklist. Se o cartão de projeto estava na coluna “Done”, o KanKan o reabre.</p>
+<p class="note"><strong>Observação:</strong> O novo cartão conta para o limite grátis.</p>
+<h2 id="move-to-done">Mover para a coluna “Done” um cartão de projeto com trabalho aberto</h2>
+<p>Se você mover um cartão de projeto para a coluna “Done” enquanto o quadro interno dele tem cartões abertos, o KanKan pergunta antes. A mensagem é “This Card Has Open Work”. Por exemplo:</p>
+<blockquote class="ui-msg"><p>“Plan the garden” has 2 open cards on its board. Complete them, archive the card instead, or move it to Done as-is.</p></blockquote>
+<p>Escolha uma destas opções:</p>
+<ul><li><strong>Complete Open Items</strong> conclui todos os cartões abertos do quadro interno, em todos os níveis.</li><li><strong>Archive Instead</strong> arquiva o cartão de projeto.</li><li><strong>Move to Done Anyway</strong> move o cartão para a coluna “Done”. Os cartões do quadro interno dele continuam abertos. A linha “Status” diz “Marked done manually — its board still has open work.”</li><li><strong>Cancel</strong> não muda nada.</li></ul>
+<h2 id="reopen">Reabrir um cartão de projeto concluído</h2>
+<ol class="steps"><li>Abra o quadro inteiro do cartão de projeto.</li><li>Tire um cartão desse quadro da coluna “Done”.</li></ol>
+<p class="result"><strong>Resultado:</strong> O KanKan move o cartão de projeto para a coluna “Doing”.</p>
+<h2 id="rename-board">Renomear um quadro interno</h2>
+<p>Um quadro interno tem o título do cartão dele. Para renomear o quadro interno, renomeie o cartão.</p>
+<h2 id="remove-board">Remover o quadro de um cartão</h2>
+<p>Remova o quadro interno quando não precisar dele. O cartão continua.</p>
+<ol class="steps"><li>Abra o cartão.</li><li>No cabeçalho <strong>Board</strong>, escolha o botão <strong>⋯</strong>.</li><li>Escolha <strong>Remove Board…</strong>.</li><li>Escolha um dos botões da mensagem. A tabela abaixo mostra o que cada um faz.</li></ol>
+<div class="guide-table"><table><thead><tr><th scope="col">Situação</th><th scope="col">O que acontece</th></tr></thead><tbody><tr><td>O quadro interno está vazio, e você escolhe <strong>Remove</strong>.</td><td>O KanKan remove o quadro interno e as colunas dele. O cartão fica na coluna dele.</td></tr><tr><td>O quadro interno tem cartões, e você escolhe <strong>Move</strong> com o número de cartões, por exemplo <strong>Move 4 Cards to My Board</strong>.</td><td>Os cartões vão para o quadro que contém o cartão de projeto. O KanKan informa quantos cartões foram movidos. O cartão fica sem quadro interno.</td></tr><tr><td>O quadro interno tem cartões, e você escolhe <strong>Delete Board</strong> com o número de cartões, por exemplo <strong>Delete Board and 4 Cards</strong>.</td><td>O KanKan exclui o quadro interno e os cartões dele de forma permanente. O cartão fica sem quadro interno.</td></tr><tr><td>Você escolhe <strong>Cancel</strong>.</td><td>Nada muda.</td></tr></tbody></table></div>
+<p>Quando os cartões são movidos, os cartões da coluna “Done” vão para a coluna “Done”. Os cartões de uma coluna com o mesmo nome vão para essa coluna. Todos os outros cartões vão para a primeira coluna que não é a coluna “Done”.</p>
+<p class="note caution"><strong>Atenção:</strong> Para manter os cartões, escolha <strong>Move</strong>. Não é possível desfazer uma exclusão. Não é possível devolver os cartões movidos para um quadro interno.</p>
+<p>Você também pode escolher <strong>Remove Board…</strong> no menu <strong>More</strong> do quadro inteiro. No Mac, a barra de menus também tem <strong>Card › Remove Board…</strong>.</p>
+<h2 id="related">Veja também</h2>
+<ul><li><a href="/questions/kanban-board-inside-a-card/" hreflang="en">Um cartão pode ter um quadro próprio dentro dele? (EN)</a></li><li><a href="/questions/how-to-break-a-big-project-into-steps/" hreflang="en">Como divido um projeto grande em passos? (EN)</a></li><li><a href="/pt-br/guide/inside-a-card/">Guia: Dentro de um cartão</a></li><li><a href="/pt-br/guide/archive-and-restore/">Guia: Arquivar e restaurar</a></li></ul>
+<nav class="guide-pager" aria-label="Seções anterior e seguinte"><a class="prev" href="/pt-br/guide/inside-a-card/" rel="prev"><span>Anterior</span>Dentro de um cartão</a><a class="next" href="/pt-br/guide/due-dates-and-reminders/" rel="next"><span>Próxima</span>Prazos e lembretes</a></nav>
+<nav class="guide-toc" aria-labelledby="guide-toc-title"><p class="guide-label" id="guide-toc-title"><a href="/pt-br/guide/">Guia do KanKan</a>: todas as seções</p><ol><li><a href="/pt-br/guide/get-started/">Primeiros passos</a></li><li><a href="/pt-br/guide/boards-and-columns/">Quadros e colunas</a></li><li><a href="/pt-br/guide/cards/">Cartões</a></li><li><a href="/pt-br/guide/inside-a-card/">Dentro de um cartão</a></li><li><a href="/pt-br/guide/board-inside-a-card/" aria-current="page">Um quadro dentro de um cartão</a></li><li><a href="/pt-br/guide/due-dates-and-reminders/">Prazos e lembretes</a></li><li><a href="/pt-br/guide/tags-and-filter/">Tags e filtro por tag</a></li><li><a href="/pt-br/guide/archive-and-restore/">Arquivar e restaurar</a></li><li><a href="/pt-br/guide/sync-and-backup/">Sincronização pelo iCloud e backup</a></li><li><a href="/pt-br/guide/free-limit-and-unlimited/">Limite grátis e KanKan Unlimited</a></li><li><a href="/pt-br/guide/siri-and-shortcuts/">Siri e Atalhos</a></li><li><a href="/pt-br/guide/mac/">KanKan no Mac</a></li><li><a href="/pt-br/guide/settings/">Ajustes</a></li><li><a href="/pt-br/guide/fix-a-problem/">Resolver um problema</a></li><li><a href="/pt-br/guide/ai-agent-access-mac/">Acesso para agentes de IA no Mac (opcional)</a></li></ol></nav>
+<p class="meta">O KanKan é um gerenciador de projetos pessoal para iPhone e Mac. <a href="https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&amp;ct=web-guide&amp;mt=8">Baixe na App Store</a>. Outras perguntas? Leia <a href="/questions/" hreflang="en">Perguntas (EN)</a> ou <a href="/pt-br/support.html">Suporte</a>, ou escreva para <a href="mailto:support@getkankan.com">support@getkankan.com</a>.</p>
+</article>
+</main>
+<footer><a href="/privacy.html" hreflang="en">Política de Privacidade (EN)</a><a href="/pt-br/support.html">Suporte</a><a href="/contact.html" hreflang="en">Relatar um problema (EN)</a><a href="/mentions-legales.html" hreflang="en">Aviso legal (EN)</a><a class="x-link" href="https://x.com/kankan_app" rel="me noopener" target="_blank" aria-label="KanKan on X (@kankan_app)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>@kankan_app</a><nav class="langs" aria-label="Idioma"><a href="/guide/board-inside-a-card/" hreflang="en" lang="en">English</a><a href="/de/guide/board-inside-a-card/" hreflang="de" lang="de">Deutsch</a><a href="/es/guide/board-inside-a-card/" hreflang="es" lang="es-ES">Español (España)</a><a href="/es-mx/guide/board-inside-a-card/" hreflang="es-MX" lang="es-MX">Español (México)</a><a href="/fr/guide/board-inside-a-card/" hreflang="fr" lang="fr">Français</a><a href="/it/guide/board-inside-a-card/" hreflang="it" lang="it">Italiano</a><a href="/nl/guide/board-inside-a-card/" hreflang="nl" lang="nl">Nederlands</a><a aria-current="page" href="/pt-br/guide/board-inside-a-card/" lang="pt-BR">Português (Brasil)</a><a href="/ja/guide/board-inside-a-card/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guide/board-inside-a-card/" hreflang="ko" lang="ko">한국어</a><a href="/zh-hans/guide/board-inside-a-card/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav><p>O KanKan é publicado pela DECEMBER CAPITAL. &copy; 2026 DECEMBER CAPITAL.</p></footer>
+</div>
+</body>
+</html>
