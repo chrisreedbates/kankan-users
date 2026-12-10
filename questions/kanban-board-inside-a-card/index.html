@@ -6,8 +6,8 @@
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Can a Kanban card have its own board inside it? | KanKan</title>
-<meta name="description" content="In KanKan, any card can hold its own Kanban board with To Do, Doing and Done. The card shows the board’s progress and moves to Done by itself when the work inside is done.">
+<title>Nested Kanban board: can a card have its own board? | KanKan</title>
+<meta name="description" content="In KanKan, any card can hold its own nested Kanban board. The card shows the progress of that board and moves to the Done column when the work inside is done.">
 <link rel="canonical" href="https://getkankan.com/questions/kanban-board-inside-a-card/">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -17,16 +17,16 @@
 <meta property="og:site_name" content="KanKan">
 <meta property="og:url" content="https://getkankan.com/questions/kanban-board-inside-a-card/">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Can a Kanban card have its own board inside it?">
-<meta property="og:description" content="In KanKan, any card can hold its own Kanban board with To Do, Doing and Done. The card shows the board’s progress and moves to Done by itself when the work inside is done.">
+<meta property="og:title" content="Nested Kanban board: can a card have its own board?">
+<meta property="og:description" content="In KanKan, any card can hold its own nested Kanban board. The card shows the progress of that board and moves to the Done column when the work inside is done.">
 <meta property="og:image" content="https://getkankan.com/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The KanKan app icon, the headline &ldquo;Pick up exactly where you left off.&rdquo; and the line: Personal project manager for iPhone and Mac.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@kankan_app">
-<meta name="twitter:title" content="Can a Kanban card have its own board inside it?">
-<meta name="twitter:description" content="In KanKan, any card can hold its own Kanban board with To Do, Doing and Done. The card shows the board’s progress and moves to Done by itself when the work inside is done.">
+<meta name="twitter:title" content="Nested Kanban board: can a card have its own board?">
+<meta name="twitter:description" content="In KanKan, any card can hold its own nested Kanban board. The card shows the progress of that board and moves to the Done column when the work inside is done.">
 <meta name="twitter:image" content="https://getkankan.com/og-image.png?v=2">
 <meta name="twitter:image:alt" content="The KanKan app icon, the headline &ldquo;Pick up exactly where you left off.&rdquo; and the line: Personal project manager for iPhone and Mac.">
 <link rel="stylesheet" href="/style.css">
@@ -37,12 +37,12 @@
     {
       "@type": "Article",
       "@id": "https://getkankan.com/questions/kanban-board-inside-a-card/#article",
-      "headline": "Can a Kanban card have its own board inside it?",
-      "description": "In KanKan, any card can hold its own Kanban board with To Do, Doing and Done. The card shows the board’s progress and moves to Done by itself when the work inside is done.",
+      "headline": "Nested Kanban board: can a card have its own board?",
+      "description": "In KanKan, any card can hold its own nested Kanban board. The card shows the progress of that board and moves to the Done column when the work inside is done.",
       "url": "https://getkankan.com/questions/kanban-board-inside-a-card/",
       "inLanguage": "en",
       "datePublished": "2026-12-09",
-      "dateModified": "2026-12-09",
+      "dateModified": "2026-12-10",
       "author": {
         "@type": "Organization",
         "name": "DECEMBER CAPITAL",
@@ -60,7 +60,8 @@
         "operatingSystem": "iOS, macOS",
         "applicationCategory": "ProductivityApplication",
         "url": "https://getkankan.com/",
-        "sameAs": "https://apps.apple.com/app/id6819729136"
+        "sameAs": "https://apps.apple.com/app/id6819729136",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
       },
       "isPartOf": {
         "@type": "WebSite",
@@ -160,7 +161,8 @@
 <article>
 <h1>Can a Kanban card have its own board inside it?</h1>
 <p class="lead">Yes, in KanKan. Any card can hold its own board with To Do, Doing and Done. The card shows the progress of that board, for example 2 / 4, and moves to Done by itself when the work inside is done. Cards on that board can have boards of their own, as many levels deep as you need.</p>
-<p class="meta qa-updated">Last updated: <time datetime="2026-12-09">9 December 2026</time></p>
+<p>Some people call this a nested Kanban board.</p>
+<p class="meta qa-updated">Last updated: <time datetime="2026-12-10">10 December 2026</time></p>
 <!-- TODO(verify): campaign link. Replace with https://apps.apple.com/app/apple-store/id6819729136?pt=&lt;PROVIDER_TOKEN&gt;&amp;ct=qa-subboard&amp;mt=8 once Chris has the provider token from App Store Connect. -->
 <p><a class="soon" href="https://apps.apple.com/app/id6819729136"><span class="dot" aria-hidden="true"></span>Get KanKan on the App Store</a></p>
 <figure class="mini-phone qa-shot"><picture><source srcset="/img/app/sub-board-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/sub-board.png" width="1320" height="2868" loading="lazy" decoding="async" alt="The card Plan the garden. Its status is Doing, set by its board. Below it, the card&rsquo;s own board, 2 of 4 done: To Do holds Plant tomatoes, Doing holds Build raised beds, due Nov 21, 2026, checklist 2 of 4, and the Done column starts at the right edge. Below the board: Add Due Date and the tags home and home/garden."></picture></figure>
