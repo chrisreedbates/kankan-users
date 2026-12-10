@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>KanKan Updates</title>
+    <title>KanKan Devlog</title>
     <link>https://getkankan.com/updates/</link>
     <atom:link href="https://getkankan.com/updates/feed.xml" rel="self" type="application/rss+xml"/>
     <description>What's new in each release of KanKan, the personal project manager on a Kanban board for iPhone and Mac.</description>
