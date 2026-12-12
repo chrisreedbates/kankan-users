@@ -351,6 +351,10 @@ html:not(.js) .screen video{display:none}
 .ev{margin:2rem 0 0;max-width:56rem}
 .ev-video{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--radius);background:#0c1312;box-shadow:var(--shadow)}
 .ev-ai{margin:.6rem 0 0;font-size:.72rem;color:var(--faint)}
+/* explainer video in the hero: copy left, 16:9 video right; stacked below 60rem */
+.hero-grid--wide{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.hero-grid--wide .ev{margin:0;max-width:none}
+@media (max-width:60rem){.hero-grid--wide{grid-template-columns:1fr}}
 
 /* ---------- Usage guide (guide/) ----------
    Section pages: "On this page" box, step lists, result lines, UI message quotes,
