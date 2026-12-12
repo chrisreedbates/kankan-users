@@ -124,11 +124,13 @@
 <p>KanKanには、メインボードが1つあります。名前を変更するまで、その名前は「My Board」です。</p>
 <p>カードの中に、専用のボード（中のボード）を持たせることもできます。中のボードの名前は、そのカードと同じです。<a href="/ja/guide/board-inside-a-card/">カードの中のボード</a>をご覧ください。</p>
 <p>ボードには、<strong>Focus</strong>ボタン、<strong>+</strong>ボタン、<strong>More</strong>メニューがあります。メインボードには、太陽の記号の<strong>Today</strong>ボタンもあります。</p>
+<figure class="guide-shot"><img src="/img/guide/boards-1.webp" width="1320" height="960" loading="lazy" decoding="async" alt="My Boardの上部。左に、太陽の記号の付いたTodayボタンとタイトルがあります。右に、Focusボタン、+ボタン、Moreボタンがあります。これらのボタンは輪で囲んであります。その下に、「To Do」列と「Doing」列と、そのカードがあります。"></figure>
 <h3 class="platform">iPhoneの場合</h3>
 <p>2つの列と、次の列の一部が表示されます。ほかの列を見るには、横にスクロールします。</p>
 <h3 class="platform">Macの場合</h3>
 <p>すべての列は同じ幅で、合わせてウインドウいっぱいに表示されます。ウインドウの幅が足りない場合は、横にスクロールします。</p>
 <h2 id="rename-board">メインボードの名前を変更する</h2>
+<figure class="guide-shot guide-shot--xs"><img src="/img/guide/boards-2.webp" width="730" height="732" loading="lazy" decoding="async" alt="My BoardのMoreメニューの項目：Today、Add Column、Archived、Rename Board、Settings。"></figure>
 <ol class="steps"><li>メインボードを開きます。</li><li><strong>More</strong>メニューを開きます。</li><li><strong>Rename Board</strong>を選択します。</li><li>新しい名前を入力します。</li><li><strong>Rename</strong>を選択します。</li></ol>
 <p class="result"><strong>結果：</strong>新しい名前がボードの上部に表示されます。</p>
 <p class="note"><strong>注：</strong>中のボードの名前を変更するには、そのカードの名前を変更します。</p>
@@ -140,6 +142,7 @@
 <p class="result"><strong>結果：</strong>新しい列は、ボードの右端（「Done」列の後ろ）に入ります。移動するには、<a href="#move-column">列を移動する</a>をご覧ください。</p>
 <h2 id="column-menu">列のメニューを開く</h2>
 <p>列にはそれぞれ、列の操作をまとめたメニューがあります。</p>
+<figure class="guide-shot"><img src="/img/guide/boards-3.webp" width="1320" height="1060" loading="lazy" decoding="async" alt="「Doing」列の列メニューが開いています。Rename、Move Left、Move Right、Make Done Column、Delete Columnがあります。"></figure>
 <ol class="steps"><li>列のヘッダーにある<strong>⋯</strong>ボタンを選択します。</li></ol>
 <h3 class="platform">iPhoneの場合</h3>
 <p>列のヘッダーを長押しすることもできます。</p>
@@ -160,6 +163,7 @@
 <p class="note"><strong>注：</strong>中のボードでは、この操作でプロジェクトカード（中のボードを含むカード）のステータスが変わることがあります。</p>
 <h2 id="delete-column">列を削除する</h2>
 <p class="before"><strong>始める前に：</strong>ボードには少なくとも2つの列が必要です。「Done」列は削除できません。</p>
+<figure class="guide-shot guide-shot--s"><img src="/img/guide/alert-done-column.webp" width="990" height="615" loading="lazy" decoding="async" alt="メッセージCan't Do That：This is the Done column. Make another column the Done column first, then delete this one.ボタンはOKだけです。"></figure>
 <ol class="steps"><li><a href="/ja/guide/boards-and-columns/#column-menu">列のメニュー</a>を開きます。</li><li><strong>Delete Column</strong>を選択します。</li><li>メッセージのボタンを1つ選択します。それぞれのボタンの動作は、下の表のとおりです。</li></ol>
 <div class="guide-table"><table><thead><tr><th scope="col">状況</th><th scope="col">結果</th></tr></thead><tbody><tr><td>その列が「Done」列である。</td><td>KanKanは「Can't Do That」と「This is the Done column. Make another column the Done column first, then delete this one.」を表示します。</td></tr><tr><td>ボードに列が2つしかない。</td><td>KanKanは「Can't Do That」と「A board needs at least two columns: the Done column and one other.」を表示します。</td></tr><tr><td>列が空である。</td><td>確認のため<strong>Delete Column</strong>を選択します。KanKanは列を削除します。</td></tr><tr><td>列にカードがあり、<strong>Move Cards to</strong>と列の名前を選択した。</td><td>カードはその列に移動します。各カードのアクティビティログに「Moved:」の行が追加されます。KanKanは列を削除します。</td></tr><tr><td>列にカードがあり、カードの枚数がついた<strong>Delete</strong>（たとえば<strong>Delete 3 Cards</strong>）を選択した。</td><td>KanKanは列とそのカードを完全に削除します。</td></tr><tr><td>列のカードの中に、カードのある中のボードがある。</td><td><strong>Delete</strong>を選択すると、KanKanは「Delete Nested Work?」と確認します。<strong>Delete All</strong>または<strong>Cancel</strong>を選択します。</td></tr></tbody></table></div>
 <p class="note caution"><strong>注意：</strong>カードを残すには、<strong>Move Cards to</strong>を選択してください。カードごと列を削除すると、KanKanはカードとその中身をすべて完全に削除します。</p>

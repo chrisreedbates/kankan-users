@@ -124,11 +124,13 @@
 <p>KanKan tiene un tablero principal. Se llama «My Board» hasta que le cambias el nombre.</p>
 <p>Una tarjeta también puede contener su propio tablero, el tablero interior. El tablero interior tiene el mismo nombre que su tarjeta. Consulta <a href="/es/guide/board-inside-a-card/">Un tablero dentro de una tarjeta</a>.</p>
 <p>En un tablero, ves el botón <strong>Focus</strong>, el botón <strong>+</strong> y el menú <strong>More</strong>. El tablero principal también tiene el botón <strong>Today</strong>, con el símbolo de un sol.</p>
+<figure class="guide-shot"><img src="/img/guide/boards-1.webp" width="1320" height="960" loading="lazy" decoding="async" alt="La parte superior de My Board. A la izquierda, el botón Today con el símbolo de un sol y el título. A la derecha, el botón Focus, el botón + y el botón More. Unos círculos marcan estos botones. Debajo, la columna To Do y la columna Doing con sus tarjetas."></figure>
 <h3 class="platform">En el iPhone</h3>
 <p>Ves dos columnas y parte de la siguiente. Desplázate hacia los lados para ver las demás columnas.</p>
 <h3 class="platform">En el Mac</h3>
 <p>Todas las columnas tienen el mismo ancho y, juntas, ocupan toda la ventana. Si la ventana no es lo bastante ancha, desplázate hacia los lados.</p>
 <h2 id="rename-board">Cambiar el nombre del tablero principal</h2>
+<figure class="guide-shot guide-shot--xs"><img src="/img/guide/boards-2.webp" width="730" height="732" loading="lazy" decoding="async" alt="Las opciones del menú More de My Board: Today, Add Column, Archived, Rename Board y Settings."></figure>
 <ol class="steps"><li>Abre el tablero principal.</li><li>Abre el menú <strong>More</strong>.</li><li>Selecciona <strong>Rename Board</strong>.</li><li>Escribe el nuevo nombre.</li><li>Selecciona <strong>Rename</strong>.</li></ol>
 <p class="result"><strong>Resultado:</strong> El nuevo nombre aparece en la parte superior del tablero.</p>
 <p class="note"><strong>Nota:</strong> Para cambiar el nombre de un tablero interior, cambia el nombre de su tarjeta.</p>
@@ -140,6 +142,7 @@
 <p class="result"><strong>Resultado:</strong> La nueva columna está en el extremo derecho del tablero, después de la columna «Done». Para moverla, consulta <a href="#move-column">Mover una columna</a>.</p>
 <h2 id="column-menu">Abrir el menú de la columna</h2>
 <p>Cada columna tiene un menú con las acciones de la columna.</p>
+<figure class="guide-shot"><img src="/img/guide/boards-3.webp" width="1320" height="1060" loading="lazy" decoding="async" alt="El menú de la columna Doing está abierto. Contiene Rename, Move Left, Move Right, Make Done Column y Delete Column."></figure>
 <ol class="steps"><li>Selecciona el botón <strong>⋯</strong> en la cabecera de la columna.</li></ol>
 <h3 class="platform">En el iPhone</h3>
 <p>También puedes mantener pulsada la cabecera de la columna.</p>
@@ -160,6 +163,7 @@
 <p class="note"><strong>Nota:</strong> En un tablero interior, esta acción puede cambiar el estado de la tarjeta de proyecto (la tarjeta que contiene el tablero interior).</p>
 <h2 id="delete-column">Borrar una columna</h2>
 <p class="before"><strong>Antes de empezar:</strong> Un tablero tiene que tener al menos dos columnas. No puedes borrar la columna «Done».</p>
+<figure class="guide-shot guide-shot--s"><img src="/img/guide/alert-done-column.webp" width="990" height="615" loading="lazy" decoding="async" alt="El mensaje Can't Do That: This is the Done column. Make another column the Done column first, then delete this one. El único botón es OK."></figure>
 <ol class="steps"><li>Abre el <a href="/es/guide/boards-and-columns/#column-menu">menú de la columna</a>.</li><li>Selecciona <strong>Delete Column</strong>.</li><li>Selecciona uno de los botones del mensaje. La tabla de abajo te dice qué hace cada uno.</li></ol>
 <div class="guide-table"><table><thead><tr><th scope="col">Situación</th><th scope="col">Qué pasa</th></tr></thead><tbody><tr><td>La columna es la columna «Done».</td><td>KanKan muestra «Can't Do That» y «This is the Done column. Make another column the Done column first, then delete this one.»</td></tr><tr><td>El tablero solo tiene dos columnas.</td><td>KanKan muestra «Can't Do That» y «A board needs at least two columns: the Done column and one other.»</td></tr><tr><td>La columna está vacía.</td><td>Selecciona <strong>Delete Column</strong> para confirmar. KanKan borra la columna.</td></tr><tr><td>La columna tiene tarjetas y seleccionas <strong>Move Cards to</strong> y el nombre de una columna.</td><td>Las tarjetas se mueven a esa columna. Cada tarjeta recibe una línea «Moved:» en su registro de actividad. KanKan borra la columna.</td></tr><tr><td>La columna tiene tarjetas y seleccionas <strong>Delete</strong> con el número de tarjetas, por ejemplo <strong>Delete 3 Cards</strong>.</td><td>KanKan borra para siempre la columna y sus tarjetas.</td></tr><tr><td>Una tarjeta de la columna contiene un tablero interior con tarjetas.</td><td>Después de seleccionar <strong>Delete</strong>, KanKan pregunta «Delete Nested Work?». Selecciona <strong>Delete All</strong> o <strong>Cancel</strong>.</td></tr></tbody></table></div>
 <p class="note caution"><strong>Atención:</strong> Para conservar las tarjetas, selecciona <strong>Move Cards to</strong>. Cuando borras una columna con sus tarjetas, KanKan borra para siempre las tarjetas y todo lo que contienen.</p>

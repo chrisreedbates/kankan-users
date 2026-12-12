@@ -126,6 +126,7 @@
 <ul><li>エージェントアクセスはオプションです。KanKanを使うのに必要ありません。</li><li>エージェントアクセスがあるのは、MacのKanKanの「Settings」だけです。</li><li>アシスタントは、あなたが作成したトークンがある場合だけアクセスできます。トークンがなければ、アクセスはありません。</li><li>アシスタントは、同じMac上のMCPクライアントを通して接続します。</li><li>アシスタントを使う間は、MacでKanKanを開いておく必要があります。</li><li>アシスタントによる変更は、アシスタントの名前つきでカードのアクティビティログに表示されます。</li></ul>
 <h2 id="create-token">アシスタントにアクセスを与える</h2>
 <p class="before"><strong>始める前に：</strong>アシスタントごとに別のトークンを作成してください。</p>
+<figure class="guide-shot"><img src="/img/guide/ai-1.webp" width="880" height="674" loading="lazy" decoding="async" alt="Mac版SettingsのAgent Accessセクションの一部。トークンはまだありません：Endpoint http://127.0.0.1:4741/mcp、How to connect、Name My assistant、Scope Read-only、Create Access Token…ボタン、Evidence log 0 / 350、Export &amp; Clear Agent Audit Log…ボタン。"></figure>
 <ol class="steps"><li>Macで、KanKanの「Settings」を開きます。</li><li>「Settings」のいちばん下にある<strong>Agent Access</strong>セクションを探します。</li><li><strong>Name</strong>に、アシスタントの名前を入力します。</li><li><strong>Scope</strong>で、<strong>Read-only</strong>または<strong>Read &amp; write</strong>を選択します。</li><li><strong>Create Access Token…</strong>を選択します。</li><li><strong>Copy</strong>を選択します。トークンが表示されるのは一度だけです。</li><li><strong>Done</strong>を選択します。</li><li>アシスタントのMCP設定に、KanKanの<strong>Endpoint</strong>を追加します。</li><li>同じ場所にトークンを追加します。</li></ol>
 <p class="result"><strong>結果：</strong>トークンが、名前とスコープつきでリストに表示されます。詳しくは、同じセクションの<strong>How to connect</strong>を開いてください。</p>
 <h2 id="scope">アシスタントができることを選ぶ</h2>
@@ -139,6 +140,7 @@
 <p class="result"><strong>結果：</strong>トークンに「Revoked」と表示されます。アシスタントはそのトークンを二度と使えません。</p>
 <p class="note"><strong>注：</strong>この操作は元に戻せません。もう一度アクセスを与えるには、新しいトークンを作成します。</p>
 <h2 id="check-activity">アシスタントがしたことを確認する</h2>
+<figure class="guide-shot"><img src="/img/guide/ai-2.webp" width="1250" height="920" loading="lazy" decoding="async" alt="AIアシスタントが作業したあとの、カードのActivityセクション。3行はどれも、アシスタント名Claude Codeで始まります。たとえば、Claude Code — Tag added: errandsとClaude Code — Ticked: Take a new photo。"></figure>
 <ul><li>カードのアクティビティログでは、アシスタントの行はアシスタントの名前で始まります。たとえば「My assistant — Ticked: Order the cake」です。</li><li><strong>Agent Access</strong>の<strong>Last rejected</strong>の行には、KanKanが最後にリクエストを拒否した日時と理由が表示されます。</li><li><strong>Evidence log</strong>の行には、エージェント監査ログの使用量が表示されます。ログがいっぱいになると、KanKanはアシスタントによる破壊的な操作を拒否します。</li></ul>
 <h2 id="export-audit">エージェント監査ログを書き出して消去する</h2>
 <ol class="steps"><li>Macで、KanKanの「Settings」を開きます。</li><li><strong>Agent Access</strong>で、<strong>Export &amp; Clear Agent Audit Log…</strong>を選択します。</li><li>フォルダを選択します。</li><li>ファイルを保存します。</li></ol>

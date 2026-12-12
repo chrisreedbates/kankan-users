@@ -124,11 +124,13 @@
 <p>KanKan hat ein Haupt-Board. Es heißt „My Board“, bis du es umbenennst.</p>
 <p>Eine Karte kann auch ein eigenes Board enthalten, das innere Board. Das innere Board hat denselben Namen wie seine Karte. Siehe <a href="/de/guide/board-inside-a-card/">Ein Board in einer Karte</a>.</p>
 <p>Auf einem Board siehst du die Taste <strong>Focus</strong>, die Taste <strong>+</strong> und das Menü <strong>More</strong>. Das Haupt-Board hat außerdem die Taste <strong>Today</strong> mit einem Sonnensymbol.</p>
+<figure class="guide-shot"><img src="/img/guide/boards-1.webp" width="1320" height="960" loading="lazy" decoding="async" alt="Der obere Teil von My Board. Links stehen die Taste Today mit einem Sonnensymbol und der Titel. Rechts stehen die Taste Focus, die Taste + und das Menü More. Ringe markieren diese Tasten. Darunter sieht man die Spalte „To Do“ und die Spalte „Doing“ mit ihren Karten."></figure>
 <h3 class="platform">Auf dem iPhone</h3>
 <p>Du siehst zwei Spalten und einen Teil der nächsten Spalte. Scrolle seitlich, um die anderen Spalten zu sehen.</p>
 <h3 class="platform">Auf dem Mac</h3>
 <p>Alle Spalten sind gleich breit und füllen zusammen das Fenster. Wenn das Fenster nicht breit genug ist, scrolle seitlich.</p>
 <h2 id="rename-board">Das Haupt-Board umbenennen</h2>
+<figure class="guide-shot guide-shot--xs"><img src="/img/guide/boards-2.webp" width="730" height="732" loading="lazy" decoding="async" alt="Die Einträge des Menüs More von My Board: Today, Add Column, Archived, Rename Board und Settings."></figure>
 <ol class="steps"><li>Öffne das Haupt-Board.</li><li>Öffne das Menü <strong>More</strong>.</li><li>Wähle <strong>Rename Board</strong>.</li><li>Gib den neuen Namen ein.</li><li>Wähle <strong>Rename</strong>.</li></ol>
 <p class="result"><strong>Ergebnis:</strong> Der neue Name erscheint oben auf dem Board.</p>
 <p class="note"><strong>Hinweis:</strong> Um ein inneres Board umzubenennen, benenne seine Karte um.</p>
@@ -140,6 +142,7 @@
 <p class="result"><strong>Ergebnis:</strong> Die neue Spalte steht am rechten Ende des Boards, nach der Spalte „Done“. Wie du sie verschiebst, steht unter <a href="#move-column">Eine Spalte verschieben</a>.</p>
 <h2 id="column-menu">Das Spaltenmenü öffnen</h2>
 <p>Jede Spalte hat ein Menü mit den Aktionen für die Spalte.</p>
+<figure class="guide-shot"><img src="/img/guide/boards-3.webp" width="1320" height="1060" loading="lazy" decoding="async" alt="Das Spaltenmenü der Spalte „Doing“ ist offen. Es enthält Rename, Move Left, Move Right, Make Done Column und Delete Column."></figure>
 <ol class="steps"><li>Wähle die Taste <strong>⋯</strong> im Spaltenkopf.</li></ol>
 <h3 class="platform">Auf dem iPhone</h3>
 <p>Du kannst auch den Spaltenkopf berühren und halten.</p>
@@ -160,6 +163,7 @@
 <p class="note"><strong>Hinweis:</strong> Auf einem inneren Board kann diese Aktion den Status der Projektkarte ändern (der Karte, die das innere Board enthält).</p>
 <h2 id="delete-column">Eine Spalte löschen</h2>
 <p class="before"><strong>Bevor du beginnst:</strong> Ein Board muss mindestens zwei Spalten haben. Die Spalte „Done“ kannst du nicht löschen.</p>
+<figure class="guide-shot guide-shot--s"><img src="/img/guide/alert-done-column.webp" width="990" height="615" loading="lazy" decoding="async" alt="Die Meldung Can't Do That: This is the Done column. Make another column the Done column first, then delete this one. Die einzige Taste ist OK."></figure>
 <ol class="steps"><li>Öffne das <a href="/de/guide/boards-and-columns/#column-menu">Spaltenmenü</a>.</li><li>Wähle <strong>Delete Column</strong>.</li><li>Wähle eine der Tasten in der Meldung. Die Tabelle unten zeigt, was jede Taste tut.</li></ol>
 <div class="guide-table"><table><thead><tr><th scope="col">Situation</th><th scope="col">Was passiert</th></tr></thead><tbody><tr><td>Die Spalte ist die Spalte „Done“.</td><td>KanKan zeigt „Can't Do That“ und „This is the Done column. Make another column the Done column first, then delete this one.“</td></tr><tr><td>Das Board hat nur zwei Spalten.</td><td>KanKan zeigt „Can't Do That“ und „A board needs at least two columns: the Done column and one other.“</td></tr><tr><td>Die Spalte ist leer.</td><td>Wähle <strong>Delete Column</strong>, um zu bestätigen. KanKan löscht die Spalte.</td></tr><tr><td>Die Spalte enthält Karten, und du wählst <strong>Move Cards to</strong> und einen Spaltennamen.</td><td>Die Karten werden in diese Spalte verschoben. Jede Karte erhält eine Zeile „Moved:“ in ihrem Aktivitätsprotokoll. KanKan löscht die Spalte.</td></tr><tr><td>Die Spalte enthält Karten, und du wählst <strong>Delete</strong> mit der Anzahl der Karten, zum Beispiel <strong>Delete 3 Cards</strong>.</td><td>KanKan löscht die Spalte und ihre Karten endgültig.</td></tr><tr><td>Eine Karte in der Spalte enthält ein inneres Board mit Karten.</td><td>Nachdem du <strong>Delete</strong> gewählt hast, fragt KanKan „Delete Nested Work?“. Wähle <strong>Delete All</strong> oder <strong>Cancel</strong>.</td></tr></tbody></table></div>
 <p class="note caution"><strong>Achtung:</strong> Um die Karten zu behalten, wähle <strong>Move Cards to</strong>. Wenn du eine Spalte mit ihren Karten löschst, löscht KanKan die Karten und alles darin endgültig.</p>

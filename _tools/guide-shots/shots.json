@@ -1,0 +1,170 @@
+{
+  "_readme": "One entry per guide image (img/guide/<id>.webp). crop = [x0, y0, x1, y1] in source pixels (iPhone 17 Pro Max captures: 1320x2868 at 3x; the Mac capture: 2880x1800 at 2x). rings = boxes [x0, y0, x1, y1] in source pixels; make.py draws a brand-teal rounded ring around each box. radius = ring corner radius in source pixels (omit for a pill or circle). src is relative to raw_root (override with --raw-root) unless it is an absolute path. class overrides the CSS size class that make.py suggests. Sheet captures start at y 236 and use x 25..1295 so that the rounded sheet corners and the dimmed status bar stay out of the picture. Where each image goes on each page: figures.json.",
+  "raw_root": "/Users/jobandtalent/projects/kankan-users-media/guide-2026-12/raw",
+  "out_dir": "img/guide",
+  "ring_color": "#0b5e5a",
+  "ring_width": 6,
+  "quality": 82,
+  "max_width": 1320,
+  "target_bytes": 61440,
+  "cap_bytes": 122880,
+  "shots": {
+    "board": {
+      "note": "My Board, no rings. Reused on guide index, get-started, cards, due-dates.",
+      "src": "A01.png",
+      "crop": [0, 150, 1320, 1110]
+    },
+    "boards-1": {
+      "src": "A01.png",
+      "crop": [0, 150, 1320, 1110],
+      "rings": [
+        {"box": [52, 179, 199, 326]},
+        {"box": [786, 179, 1267, 326]}
+      ]
+    },
+    "boards-2": {
+      "note": "Only the expanded More menu items (Today ... Settings); the More header row of A02 is cropped off. Never use A02b.",
+      "src": "A02.png",
+      "crop": [545, 418, 1275, 1150]
+    },
+    "boards-3": {
+      "src": "A03.png",
+      "crop": [0, 150, 1320, 1210]
+    },
+    "alert-done-column": {
+      "note": "Reused on boards-and-columns and fix-a-problem.",
+      "src": "A04.png",
+      "crop": [165, 1170, 1155, 1785]
+    },
+    "cards-1": {
+      "src": "A06.png",
+      "crop": [0, 1625, 1320, 1805]
+    },
+    "cards-2": {
+      "note": "Reused on archive-and-restore.",
+      "src": "A05.png",
+      "crop": [40, 655, 825, 1960]
+    },
+    "inside-1": {
+      "src": "A11.png",
+      "crop": [0, 1395, 1320, 2760],
+      "rings": [
+        {"box": [100, 1968, 360, 2072], "radius": 34}
+      ]
+    },
+    "inside-2": {
+      "src": "A12.png",
+      "crop": [0, 1620, 1320, 2680]
+    },
+    "inside-3": {
+      "src": "A13.png",
+      "crop": [0, 1490, 1320, 2120]
+    },
+    "bic-1": {
+      "src": "A17.png",
+      "crop": [0, 700, 1320, 1720]
+    },
+    "bic-2": {
+      "src": "A18.png",
+      "crop": [0, 960, 1320, 1400],
+      "rings": [
+        {"box": [1108, 985, 1208, 1085]}
+      ]
+    },
+    "bic-3": {
+      "note": "Reused on fix-a-problem.",
+      "src": "A16.png",
+      "crop": [556, 1000, 1302, 2122]
+    },
+    "due-1": {
+      "src": "A09.png",
+      "crop": [0, 1300, 1320, 1640]
+    },
+    "due-2": {
+      "src": "A21.png",
+      "crop": [25, 236, 1295, 1920]
+    },
+    "tags-1": {
+      "src": "A10.png",
+      "crop": [0, 370, 1320, 1160]
+    },
+    "tags-2": {
+      "src": "A07.png",
+      "crop": [0, 150, 1320, 2868]
+    },
+    "tags-3": {
+      "note": "Reused on fix-a-problem.",
+      "src": "A08.png",
+      "crop": [0, 150, 1320, 1150],
+      "rings": [
+        {"box": [523, 352, 599, 428]}
+      ]
+    },
+    "archive-1": {
+      "src": "A19.png",
+      "crop": [25, 236, 1295, 930]
+    },
+    "archive-2": {
+      "src": "A20.png",
+      "crop": [0, 170, 1320, 670]
+    },
+    "get-started-1": {
+      "src": "B01.png",
+      "crop": [0, 170, 1320, 2740]
+    },
+    "get-started-2": {
+      "src": "B02.png",
+      "crop": [0, 150, 1320, 1920]
+    },
+    "sync-1": {
+      "src": "B05.png",
+      "crop": [0, 985, 1320, 1525]
+    },
+    "sync-2": {
+      "src": "B07.png",
+      "crop": [25, 266, 1295, 1300]
+    },
+    "free-1": {
+      "src": "B04.png",
+      "crop": [0, 425, 1320, 860]
+    },
+    "free-2": {
+      "note": "Stops above the App Store Subscription header (y 1491): no prices, no trial offer.",
+      "src": "B08b.png",
+      "crop": [25, 236, 1295, 1430]
+    },
+    "free-3": {
+      "note": "Stops above the App Store Subscription header (y 1491): no prices, no trial offer.",
+      "src": "B03.png",
+      "crop": [25, 236, 1295, 1430]
+    },
+    "settings-1": {
+      "src": "B04.png",
+      "crop": [25, 236, 1295, 2800]
+    },
+    "settings-2": {
+      "src": "B05.png",
+      "crop": [0, 640, 1320, 2760]
+    },
+    "settings-3": {
+      "note": "Stops above the Reason/Generated/App lines of the report (the Debug build shows App: 1.0 (1)).",
+      "src": "B06.png",
+      "crop": [25, 236, 1295, 1200]
+    },
+    "fix-1": {
+      "src": "B09.png",
+      "crop": [0, 1640, 1320, 2815]
+    },
+    "ai-1": {
+      "note": "Mac capture, Oct 2026. Starts at the Endpoint row: the Server row is left out because it says Not running (throwaway store); a real Mac with no token says Idle - no grants yet. Proof of every visible string: AI1-PROOF.md.",
+      "src": "/Users/jobandtalent/projects/kankan-users-media/mac-screens/raw/06-agent-access.png",
+      "crop": [1000, 986, 1880, 1660],
+      "class": "guide-shot"
+    },
+    "ai-2": {
+      "note": "Round 9 iPhone capture (1.0); the only capture of assistant log lines.",
+      "src": "/Users/jobandtalent/projects/kankan-users-guide-visuals.noindex/img/app/agent-access.png",
+      "crop": [40, 1720, 1290, 2640]
+    }
+  }
+}

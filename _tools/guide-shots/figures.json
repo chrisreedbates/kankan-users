@@ -1,0 +1,563 @@
+{
+ "_readme": "Where each guide image goes, per English page. Position: find the line <h2 id=\"<anchor>\" ...>, skip 'after' more element lines (0 = directly after the h2; every block element is on its own line), and insert the figure on the next line. after_marker_en is the start of the English line that the figure follows; after_tag is its tag, to check a translated page. alt_en is HTML-escaped and goes into alt=\"\" as is. Apply with: /usr/local/bin/python3.13 -I _tools/guide-shots/place.py [--lang de] (it removes old_figure and any existing guide-shot figures first, so it can run again). Markup: <figure class=\"CLASS\"><img src=\"/img/guide/ID.webp\" width=\"W\" height=\"H\" loading=\"lazy\" decoding=\"async\" alt=\"ALT\"></figure>",
+ "pages": {
+  "guide/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "board",
+     "anchor": "columns",
+     "after": 2,
+     "after_tag": "ul",
+     "after_marker_en": "<ul><li><strong>The To Do column</strong> contains all the cards that ",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 960,
+     "src": "/img/guide/board.webp",
+     "alt_en": "My Board with its columns. The To Do column contains Move house, Renew passport and Book dentist. The Doing column contains only two cards: Plan the garden and Plan a birthday party. The Done column starts at the right edge."
+    }
+   ]
+  },
+  "guide/get-started/index.html": {
+   "old_figure_removed": "/img/app/lean-board.png (+ lean-board-dark.png), was after the Result paragraph of #start-work",
+   "figures": [
+    {
+     "id": "get-started-1",
+     "anchor": "first-open",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>If this device has no cards yet, a short welcome tour opens the fir",
+     "class": "guide-shot guide-shot--phone",
+     "width": 1320,
+     "height": 2570,
+     "src": "/img/guide/get-started-1.webp",
+     "alt_en": "The first page of the welcome tour, Keep To Do apart from Doing, with a small picture of a board. Skip is at the top right, and Next is at the bottom."
+    },
+    {
+     "id": "get-started-2",
+     "anchor": "add-first-card",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>Add a card for each task or project that you want to complete.</p>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 1770,
+     "src": "/img/guide/get-started-2.webp",
+     "alt_en": "The empty My Board. The To Do column and the Doing column say No cards. In the middle, Welcome to KanKan and the Add Your First Card button."
+    },
+    {
+     "id": "board",
+     "anchor": "start-work",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>When you start work on a card, move it to the Doing column.</p>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 960,
+     "src": "/img/guide/board.webp",
+     "alt_en": "My Board. The Doing column contains only two cards: Plan the garden and Plan a birthday party. The To Do column contains Move house, Renew passport and Book dentist."
+    }
+   ]
+  },
+  "guide/boards-and-columns/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "boards-1",
+     "anchor": "about-boards",
+     "after": 3,
+     "after_tag": "p",
+     "after_marker_en": "<p>On a board, you see the <strong>Focus</strong> button, the <strong>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 960,
+     "src": "/img/guide/boards-1.webp",
+     "alt_en": "The top of My Board. At the left, the Today button with a sun symbol and the title. At the right, the Focus button, the + button and the More button. Rings mark these buttons. Below them, the To Do column and the Doing column with their cards."
+    },
+    {
+     "id": "boards-2",
+     "anchor": "rename-board",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"rename-board\">Rename the main board</h2>",
+     "class": "guide-shot guide-shot--xs",
+     "width": 730,
+     "height": 732,
+     "src": "/img/guide/boards-2.webp",
+     "alt_en": "The items of the More menu of My Board: Today, Add Column, Archived, Rename Board and Settings."
+    },
+    {
+     "id": "boards-3",
+     "anchor": "column-menu",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>Each column has a menu with the column actions.</p>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 1060,
+     "src": "/img/guide/boards-3.webp",
+     "alt_en": "The column menu of the Doing column is open. It contains Rename, Move Left, Move Right, Make Done Column and Delete Column."
+    },
+    {
+     "id": "alert-done-column",
+     "anchor": "delete-column",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p class=\"before\"><strong>Before you start:</strong> A board must have",
+     "class": "guide-shot guide-shot--s",
+     "width": 990,
+     "height": 615,
+     "src": "/img/guide/alert-done-column.webp",
+     "alt_en": "The message Can't Do That: This is the Done column. Make another column the Done column first, then delete this one. The only button is OK."
+    }
+   ]
+  },
+  "guide/cards/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "cards-1",
+     "anchor": "add-card",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>Each column has an <strong>Add Card</strong> row at the bottom.</p>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 180,
+     "src": "/img/guide/cards-1.webp",
+     "alt_en": "The bottom of two columns. In the To Do column, the Add Card row. In the Doing column, the Card title field with the title Call the plumber typed in it."
+    },
+    {
+     "id": "cards-2",
+     "anchor": "card-menu",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>The card menu has the actions for one card.</p>",
+     "class": "guide-shot guide-shot--xs",
+     "width": 785,
+     "height": 1305,
+     "src": "/img/guide/cards-2.webp",
+     "alt_en": "The card menu of Renew passport, opened with touch and hold. It contains Open, Move to…, Move Up, Move Down, Tags, Archive and Delete."
+    },
+    {
+     "id": "board",
+     "anchor": "card-on-board",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"card-on-board\">What appears on a card on the board</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 960,
+     "src": "/img/guide/board.webp",
+     "alt_en": "Cards on My Board. Move house shows a board symbol, 0 / 3 and the tag home. Renew passport shows a gray due date. Plan the garden shows a board symbol, 2 / 4 and two tags. Plan a birthday party shows an orange due date, the checklist count 3 / 5 and the tags family and home."
+    }
+   ]
+  },
+  "guide/inside-a-card/index.html": {
+   "old_figure_removed": "/img/app/card-detail.png (+ card-detail-dark.png), was after the On this page box",
+   "figures": [
+    {
+     "id": "inside-1",
+     "anchor": "check-off",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"check-off\">Check off a checklist item</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 1365,
+     "src": "/img/guide/inside-1.webp",
+     "alt_en": "The checklist of the card Plan a birthday party, 3 / 5. The open items Buy decorations and Buy candles are at the top. Below them, a ring marks the row 3 done, and then the checked items Send invitations, Book the venue and Order the cake."
+    },
+    {
+     "id": "inside-2",
+     "anchor": "log-contents",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"log-contents\">What the activity log contains</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 1060,
+     "src": "/img/guide/inside-2.webp",
+     "alt_en": "The Activity section of Plan a birthday party. Below the field What did you do?, the three newest lines with their date and time: Venue confirmed for Saturday, 3 pm; Asked Sam for the final guest list; and Ticked: Order the cake. Below them, Show all (5)."
+    },
+    {
+     "id": "inside-3",
+     "anchor": "edit-log-line",
+     "after": 1,
+     "after_tag": "h3",
+     "after_marker_en": "<h3 class=\"platform\">On iPhone</h3>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 630,
+     "src": "/img/guide/inside-3.webp",
+     "alt_en": "The menu of the log line Venue confirmed for Saturday, 3 pm, opened with touch and hold. It contains Edit and Delete."
+    }
+   ]
+  },
+  "guide/board-inside-a-card/index.html": {
+   "old_figure_removed": "/img/app/sub-board.png (+ sub-board-dark.png), was after the lead paragraph",
+   "figures": [
+    {
+     "id": "bic-1",
+     "anchor": "status",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"status\">How KanKan sets the status of a project card</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 1020,
+     "src": "/img/guide/bic-1.webp",
+     "alt_en": "The project card Plan the garden. Its Status row says Doing, and below it, Set by its board. Below, the Board header with 2 / 4 and the inside board: Plant tomatoes in the To Do column and Build raised beds in the Doing column."
+    },
+    {
+     "id": "bic-2",
+     "anchor": "open-full-board",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"open-full-board\">Open the full board</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 440,
+     "src": "/img/guide/bic-2.webp",
+     "alt_en": "The Board header of the card Plan the garden with its menu open: Open Full Board and Remove Board…. A ring marks the expand button at the right end of the header."
+    },
+    {
+     "id": "bic-3",
+     "anchor": "move-to-done",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>If you move a project card to the Done column while its inside boar",
+     "class": "guide-shot guide-shot--xs",
+     "width": 746,
+     "height": 1122,
+     "src": "/img/guide/bic-3.webp",
+     "alt_en": "The message This Card Has Open Work: &ldquo;Move house&rdquo; has 3 open cards on its board. The buttons are Complete Open Items, Archive Instead and Move to Done Anyway."
+    }
+   ]
+  },
+  "guide/due-dates-and-reminders/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "due-1",
+     "anchor": "change-due-date",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"change-due-date\">Change or remove a due date</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 340,
+     "src": "/img/guide/due-1.webp",
+     "alt_en": "The Due row of the card Plan a birthday party, with the orange date Dec 13, 2026 at 9:00 AM. Below it, the Reminders row: Default (1 day before, At due time)."
+    },
+    {
+     "id": "board",
+     "anchor": "colors",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"colors\">What the due date colors mean</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 960,
+     "src": "/img/guide/board.webp",
+     "alt_en": "Cards on My Board with due dates. Renew passport has a gray date, Dec 26, 2026. Plan a birthday party has an orange date, Dec 13, 2026, because it is due in the next 24 hours."
+    },
+    {
+     "id": "due-2",
+     "anchor": "today-screen",
+     "after": 11,
+     "after_tag": "p",
+     "after_marker_en": "<p class=\"result\"><strong>Result:</strong> The Today screen opens. If ",
+     "class": "guide-shot",
+     "width": 1270,
+     "height": 1684,
+     "src": "/img/guide/due-2.webp",
+     "alt_en": "The Today screen for Saturday, December 12. It says All clear today: Nothing overdue, due today or forgotten. Below, Coming up 2: Plan a birthday party on Sunday, Dec 13, and Build raised beds on Thursday, Dec 17."
+    }
+   ]
+  },
+  "guide/tags-and-filter/index.html": {
+   "old_figure_removed": "/img/app/focus.png (+ focus-dark.png), was after the paragraph To open the Focus menu again of #filter",
+   "figures": [
+    {
+     "id": "tags-1",
+     "anchor": "add-tag",
+     "after": 1,
+     "after_tag": "h3",
+     "after_marker_en": "<h3>From the card</h3>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 790,
+     "src": "/img/guide/tags-1.webp",
+     "alt_en": "The Tags section of the card Plan a birthday party, with the tags family and home. The text gar is typed in the Add tag field. Below the field, the list shows the tag home/garden and the row Create &ldquo;gar&rdquo;."
+    },
+    {
+     "id": "tags-2",
+     "anchor": "filter",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>Use the <strong>Focus</strong> menu to show only the cards with the",
+     "class": "guide-shot guide-shot--phone",
+     "width": 1188,
+     "height": 2446,
+     "src": "/img/guide/tags-2.webp",
+     "alt_en": "My Board with the Focus menu open, 2 selected. The tags errands and home are checked, family is not, and home is open to show its sub-tag garden, also checked. No Tags is not checked. Behind the menu, the label Focus: errands, home and only the matching cards."
+    },
+    {
+     "id": "tags-3",
+     "anchor": "clear-filter",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"clear-filter\">Show all cards again</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 1000,
+     "src": "/img/guide/tags-3.webp",
+     "alt_en": "The top of My Board with the label Focus: errands, home below the header. A ring marks the × at the end of the label. The To Do column and the Doing column show only the matching cards."
+    }
+   ]
+  },
+  "guide/archive-and-restore/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "cards-2",
+     "anchor": "archive-card",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"archive-card\">Archive a card</h2>",
+     "class": "guide-shot guide-shot--xs",
+     "width": 785,
+     "height": 1305,
+     "src": "/img/guide/cards-2.webp",
+     "alt_en": "The card menu of Renew passport, opened with touch and hold. It contains Open, Move to…, Move Up, Move Down, Tags, Archive and Delete."
+    },
+    {
+     "id": "archive-1",
+     "anchor": "see-archived",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"see-archived\">See archived cards</h2>",
+     "class": "guide-shot",
+     "width": 1270,
+     "height": 694,
+     "src": "/img/guide/archive-1.webp",
+     "alt_en": "The Archived list of My Board with two cards, Pay car tax and Buy a bike lock. Each row says Was in &ldquo;Done&rdquo; and the date, and has a Restore button."
+    },
+    {
+     "id": "archive-2",
+     "anchor": "restore-card",
+     "after": 8,
+     "after_tag": "p",
+     "after_marker_en": "<p>When you open an archived card, it says “This card is archived”. Yo",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 500,
+     "src": "/img/guide/archive-2.webp",
+     "alt_en": "The archived card Buy a bike lock. At the top, the message This card is archived, Restore it to keep working on it, with a Restore button."
+    }
+   ]
+  },
+  "guide/sync-and-backup/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "sync-1",
+     "anchor": "sync-status",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>Below the <strong>iCloud Sync</strong> switch, KanKan shows the sta",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 540,
+     "src": "/img/guide/sync-1.webp",
+     "alt_en": "The iCloud Sync section of Settings. The iCloud Sync switch is off. Below it, Reset iCloud Data… and the status iCloud Sync: waiting for iCloud account. Takes effect after you reopen KanKan."
+    },
+    {
+     "id": "sync-2",
+     "anchor": "export-backup",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>A backup is a copy of your data in one file that you save. It conta",
+     "class": "guide-shot",
+     "width": 1270,
+     "height": 1034,
+     "src": "/img/guide/sync-2.webp",
+     "alt_en": "The share sheet on iPhone after Export Backup…. The file is KanKan-Backup-2026-12-12-152500, JSON, 1 KB. Below it, More, Copy and Save to Files."
+    }
+   ]
+  },
+  "guide/free-limit-and-unlimited/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "free-1",
+     "anchor": "what-counts",
+     "after": 2,
+     "after_tag": "p",
+     "after_marker_en": "<p>In Settings, the <strong>Subscription</strong> section says “Free: ",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 435,
+     "src": "/img/guide/free-1.webp",
+     "alt_en": "The Subscription section of Settings: Upgrade to KanKan Unlimited, and the text Free: 10 unarchived cards across all boards."
+    },
+    {
+     "id": "free-2",
+     "anchor": "at-the-limit",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>When you try to add an 11th card, KanKan opens the KanKan Unlimited",
+     "class": "guide-shot",
+     "width": 1270,
+     "height": 1194,
+     "src": "/img/guide/free-2.webp",
+     "alt_en": "The KanKan Unlimited screen at the limit. It says Make room for your next project, explains what counts toward the free limit, and shows Unarchived cards 10."
+    },
+    {
+     "id": "free-3",
+     "anchor": "first-card",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>In KanKan 1.1.1, KanKan opens the KanKan Unlimited screen once, aft",
+     "class": "guide-shot",
+     "width": 1270,
+     "height": 1194,
+     "src": "/img/guide/free-3.webp",
+     "alt_en": "The KanKan Unlimited screen after the first card, with Not now at the top right. It says Your first card is on the board and shows Unarchived cards 1."
+    }
+   ]
+  },
+  "guide/siri-and-shortcuts/index.html": {
+   "old_figure_removed": null,
+   "figures": []
+  },
+  "guide/mac/index.html": {
+   "old_figure_removed": null,
+   "figures": []
+  },
+  "guide/settings/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "settings-1",
+     "anchor": "open-settings",
+     "after": 2,
+     "after_tag": "p",
+     "after_marker_en": "<p class=\"result\"><strong>Result:</strong> Settings opens. To close it",
+     "class": "guide-shot guide-shot--phone",
+     "width": 952,
+     "height": 1922,
+     "src": "/img/guide/settings-1.webp",
+     "alt_en": "The top of Settings on iPhone, with Done at the top right. The sections are Subscription, Default Reminders with 1 day before and At due time, and Notifications with Daily Task Summary on, Send at 7:00 AM and Allow Notifications."
+    },
+    {
+     "id": "settings-2",
+     "anchor": "all-settings",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"all-settings\">All settings</h2>",
+     "class": "guide-shot guide-shot--phone",
+     "width": 990,
+     "height": 1590,
+     "src": "/img/guide/settings-2.webp",
+     "alt_en": "The lower part of Settings on iPhone: Tags, iCloud Sync with Reset iCloud Data…, Backup with Export Backup…, and Support with Report a Problem…, Rate KanKan and Show Welcome Tour."
+    },
+    {
+     "id": "settings-3",
+     "anchor": "report-problem",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"report-problem\">Report a problem from the app</h2>",
+     "class": "guide-shot",
+     "width": 952,
+     "height": 723,
+     "src": "/img/guide/settings-3.webp",
+     "alt_en": "The top of the Report a Problem screen. It says that the report holds app and device details and never your card text, notes, checklists or tag names. Below, the start of the report."
+    }
+   ]
+  },
+  "guide/fix-a-problem/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "fix-1",
+     "anchor": "no-reminders",
+     "after": 2,
+     "after_tag": "blockquote",
+     "after_marker_en": "<blockquote class=\"ui-msg\"><p>Notifications are off — due dates still ",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 1175,
+     "src": "/img/guide/fix-1.webp",
+     "alt_en": "The Notifications section of Settings after notifications were not allowed. Permission says Off, and the Turn On in Settings button is below it."
+    },
+    {
+     "id": "bic-3",
+     "anchor": "open-work",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p>If the card has an inside board (a board inside a card) with open c",
+     "class": "guide-shot guide-shot--xs",
+     "width": 746,
+     "height": 1122,
+     "src": "/img/guide/bic-3.webp",
+     "alt_en": "The message This Card Has Open Work: &ldquo;Move house&rdquo; has 3 open cards on its board. The buttons are Complete Open Items, Archive Instead and Move to Done Anyway."
+    },
+    {
+     "id": "alert-done-column",
+     "anchor": "cant-do-that",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"cant-do-that\">If you see “Can't Do That”</h2>",
+     "class": "guide-shot guide-shot--s",
+     "width": 990,
+     "height": 615,
+     "src": "/img/guide/alert-done-column.webp",
+     "alt_en": "The message Can't Do That: This is the Done column. Make another column the Done column first, then delete this one. The only button is OK."
+    },
+    {
+     "id": "tags-3",
+     "anchor": "missing-cards",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"missing-cards\">If cards are missing from the board</h2>",
+     "class": "guide-shot",
+     "width": 1320,
+     "height": 1000,
+     "src": "/img/guide/tags-3.webp",
+     "alt_en": "The top of My Board with the label Focus: errands, home below the header. A ring marks the × at the end of the label. The To Do column and the Doing column show only the matching cards."
+    }
+   ]
+  },
+  "guide/ai-agent-access-mac/index.html": {
+   "old_figure_removed": null,
+   "figures": [
+    {
+     "id": "ai-1",
+     "anchor": "create-token",
+     "after": 1,
+     "after_tag": "p",
+     "after_marker_en": "<p class=\"before\"><strong>Before you start:</strong> Create a separate",
+     "class": "guide-shot",
+     "width": 880,
+     "height": 674,
+     "src": "/img/guide/ai-1.webp",
+     "alt_en": "Part of the Agent Access section of Settings on Mac, before any token exists: Endpoint http://127.0.0.1:4741/mcp, How to connect, Name My assistant, Scope Read-only, the Create Access Token… button, Evidence log 0 / 350 and the Export &amp; Clear Agent Audit Log… button."
+    },
+    {
+     "id": "ai-2",
+     "anchor": "check-activity",
+     "after": 0,
+     "after_tag": "h2",
+     "after_marker_en": "<h2 id=\"check-activity\">See what an assistant did</h2>",
+     "class": "guide-shot",
+     "width": 1250,
+     "height": 920,
+     "src": "/img/guide/ai-2.webp",
+     "alt_en": "The Activity section of a card after an AI assistant worked on it. Each of the three lines starts with the assistant name Claude Code, for example Claude Code — Tag added: errands and Claude Code — Ticked: Take a new photo."
+    }
+   ]
+  }
+ }
+}

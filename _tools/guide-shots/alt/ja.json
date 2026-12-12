@@ -1,0 +1,72 @@
+{
+ "guide/index.html": [
+  "列が並んだMy Board。「To Do」列には、Move house、Renew passport、Book dentistがあります。「Doing」列には、Plan the gardenとPlan a birthday partyの2枚のカードだけがあります。「Done」列は右端から始まります。"
+ ],
+ "guide/get-started/index.html": [
+  "ウェルカムツアーの最初のページ、Keep To Do apart from Doing。ボードの小さな絵があります。右上にSkip、下にNextがあります。",
+  "空のMy Board。「To Do」列と「Doing」列にNo cardsと表示されています。中央に、Welcome to KanKanとAdd Your First Cardボタンがあります。",
+  "My Board。「Doing」列には、Plan the gardenとPlan a birthday partyの2枚のカードだけがあります。「To Do」列には、Move house、Renew passport、Book dentistがあります。"
+ ],
+ "guide/boards-and-columns/index.html": [
+  "My Boardの上部。左に、太陽の記号の付いたTodayボタンとタイトルがあります。右に、Focusボタン、+ボタン、Moreボタンがあります。これらのボタンは輪で囲んであります。その下に、「To Do」列と「Doing」列と、そのカードがあります。",
+  "My BoardのMoreメニューの項目：Today、Add Column、Archived、Rename Board、Settings。",
+  "「Doing」列の列メニューが開いています。Rename、Move Left、Move Right、Make Done Column、Delete Columnがあります。",
+  "メッセージCan't Do That：This is the Done column. Make another column the Done column first, then delete this one.ボタンはOKだけです。"
+ ],
+ "guide/cards/index.html": [
+  "2つの列の下部。「To Do」列には、Add Cardの行があります。「Doing」列には、Card title欄があり、タイトルCall the plumberが入力されています。",
+  "長押しで開いた、Renew passportのカードメニュー。Open、Move to…、Move Up、Move Down、Tags、Archive、Deleteがあります。",
+  "My Board上のカード。Move houseには、ボードの記号、0 / 3、タグhomeが表示されています。Renew passportには、灰色の期限が表示されています。Plan the gardenには、ボードの記号、2 / 4、2つのタグが表示されています。Plan a birthday partyには、オレンジの期限、チェックリストの数3 / 5、タグfamilyとhomeが表示されています。"
+ ],
+ "guide/inside-a-card/index.html": [
+  "カードPlan a birthday partyのチェックリスト、3 / 5。未完了の項目Buy decorationsとBuy candlesが上にあります。その下で、輪が3 doneの行を囲んでいます。その下に、チェック済みの項目Send invitations、Book the venue、Order the cakeがあります。",
+  "Plan a birthday partyのActivityセクション。What did you do?欄の下に、日付と時刻の付いた最新の3行があります：Venue confirmed for Saturday, 3 pm、Asked Sam for the final guest list、Ticked: Order the cake。その下に、Show all (5)があります。",
+  "長押しで開いた、ログの行Venue confirmed for Saturday, 3 pmのメニュー。EditとDeleteがあります。"
+ ],
+ "guide/board-inside-a-card/index.html": [
+  "プロジェクトカードPlan the garden。Statusの行にはDoingと表示され、その下にSet by its boardと表示されています。その下に、2 / 4のBoardヘッダーと、中のボードがあります：「To Do」列にPlant tomatoes、「Doing」列にBuild raised beds。",
+  "カードPlan the gardenのBoardヘッダーと、開いたメニュー：Open Full BoardとRemove Board…。ヘッダーの右端にある展開ボタンは輪で囲んであります。",
+  "メッセージThis Card Has Open Work：&ldquo;Move house&rdquo; has 3 open cards on its board.ボタンは、Complete Open Items、Archive Instead、Move to Done Anywayです。"
+ ],
+ "guide/due-dates-and-reminders/index.html": [
+  "カードPlan a birthday partyのDueの行。オレンジの日付Dec 13, 2026 at 9:00 AMが表示されています。その下に、Remindersの行：Default (1 day before, At due time)。",
+  "期限の付いたMy Board上のカード。Renew passportには、灰色の日付Dec 26, 2026があります。Plan a birthday partyには、オレンジの日付Dec 13, 2026があります。期限が24時間以内だからです。",
+  "12月12日土曜日のToday画面。All clear today：Nothing overdue, due today or forgotten.と表示されています。その下に、Coming up 2：Sunday, Dec 13のPlan a birthday partyと、Thursday, Dec 17のBuild raised beds。"
+ ],
+ "guide/tags-and-filter/index.html": [
+  "カードPlan a birthday partyのTagsセクション。タグfamilyとhomeがあります。Add tag欄に、テキストgarが入力されています。欄の下のリストには、タグhome/gardenと、Create &ldquo;gar&rdquo;の行があります。",
+  "Focusメニューが開いたMy Board。2 selectedと表示されています。タグerrandsとhomeにチェックがあり、familyにはありません。homeは開いていて、サブタグgardenが見え、これにもチェックがあります。No Tagsにはチェックがありません。メニューの後ろに、ラベルFocus: errands, homeと、一致するカードだけが見えます。",
+  "My Boardの上部。ヘッダーの下に、ラベルFocus: errands, homeがあります。ラベルの端にある×は輪で囲んであります。「To Do」列と「Doing」列には、一致するカードだけが表示されています。"
+ ],
+ "guide/archive-and-restore/index.html": [
+  "長押しで開いた、Renew passportのカードメニュー。Open、Move to…、Move Up、Move Down、Tags、Archive、Deleteがあります。",
+  "My BoardのArchivedリスト。2枚のカード、Pay car taxとBuy a bike lockがあります。各行にWas in &ldquo;Done&rdquo;と日付が表示され、Restoreボタンがあります。",
+  "アーカイブしたカードBuy a bike lock。上部に、メッセージThis card is archived, Restore it to keep working on itと、Restoreボタンがあります。"
+ ],
+ "guide/sync-and-backup/index.html": [
+  "SettingsのiCloud Syncセクション。iCloud Syncのスイッチはオフです。その下に、Reset iCloud Data…と、ステータスiCloud Sync: waiting for iCloud account. Takes effect after you reopen KanKan.があります。",
+  "Export Backup…のあとのiPhoneの共有シート。ファイルはKanKan-Backup-2026-12-12-152500、JSON、1 KBです。その下に、More、Copy、Save to Filesがあります。"
+ ],
+ "guide/free-limit-and-unlimited/index.html": [
+  "SettingsのSubscriptionセクション：Upgrade to KanKan Unlimitedと、テキストFree: 10 unarchived cards across all boards.。",
+  "上限に達したときのKanKan Unlimited画面。Make room for your next projectと表示され、無料の上限に含まれるものが説明され、Unarchived cards 10が表示されています。",
+  "最初のカードのあとのKanKan Unlimited画面。右上にNot nowがあります。Your first card is on the boardと表示され、Unarchived cards 1が表示されています。"
+ ],
+ "guide/siri-and-shortcuts/index.html": [],
+ "guide/mac/index.html": [],
+ "guide/settings/index.html": [
+  "iPhoneのSettingsの上部。右上にDoneがあります。セクションは、Subscription、1 day beforeとAt due timeのあるDefault Reminders、Daily Task Summaryがオン、Send at 7:00 AM、Allow NotificationsのあるNotificationsです。",
+  "iPhoneのSettingsの下部：Tags、Reset iCloud Data…のあるiCloud Sync、Export Backup…のあるBackup、Report a Problem…、Rate KanKan、Show Welcome TourのあるSupport。",
+  "Report a Problem画面の上部。レポートにはアプリとデバイスの情報が含まれ、カードのテキスト、メモ、チェックリスト、タグ名は決して含まれない、と書かれています。その下に、レポートの冒頭があります。"
+ ],
+ "guide/fix-a-problem/index.html": [
+  "通知が許可されなかったあとのSettingsのNotificationsセクション。PermissionはOffで、その下にTurn On in Settingsボタンがあります。",
+  "メッセージThis Card Has Open Work：&ldquo;Move house&rdquo; has 3 open cards on its board.ボタンは、Complete Open Items、Archive Instead、Move to Done Anywayです。",
+  "メッセージCan't Do That：This is the Done column. Make another column the Done column first, then delete this one.ボタンはOKだけです。",
+  "My Boardの上部。ヘッダーの下に、ラベルFocus: errands, homeがあります。ラベルの端にある×は輪で囲んであります。「To Do」列と「Doing」列には、一致するカードだけが表示されています。"
+ ],
+ "guide/ai-agent-access-mac/index.html": [
+  "Mac版SettingsのAgent Accessセクションの一部。トークンはまだありません：Endpoint http://127.0.0.1:4741/mcp、How to connect、Name My assistant、Scope Read-only、Create Access Token…ボタン、Evidence log 0 / 350、Export &amp; Clear Agent Audit Log…ボタン。",
+  "AIアシスタントが作業したあとの、カードのActivityセクション。3行はどれも、アシスタント名Claude Codeで始まります。たとえば、Claude Code — Tag added: errandsとClaude Code — Ticked: Take a new photo。"
+ ]
+}

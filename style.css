@@ -400,3 +400,17 @@ kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;padd
 /* Header: the Guide link adds one item, so a smaller gap keeps one line at 390px. */
 @media (max-width:30rem) and (min-width:23.0625rem){header nav{gap:.8rem}}
 @media (max-width:21rem){header nav{gap:.4rem;font-size:.74rem}header nav a:first-child::before{width:1.35rem;height:1.35rem}}
+
+/* Guide screenshots (img/guide/*.webp, built by _tools/guide-shots/make.py).
+   Light captures on both themes: rounded corners + hairline ring, no frame.
+   Width: a full-width crop (1320 px = a 440 pt iPhone screen) shows at about phone size.
+   --s and --xs: crops of about 2/3 and 1/2 of the screen width, same text size.
+   --phone: a full-screen capture, a little smaller so the whole screen fits a laptop window. */
+.guide-shot{margin:1.25rem 0 1.6rem;max-width:24rem}
+.guide-shot--s{max-width:16rem}
+.guide-shot--xs{max-width:12rem}
+.guide-shot--phone{max-width:22rem}
+.guide-shot img{width:100%;height:auto;border-radius:.9rem;background:#f2f2f7;box-shadow:0 0 0 1px rgba(21,32,31,.14),0 10px 24px -16px rgba(11,42,40,.35)}
+.guide-shot--phone img{border-radius:1.6rem}
+.guide-shot figcaption{margin-top:.55rem;font-size:.86rem;line-height:1.45;color:var(--muted)}
+@media (prefers-color-scheme:dark){.guide-shot img{box-shadow:0 0 0 1px rgba(236,241,239,.22),0 10px 24px -16px rgba(0,0,0,.6)}}

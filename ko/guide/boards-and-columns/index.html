@@ -124,11 +124,13 @@
 <p>KanKan에는 메인 보드가 하나 있습니다. 이름을 바꾸기 전까지 이 보드의 이름은 My Board입니다.</p>
 <p>카드 안에도 전용 보드인 안쪽 보드가 있을 수 있습니다. 안쪽 보드의 이름은 그 카드의 이름과 같습니다. <a href="/ko/guide/board-inside-a-card/">카드 안의 보드</a>를 참고하세요.</p>
 <p>보드에는 <strong>Focus</strong> 버튼, <strong>+</strong> 버튼, <strong>More</strong> 메뉴가 있습니다. 메인 보드에는 해 기호가 있는 <strong>Today</strong> 버튼도 있습니다.</p>
+<figure class="guide-shot"><img src="/img/guide/boards-1.webp" width="1320" height="960" loading="lazy" decoding="async" alt="My Board의 맨 위. 왼쪽에 해 기호가 있는 Today 버튼과 제목이 있습니다. 오른쪽에 Focus 버튼, + 버튼, More 버튼이 있습니다. 이 버튼들에 링이 표시되어 있습니다. 그 아래에 ‘To Do’ 열과 ‘Doing’ 열, 그리고 카드가 보입니다."></figure>
 <h3 class="platform">iPhone에서</h3>
 <p>열 두 개와 다음 열의 일부가 보입니다. 다른 열을 보려면 옆으로 스크롤하세요.</p>
 <h3 class="platform">Mac에서</h3>
 <p>모든 열의 너비가 같고, 열들이 함께 윈도우를 채웁니다. 윈도우가 충분히 넓지 않으면 옆으로 스크롤하세요.</p>
 <h2 id="rename-board">메인 보드 이름 바꾸기</h2>
+<figure class="guide-shot guide-shot--xs"><img src="/img/guide/boards-2.webp" width="730" height="732" loading="lazy" decoding="async" alt="My Board의 More 메뉴 항목: Today, Add Column, Archived, Rename Board, Settings."></figure>
 <ol class="steps"><li>메인 보드를 여세요.</li><li><strong>More</strong> 메뉴를 여세요.</li><li><strong>Rename Board</strong>를 선택하세요.</li><li>새 이름을 입력하세요.</li><li><strong>Rename</strong>을 선택하세요.</li></ol>
 <p class="result"><strong>결과:</strong> 보드 맨 위에 새 이름이 표시됩니다.</p>
 <p class="note"><strong>참고:</strong> 안쪽 보드의 이름을 바꾸려면 그 카드의 이름을 바꾸세요.</p>
@@ -140,6 +142,7 @@
 <p class="result"><strong>결과:</strong> 새 열이 보드의 오른쪽 끝, ‘Done’ 열 다음에 있습니다. 옮기려면 <a href="#move-column">열 옮기기</a>를 참고하세요.</p>
 <h2 id="column-menu">열 메뉴 열기</h2>
 <p>열마다 열 동작이 담긴 메뉴가 있습니다.</p>
+<figure class="guide-shot"><img src="/img/guide/boards-3.webp" width="1320" height="1060" loading="lazy" decoding="async" alt="‘Doing’ 열의 열 메뉴가 열려 있습니다. Rename, Move Left, Move Right, Make Done Column, Delete Column이 있습니다."></figure>
 <ol class="steps"><li>열 머리글의 <strong>⋯</strong> 버튼을 선택하세요.</li></ol>
 <h3 class="platform">iPhone에서</h3>
 <p>열 머리글을 길게 터치해도 됩니다.</p>
@@ -160,6 +163,7 @@
 <p class="note"><strong>참고:</strong> 안쪽 보드에서 이 동작을 하면 프로젝트 카드(안쪽 보드가 들어 있는 카드)의 상태가 바뀔 수 있습니다.</p>
 <h2 id="delete-column">열 삭제하기</h2>
 <p class="before"><strong>시작하기 전에:</strong> 보드에는 열이 두 개 이상 있어야 합니다. ‘Done’ 열은 삭제할 수 없습니다.</p>
+<figure class="guide-shot guide-shot--s"><img src="/img/guide/alert-done-column.webp" width="990" height="615" loading="lazy" decoding="async" alt="Can't Do That 메시지: This is the Done column. Make another column the Done column first, then delete this one. 버튼은 OK 하나뿐입니다."></figure>
 <ol class="steps"><li><a href="/ko/guide/boards-and-columns/#column-menu">열 메뉴</a>를 여세요.</li><li><strong>Delete Column</strong>을 선택하세요.</li><li>메시지의 버튼 중 하나를 선택하세요. 각 버튼이 하는 일은 아래 표에 있습니다.</li></ol>
 <div class="guide-table"><table><thead><tr><th scope="col">상황</th><th scope="col">결과</th></tr></thead><tbody><tr><td>이 열이 ‘Done’ 열입니다.</td><td>KanKan에 ‘Can't Do That’과 ‘This is the Done column. Make another column the Done column first, then delete this one.’이 표시됩니다.</td></tr><tr><td>보드에 열이 두 개뿐입니다.</td><td>KanKan에 ‘Can't Do That’과 ‘A board needs at least two columns: the Done column and one other.’가 표시됩니다.</td></tr><tr><td>열이 비어 있습니다.</td><td><strong>Delete Column</strong>을 선택해 확인하세요. KanKan이 열을 삭제합니다.</td></tr><tr><td>열에 카드가 있고, <strong>Move Cards to</strong>와 열 이름을 선택합니다.</td><td>카드가 그 열로 옮겨집니다. 각 카드의 활동 기록에 ‘Moved:’ 줄이 추가됩니다. KanKan이 열을 삭제합니다.</td></tr><tr><td>열에 카드가 있고, 카드 개수가 붙은 <strong>Delete</strong>를 선택합니다. 예: <strong>Delete 3 Cards</strong>.</td><td>KanKan이 열과 그 카드를 영구적으로 삭제합니다.</td></tr><tr><td>열의 카드 중 하나에 카드가 있는 안쪽 보드가 있습니다.</td><td><strong>Delete</strong>를 선택하면 KanKan이 ‘Delete Nested Work?’라고 묻습니다. <strong>Delete All</strong> 또는 <strong>Cancel</strong>을 선택하세요.</td></tr></tbody></table></div>
 <p class="note caution"><strong>주의:</strong> 카드를 남기려면 <strong>Move Cards to</strong>를 선택하세요. 열을 카드와 함께 삭제하면 KanKan이 카드와 그 안의 모든 것을 영구적으로 삭제합니다.</p>

@@ -1,0 +1,72 @@
+{
+ "guide/index.html": [
+  "열이 보이는 My Board. ‘To Do’ 열에는 Move house, Renew passport, Book dentist가 있습니다. ‘Doing’ 열에는 Plan the garden과 Plan a birthday party, 카드 두 장만 있습니다. ‘Done’ 열은 오른쪽 가장자리에서 시작합니다."
+ ],
+ "guide/get-started/index.html": [
+  "환영 투어의 첫 페이지, Keep To Do apart from Doing. 보드의 작은 그림이 있습니다. 오른쪽 위에 Skip, 아래에 Next가 있습니다.",
+  "비어 있는 My Board. ‘To Do’ 열과 ‘Doing’ 열에 No cards가 표시됩니다. 가운데에 Welcome to KanKan과 Add Your First Card 버튼이 있습니다.",
+  "My Board. ‘Doing’ 열에는 Plan the garden과 Plan a birthday party, 카드 두 장만 있습니다. ‘To Do’ 열에는 Move house, Renew passport, Book dentist가 있습니다."
+ ],
+ "guide/boards-and-columns/index.html": [
+  "My Board의 맨 위. 왼쪽에 해 기호가 있는 Today 버튼과 제목이 있습니다. 오른쪽에 Focus 버튼, + 버튼, More 버튼이 있습니다. 이 버튼들에 링이 표시되어 있습니다. 그 아래에 ‘To Do’ 열과 ‘Doing’ 열, 그리고 카드가 보입니다.",
+  "My Board의 More 메뉴 항목: Today, Add Column, Archived, Rename Board, Settings.",
+  "‘Doing’ 열의 열 메뉴가 열려 있습니다. Rename, Move Left, Move Right, Make Done Column, Delete Column이 있습니다.",
+  "Can't Do That 메시지: This is the Done column. Make another column the Done column first, then delete this one. 버튼은 OK 하나뿐입니다."
+ ],
+ "guide/cards/index.html": [
+  "열 두 개의 아래쪽. ‘To Do’ 열에는 Add Card 줄이 있습니다. ‘Doing’ 열에는 Card title 필드에 제목 Call the plumber가 입력되어 있습니다.",
+  "길게 터치해서 연 Renew passport의 카드 메뉴. Open, Move to…, Move Up, Move Down, Tags, Archive, Delete가 있습니다.",
+  "My Board의 카드들. Move house에는 보드 기호, 0 / 3, home 태그가 표시됩니다. Renew passport에는 회색 마감일이 표시됩니다. Plan the garden에는 보드 기호, 2 / 4, 태그 두 개가 표시됩니다. Plan a birthday party에는 주황색 마감일, 체크리스트 개수 3 / 5, family와 home 태그가 표시됩니다."
+ ],
+ "guide/inside-a-card/index.html": [
+  "카드 Plan a birthday party의 체크리스트, 3 / 5. 끝나지 않은 항목 Buy decorations와 Buy candles가 맨 위에 있습니다. 그 아래에 링이 표시된 3 done 줄이 있고, 그다음에 체크한 항목 Send invitations, Book the venue, Order the cake가 있습니다.",
+  "Plan a birthday party의 Activity 섹션. What did you do? 필드 아래에 날짜와 시간이 있는 최신 줄 세 개가 있습니다: Venue confirmed for Saturday, 3 pm, Asked Sam for the final guest list, Ticked: Order the cake. 그 아래에 Show all (5)가 있습니다.",
+  "길게 터치해서 연 활동 기록 줄 Venue confirmed for Saturday, 3 pm의 메뉴. Edit와 Delete가 있습니다."
+ ],
+ "guide/board-inside-a-card/index.html": [
+  "프로젝트 카드 Plan the garden. Status 줄에 Doing이 표시되고, 그 아래에 Set by its board가 표시됩니다. 그 아래에 2 / 4가 있는 Board 머리글과 안쪽 보드가 있습니다. ‘To Do’ 열에는 Plant tomatoes가, ‘Doing’ 열에는 Build raised beds가 있습니다.",
+  "메뉴가 열려 있는 카드 Plan the garden의 Board 머리글: Open Full Board와 Remove Board…. 머리글 오른쪽 끝의 확대 버튼에 링이 표시되어 있습니다.",
+  "This Card Has Open Work 메시지: &ldquo;Move house&rdquo; has 3 open cards on its board. 버튼은 Complete Open Items, Archive Instead, Move to Done Anyway입니다."
+ ],
+ "guide/due-dates-and-reminders/index.html": [
+  "카드 Plan a birthday party의 Due 줄. 주황색 날짜 Dec 13, 2026 at 9:00 AM이 있습니다. 그 아래 Reminders 줄: Default (1 day before, At due time).",
+  "마감일이 있는 My Board의 카드들. Renew passport에는 회색 날짜 Dec 26, 2026이 있습니다. Plan a birthday party에는 주황색 날짜 Dec 13, 2026이 있습니다. 다음 24시간 안에 마감이기 때문입니다.",
+  "12월 12일 토요일의 Today 화면. All clear today: Nothing overdue, due today or forgotten이라고 표시됩니다. 그 아래 Coming up 2: Sunday, Dec 13의 Plan a birthday party와 Thursday, Dec 17의 Build raised beds."
+ ],
+ "guide/tags-and-filter/index.html": [
+  "카드 Plan a birthday party의 Tags 섹션. family와 home 태그가 있습니다. Add tag 필드에 gar가 입력되어 있습니다. 필드 아래 목록에 home/garden 태그와 Create &ldquo;gar&rdquo; 줄이 있습니다.",
+  "Focus 메뉴가 열려 있는 My Board, 2 selected. errands와 home 태그는 체크되어 있고, family는 체크되어 있지 않습니다. home은 펼쳐져서 하위 태그 garden이 보이고, garden도 체크되어 있습니다. No Tags는 체크되어 있지 않습니다. 메뉴 뒤에 Focus: errands, home 라벨이 있고 조건에 맞는 카드만 보입니다.",
+  "My Board의 맨 위. 머리글 아래에 Focus: errands, home 라벨이 있습니다. 라벨 끝의 × 에 링이 표시되어 있습니다. ‘To Do’ 열과 ‘Doing’ 열에는 조건에 맞는 카드만 보입니다."
+ ],
+ "guide/archive-and-restore/index.html": [
+  "길게 터치해서 연 Renew passport의 카드 메뉴. Open, Move to…, Move Up, Move Down, Tags, Archive, Delete가 있습니다.",
+  "My Board의 Archived 목록. 카드 두 장, Pay car tax와 Buy a bike lock이 있습니다. 각 줄에 Was in &ldquo;Done&rdquo;와 날짜가 있고, Restore 버튼이 있습니다.",
+  "보관한 카드 Buy a bike lock. 맨 위에 This card is archived, Restore it to keep working on it 메시지와 Restore 버튼이 있습니다."
+ ],
+ "guide/sync-and-backup/index.html": [
+  "Settings의 iCloud Sync 섹션. iCloud Sync 스위치가 꺼져 있습니다. 그 아래에 Reset iCloud Data…와 상태 iCloud Sync: waiting for iCloud account. Takes effect after you reopen KanKan.이 있습니다.",
+  "Export Backup… 후 iPhone의 공유 시트. 파일은 KanKan-Backup-2026-12-12-152500, JSON, 1 KB입니다. 그 아래에 More, Copy, Save to Files가 있습니다."
+ ],
+ "guide/free-limit-and-unlimited/index.html": [
+  "Settings의 Subscription 섹션: Upgrade to KanKan Unlimited, 그리고 Free: 10 unarchived cards across all boards 문구.",
+  "한도에 도달했을 때의 KanKan Unlimited 화면. Make room for your next project라고 표시되고, 무료 한도에 포함되는 항목을 설명하며, Unarchived cards 10을 보여 줍니다.",
+  "첫 카드를 추가한 뒤의 KanKan Unlimited 화면. 오른쪽 위에 Not now가 있습니다. Your first card is on the board라고 표시되고 Unarchived cards 1을 보여 줍니다."
+ ],
+ "guide/siri-and-shortcuts/index.html": [],
+ "guide/mac/index.html": [],
+ "guide/settings/index.html": [
+  "iPhone의 Settings 맨 위. 오른쪽 위에 Done이 있습니다. 섹션은 Subscription, 1 day before와 At due time이 있는 Default Reminders, 그리고 Daily Task Summary 켜짐, Send at 7:00 AM, Allow Notifications가 있는 Notifications입니다.",
+  "iPhone의 Settings 아래쪽: Tags, Reset iCloud Data…가 있는 iCloud Sync, Export Backup…이 있는 Backup, 그리고 Report a Problem…, Rate KanKan, Show Welcome Tour가 있는 Support.",
+  "Report a Problem 화면의 맨 위. 보고서에는 앱과 기기 정보가 들어 있고 카드 텍스트, 메모, 체크리스트, 태그 이름은 절대 들어 있지 않다고 표시됩니다. 그 아래에 보고서의 시작 부분이 있습니다."
+ ],
+ "guide/fix-a-problem/index.html": [
+  "알림이 허용되지 않은 뒤의 Settings의 Notifications 섹션. Permission이 Off이고, 그 아래에 Turn On in Settings 버튼이 있습니다.",
+  "This Card Has Open Work 메시지: &ldquo;Move house&rdquo; has 3 open cards on its board. 버튼은 Complete Open Items, Archive Instead, Move to Done Anyway입니다.",
+  "Can't Do That 메시지: This is the Done column. Make another column the Done column first, then delete this one. 버튼은 OK 하나뿐입니다.",
+  "My Board의 맨 위. 머리글 아래에 Focus: errands, home 라벨이 있습니다. 라벨 끝의 × 에 링이 표시되어 있습니다. ‘To Do’ 열과 ‘Doing’ 열에는 조건에 맞는 카드만 보입니다."
+ ],
+ "guide/ai-agent-access-mac/index.html": [
+  "Mac의 Settings에 있는 Agent Access 섹션의 일부, 토큰이 아직 없는 상태: Endpoint http://127.0.0.1:4741/mcp, How to connect, Name My assistant, Scope Read-only, Create Access Token… 버튼, Evidence log 0 / 350, Export &amp; Clear Agent Audit Log… 버튼.",
+  "AI 어시스턴트가 작업한 뒤, 카드의 Activity 섹션. 세 줄 모두 어시스턴트 이름 Claude Code로 시작합니다. 예: Claude Code — Tag added: errands, Claude Code — Ticked: Take a new photo."
+ ]
+}

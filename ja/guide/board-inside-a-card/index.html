@@ -120,8 +120,8 @@
 <p class="lead">大きなプロジェクトには、専用のボード（中のボード）を持たせることができます。中のボードがあるカードを、プロジェクトカードと呼びます。中のボードのカードは、あなたが移動します。プロジェクトカードは、KanKanが移動します。</p>
 <p class="meta qa-updated">KanKan 1.1.1対応。最終更新：<time datetime="2026-12-10">2026年12月10日</time></p>
 <nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#status">KanKanがプロジェクトカードのステータスを決めるしくみ</a></li><li><a href="#add-board">カードにボードを追加する</a></li><li><a href="#use-board">中のボードでカードを追加・移動する</a></li><li><a href="#open-full-board">ボード全体を開く</a></li><li><a href="#go-back">上のボードに戻る</a></li><li><a href="#promote">チェックリストの項目をカードにする</a></li><li><a href="#move-to-done">未完了の作業があるプロジェクトカードを「Done」列に移動する</a></li><li><a href="#reopen">完了したプロジェクトカードを再開する</a></li><li><a href="#rename-board">中のボードの名前を変更する</a></li><li><a href="#remove-board">カードからボードを外す</a></li><li><a href="#related">関連情報</a></li></ul></nav>
-<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/sub-board-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/sub-board.png" width="1320" height="2868" loading="lazy" decoding="async" alt="カード「Plan the garden」。ステータスは「Doing」で、カードのボードによって決まっています。その下に、カード専用のボード（4件中2件完了）があります：「To Do」列に「Plant tomatoes」、「Doing」列に「Build raised beds」（期限Nov 21, 2026、チェックリスト4件中2件）、右端から「Done」列が始まっています。ボードの下には「Add Due Date」と、タグ「home」と「home/garden」があります。"></picture></figure>
 <h2 id="status">KanKanがプロジェクトカードのステータスを決めるしくみ</h2>
+<figure class="guide-shot"><img src="/img/guide/bic-1.webp" width="1320" height="1020" loading="lazy" decoding="async" alt="プロジェクトカードPlan the garden。Statusの行にはDoingと表示され、その下にSet by its boardと表示されています。その下に、2 / 4のBoardヘッダーと、中のボードがあります：「To Do」列にPlant tomatoes、「Doing」列にBuild raised beds。"></figure>
 <p>プロジェクトカードには、中のボードの進み具合が表示されます。たとえば「2 / 4」です。</p>
 <p>例：カード「家を塗装する」が「My Board」の「To Do」列にあります。このカードに中のボードを追加し、カード「ペンキを買う」と「キッチンを塗装する」を入れます。これで「家を塗装する」はプロジェクトカードになります。</p>
 <p>KanKanは次のルールに従います。</p>
@@ -136,6 +136,7 @@
 <p>カードの中で、中のボードのカードを追加、ドラッグ、開くことができます。カードメニューもそこで使えます。メインボードと同じ手順で操作してください。<a href="/ja/guide/cards/">カード</a>をご覧ください。</p>
 <p class="note"><strong>注：</strong>中のボードのカードも、1枚ずつ無料の上限の数に含まれます。</p>
 <h2 id="open-full-board">ボード全体を開く</h2>
+<figure class="guide-shot"><img src="/img/guide/bic-2.webp" width="1320" height="440" loading="lazy" decoding="async" alt="カードPlan the gardenのBoardヘッダーと、開いたメニュー：Open Full BoardとRemove Board…。ヘッダーの右端にある展開ボタンは輪で囲んであります。"></figure>
 <ol class="steps"><li>カードを開きます。</li><li><strong>Board</strong>のヘッダーで、拡大ボタン（<strong>Open Full Board</strong>）を選択します。</li></ol>
 <p class="result"><strong>結果：</strong>中のボードが画面いっぱいに表示されます。そのタイトルはカードのタイトルです。</p>
 <p><strong>Board</strong>のヘッダーには<strong>⋯</strong>ボタンもあります。これを選択すると<strong>Board Actions</strong>メニューが開き、そこにも<strong>Open Full Board</strong>があります。</p>
@@ -150,6 +151,7 @@
 <p class="note"><strong>注：</strong>新しいカードは無料の上限の数に含まれます。</p>
 <h2 id="move-to-done">未完了の作業があるプロジェクトカードを「Done」列に移動する</h2>
 <p>中のボードに未完了のカードがあるのにプロジェクトカードを「Done」列に移動すると、KanKanは先に確認します。メッセージは「This Card Has Open Work」です。たとえば次のように表示されます。</p>
+<figure class="guide-shot guide-shot--xs"><img src="/img/guide/bic-3.webp" width="746" height="1122" loading="lazy" decoding="async" alt="メッセージThis Card Has Open Work：&ldquo;Move house&rdquo; has 3 open cards on its board.ボタンは、Complete Open Items、Archive Instead、Move to Done Anywayです。"></figure>
 <blockquote class="ui-msg"><p>“Plan the garden” has 2 open cards on its board. Complete them, archive the card instead, or move it to Done as-is.</p></blockquote>
 <p>次のいずれかを選択します。</p>
 <ul><li><strong>Complete Open Items</strong>：中のボードの未完了のカードを、すべての階層ですべて完了にします。</li><li><strong>Archive Instead</strong>：プロジェクトカードをアーカイブします。</li><li><strong>Move to Done Anyway</strong>：カードを「Done」列に移動します。中のボードのカードは未完了のまま残ります。「Status」の行には「Marked done manually — its board still has open work.」と表示されます。</li><li><strong>Cancel</strong>：何も変更しません。</li></ul>
