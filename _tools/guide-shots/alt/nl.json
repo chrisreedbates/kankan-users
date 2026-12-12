@@ -1,0 +1,72 @@
+{
+ "guide/index.html": [
+  "My Board met de kolommen. In de kolom &lsquo;To Do&rsquo; staan Move house, Renew passport en Book dentist. In de kolom &lsquo;Doing&rsquo; staan maar twee kaarten: Plan the garden en Plan a birthday party. De kolom &lsquo;Done&rsquo; begint aan de rechterrand."
+ ],
+ "guide/get-started/index.html": [
+  "De eerste pagina van de welkomstrondleiding, Keep To Do apart from Doing, met een klein plaatje van een bord. Skip staat rechtsboven en Next staat onderaan.",
+  "Het lege My Board. In de kolom &lsquo;To Do&rsquo; en in de kolom &lsquo;Doing&rsquo; staat No cards. In het midden staan Welcome to KanKan en de knop Add Your First Card.",
+  "My Board. In de kolom &lsquo;Doing&rsquo; staan maar twee kaarten: Plan the garden en Plan a birthday party. In de kolom &lsquo;To Do&rsquo; staan Move house, Renew passport en Book dentist."
+ ],
+ "guide/boards-and-columns/index.html": [
+  "De bovenkant van My Board. Links staan de knop Today met een zonsymbool en de titel. Rechts staan de knop Focus, de knop + en de knop More. Ringen markeren deze knoppen. Daaronder staan de kolom &lsquo;To Do&rsquo; en de kolom &lsquo;Doing&rsquo; met hun kaarten.",
+  "De onderdelen van het menu More van My Board: Today, Add Column, Archived, Rename Board en Settings.",
+  "Het kolommenu van de kolom &lsquo;Doing&rsquo; is open. Het bevat Rename, Move Left, Move Right, Make Done Column en Delete Column.",
+  "De melding Can't Do That: This is the Done column. Make another column the Done column first, then delete this one. De enige knop is OK."
+ ],
+ "guide/cards/index.html": [
+  "De onderkant van twee kolommen. In de kolom &lsquo;To Do&rsquo; staat de regel Add Card. In de kolom &lsquo;Doing&rsquo; staat het veld Card title met de titel Call the plumber erin getypt.",
+  "Het kaartmenu van Renew passport, geopend door aanraken en vasthouden. Het bevat Open, Move to…, Move Up, Move Down, Tags, Archive en Delete.",
+  "Kaarten op My Board. Move house toont een bordsymbool, 0 / 3 en de tag home. Renew passport toont een grijze deadline. Plan the garden toont een bordsymbool, 2 / 4 en twee tags. Plan a birthday party toont een oranje deadline, het aantal checklistitems 3 / 5 en de tags family en home."
+ ],
+ "guide/inside-a-card/index.html": [
+  "De checklist van de kaart Plan a birthday party, 3 / 5. De open items Buy decorations en Buy candles staan bovenaan. Daaronder markeert een ring de regel 3 done, en dan volgen de afgevinkte items Send invitations, Book the venue en Order the cake.",
+  "Het onderdeel Activity van Plan a birthday party. Onder het veld What did you do? staan de drie nieuwste regels met hun datum en tijd: Venue confirmed for Saturday, 3 pm; Asked Sam for the final guest list; en Ticked: Order the cake. Daaronder staat Show all (5).",
+  "Het menu van de logregel Venue confirmed for Saturday, 3 pm, geopend door aanraken en vasthouden. Het bevat Edit en Delete."
+ ],
+ "guide/board-inside-a-card/index.html": [
+  "De projectkaart Plan the garden. De regel Status zegt Doing, en daaronder staat Set by its board. Daaronder staat de kop Board met 2 / 4 en het bord in de kaart: Plant tomatoes in de kolom &lsquo;To Do&rsquo; en Build raised beds in de kolom &lsquo;Doing&rsquo;.",
+  "De kop Board van de kaart Plan the garden met geopend menu: Open Full Board en Remove Board…. Een ring markeert de knop om uit te vouwen aan het rechteruiteinde van de kop.",
+  "De melding This Card Has Open Work: &ldquo;Move house&rdquo; has 3 open cards on its board. De knoppen zijn Complete Open Items, Archive Instead en Move to Done Anyway."
+ ],
+ "guide/due-dates-and-reminders/index.html": [
+  "De regel Due van de kaart Plan a birthday party, met de oranje datum Dec 13, 2026 at 9:00 AM. Daaronder staat de regel Reminders: Default (1 day before, At due time).",
+  "Kaarten op My Board met deadlines. Renew passport heeft een grijze datum, Dec 26, 2026. Plan a birthday party heeft een oranje datum, Dec 13, 2026, omdat de deadline binnen 24 uur is.",
+  "Het scherm Today voor Saturday, December 12. Er staat All clear today: Nothing overdue, due today or forgotten. Daaronder staat Coming up 2: Plan a birthday party op Sunday, Dec 13, en Build raised beds op Thursday, Dec 17."
+ ],
+ "guide/tags-and-filter/index.html": [
+  "Het onderdeel Tags van de kaart Plan a birthday party, met de tags family en home. De tekst gar is getypt in het veld Add tag. Onder het veld toont de lijst de tag home/garden en de regel Create &ldquo;gar&rdquo;.",
+  "My Board met geopend menu Focus, 2 selected. De tags errands en home zijn aangevinkt, family niet, en home is uitgeklapt en toont de subtag garden, ook aangevinkt. No Tags is niet aangevinkt. Achter het menu staan het label Focus: errands, home en alleen de kaarten die erbij passen.",
+  "De bovenkant van My Board met het label Focus: errands, home onder de kop. Een ring markeert de × aan het einde van het label. De kolom &lsquo;To Do&rsquo; en de kolom &lsquo;Doing&rsquo; tonen alleen de kaarten die erbij passen."
+ ],
+ "guide/archive-and-restore/index.html": [
+  "Het kaartmenu van Renew passport, geopend door aanraken en vasthouden. Het bevat Open, Move to…, Move Up, Move Down, Tags, Archive en Delete.",
+  "De lijst Archived van My Board met twee kaarten, Pay car tax en Buy a bike lock. Elke rij zegt Was in &ldquo;Done&rdquo; en de datum, en heeft een knop Restore.",
+  "De gearchiveerde kaart Buy a bike lock. Bovenaan staat de melding This card is archived, Restore it to keep working on it, met een knop Restore."
+ ],
+ "guide/sync-and-backup/index.html": [
+  "Het onderdeel iCloud Sync van Settings. De schakelaar iCloud Sync staat uit. Daaronder staan Reset iCloud Data… en de status iCloud Sync: waiting for iCloud account. Takes effect after you reopen KanKan.",
+  "Het deelblad op iPhone na Export Backup…. Het bestand is KanKan-Backup-2026-12-12-152500, JSON, 1 KB. Daaronder staan More, Copy en Save to Files."
+ ],
+ "guide/free-limit-and-unlimited/index.html": [
+  "Het onderdeel Subscription van Settings: Upgrade to KanKan Unlimited, en de tekst Free: 10 unarchived cards across all boards.",
+  "Het scherm KanKan Unlimited bij de limiet. Er staat Make room for your next project, het scherm legt uit wat meetelt voor de gratis limiet, en toont Unarchived cards 10.",
+  "Het scherm KanKan Unlimited na de eerste kaart, met Not now rechtsboven. Er staat Your first card is on the board en het scherm toont Unarchived cards 1."
+ ],
+ "guide/siri-and-shortcuts/index.html": [],
+ "guide/mac/index.html": [],
+ "guide/settings/index.html": [
+  "De bovenkant van Settings op iPhone, met Done rechtsboven. De onderdelen zijn Subscription, Default Reminders met 1 day before en At due time, en Notifications met Daily Task Summary aan, Send at 7:00 AM en Allow Notifications.",
+  "Het onderste deel van Settings op iPhone: Tags, iCloud Sync met Reset iCloud Data…, Backup met Export Backup…, en Support met Report a Problem…, Rate KanKan en Show Welcome Tour.",
+  "De bovenkant van het scherm Report a Problem. Er staat dat het rapport app- en apparaatgegevens bevat en nooit de tekst van je kaarten, notities, checklists of tagnamen. Daaronder staat het begin van het rapport."
+ ],
+ "guide/fix-a-problem/index.html": [
+  "Het onderdeel Notifications van Settings nadat meldingen niet zijn toegestaan. Permission zegt Off, en daaronder staat de knop Turn On in Settings.",
+  "De melding This Card Has Open Work: &ldquo;Move house&rdquo; has 3 open cards on its board. De knoppen zijn Complete Open Items, Archive Instead en Move to Done Anyway.",
+  "De melding Can't Do That: This is the Done column. Make another column the Done column first, then delete this one. De enige knop is OK.",
+  "De bovenkant van My Board met het label Focus: errands, home onder de kop. Een ring markeert de × aan het einde van het label. De kolom &lsquo;To Do&rsquo; en de kolom &lsquo;Doing&rsquo; tonen alleen de kaarten die erbij passen."
+ ],
+ "guide/ai-agent-access-mac/index.html": [
+  "Een deel van het onderdeel Agent Access van Settings op de Mac, voordat er een token is: Endpoint http://127.0.0.1:4741/mcp, How to connect, Name My assistant, Scope Read-only, de knop Create Access Token…, Evidence log 0 / 350 en de knop Export &amp; Clear Agent Audit Log….",
+  "Het onderdeel Activity van een kaart nadat een AI-assistent eraan heeft gewerkt. Elk van de drie regels begint met de naam van de assistent, Claude Code, bijvoorbeeld Claude Code — Tag added: errands en Claude Code — Ticked: Take a new photo."
+ ]
+}

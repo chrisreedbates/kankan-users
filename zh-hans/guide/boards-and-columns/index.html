@@ -124,11 +124,13 @@
 <p>KanKan 有一个主看板。在你重命名之前，它的名称是“My Board”。</p>
 <p>卡片也可以包含自己的看板，即内部看板。内部看板与其卡片同名。请参阅<a href="/zh-hans/guide/board-inside-a-card/">卡片里的看板</a>。</p>
 <p>在看板上，你可以看到 <strong>Focus</strong> 按钮、<strong>+</strong> 按钮和 <strong>More</strong> 菜单。主看板上还有带太阳符号的 <strong>Today</strong> 按钮。</p>
+<figure class="guide-shot"><img src="/img/guide/boards-1.webp" width="1320" height="960" loading="lazy" decoding="async" alt="My Board 的顶部。左侧是带太阳符号的 Today 按钮和标题。右侧是 Focus 按钮、+ 按钮和 More 按钮。这些按钮用圆圈标出。下方是“To Do”列和“Doing”列及其卡片。"></figure>
 <h3 class="platform">在 iPhone 上</h3>
 <p>你会看到两列，以及下一列的一部分。左右滚动可以查看其他列。</p>
 <h3 class="platform">在 Mac 上</h3>
 <p>所有列宽度相同，合起来填满整个窗口。如果窗口不够宽，请左右滚动。</p>
 <h2 id="rename-board">重命名主看板</h2>
+<figure class="guide-shot guide-shot--xs"><img src="/img/guide/boards-2.webp" width="730" height="732" loading="lazy" decoding="async" alt="My Board 的 More 菜单中的项目：Today、Add Column、Archived、Rename Board 和 Settings。"></figure>
 <ol class="steps"><li>打开主看板。</li><li>打开 <strong>More</strong> 菜单。</li><li>选择 <strong>Rename Board</strong>。</li><li>输入新名称。</li><li>选择 <strong>Rename</strong>。</li></ol>
 <p class="result"><strong>结果：</strong>新名称显示在看板顶部。</p>
 <p class="note"><strong>注意：</strong>要重命名内部看板，请重命名它的卡片。</p>
@@ -140,6 +142,7 @@
 <p class="result"><strong>结果：</strong>新列位于看板最右端，在“Done”列之后。要移动它，请参阅<a href="#move-column">移动列</a>。</p>
 <h2 id="column-menu">打开列菜单</h2>
 <p>每一列都有一个包含列操作的菜单。</p>
+<figure class="guide-shot"><img src="/img/guide/boards-3.webp" width="1320" height="1060" loading="lazy" decoding="async" alt="“Doing”列的列菜单已打开。菜单包含 Rename、Move Left、Move Right、Make Done Column 和 Delete Column。"></figure>
 <ol class="steps"><li>选择列标题中的 <strong>⋯</strong> 按钮。</li></ol>
 <h3 class="platform">在 iPhone 上</h3>
 <p>你也可以按住列标题。</p>
@@ -160,6 +163,7 @@
 <p class="note"><strong>注意：</strong>在内部看板上，此操作可能会更改项目卡片（包含该内部看板的卡片）的状态。</p>
 <h2 id="delete-column">删除列</h2>
 <p class="before"><strong>开始之前：</strong>一个看板至少要有两列。你不能删除“Done”列。</p>
+<figure class="guide-shot guide-shot--s"><img src="/img/guide/alert-done-column.webp" width="990" height="615" loading="lazy" decoding="async" alt="消息 Can't Do That：This is the Done column. Make another column the Done column first, then delete this one. 唯一的按钮是 OK。"></figure>
 <ol class="steps"><li>打开<a href="/zh-hans/guide/boards-and-columns/#column-menu">列菜单</a>。</li><li>选择 <strong>Delete Column</strong>。</li><li>选择消息中的一个按钮。下表说明每个按钮的作用。</li></ol>
 <div class="guide-table"><table><thead><tr><th scope="col">情况</th><th scope="col">结果</th></tr></thead><tbody><tr><td>该列是“Done”列。</td><td>KanKan 显示“Can't Do That”和“This is the Done column. Make another column the Done column first, then delete this one.”</td></tr><tr><td>看板只有两列。</td><td>KanKan 显示“Can't Do That”和“A board needs at least two columns: the Done column and one other.”</td></tr><tr><td>该列是空的。</td><td>选择 <strong>Delete Column</strong> 进行确认。KanKan 会删除该列。</td></tr><tr><td>该列中有卡片，你选择 <strong>Move Cards to</strong> 和一个列名。</td><td>卡片会移到那一列。每张卡片的活动日志中都会添加一行“Moved:”。KanKan 会删除该列。</td></tr><tr><td>该列中有卡片，你选择带有卡片数量的 <strong>Delete</strong>，例如 <strong>Delete 3 Cards</strong>。</td><td>KanKan 会永久删除该列及其卡片。</td></tr><tr><td>该列中的某张卡片包含一个有卡片的内部看板。</td><td>选择 <strong>Delete</strong> 后，KanKan 会询问“Delete Nested Work?”。选择 <strong>Delete All</strong> 或 <strong>Cancel</strong>。</td></tr></tbody></table></div>
 <p class="note caution"><strong>警告：</strong>要保留卡片，请选择 <strong>Move Cards to</strong>。当你删除一个带有卡片的列时，KanKan 会永久删除这些卡片以及其中的所有内容。</p>

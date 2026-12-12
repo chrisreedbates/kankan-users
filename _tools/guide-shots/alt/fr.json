@@ -1,0 +1,72 @@
+{
+ "guide/index.html": [
+  "My Board avec ses colonnes. La colonne « To Do » contient Move house, Renew passport et Book dentist. La colonne « Doing » contient seulement deux cartes : Plan the garden et Plan a birthday party. La colonne « Done » commence au bord droit."
+ ],
+ "guide/get-started/index.html": [
+  "La première page de la visite de bienvenue, Keep To Do apart from Doing, avec un petit dessin d’un tableau. Skip est en haut à droite, et Next est en bas.",
+  "My Board vide. La colonne « To Do » et la colonne « Doing » indiquent No cards. Au milieu, Welcome to KanKan et le bouton Add Your First Card.",
+  "My Board. La colonne « Doing » contient seulement deux cartes : Plan the garden et Plan a birthday party. La colonne « To Do » contient Move house, Renew passport et Book dentist."
+ ],
+ "guide/boards-and-columns/index.html": [
+  "Le haut de My Board. À gauche, le bouton Today avec un symbole de soleil et le titre. À droite, le bouton Focus, le bouton + et le menu More. Des cercles entourent ces boutons. En dessous, la colonne « To Do » et la colonne « Doing » avec leurs cartes.",
+  "Les éléments du menu More de My Board : Today, Add Column, Archived, Rename Board et Settings.",
+  "Le menu de la colonne « Doing » est ouvert. Il contient Rename, Move Left, Move Right, Make Done Column et Delete Column.",
+  "Le message Can't Do That : This is the Done column. Make another column the Done column first, then delete this one. Le seul bouton est OK."
+ ],
+ "guide/cards/index.html": [
+  "Le bas de deux colonnes. Dans la colonne « To Do », la ligne Add Card. Dans la colonne « Doing », le champ Card title avec le titre Call the plumber saisi.",
+  "Le menu de la carte Renew passport, ouvert en touchant la carte en maintenant le doigt dessus. Il contient Open, Move to…, Move Up, Move Down, Tags, Archive et Delete.",
+  "Des cartes sur My Board. Move house affiche un symbole de tableau, 0 / 3 et le tag home. Renew passport affiche une échéance grise. Plan the garden affiche un symbole de tableau, 2 / 4 et deux tags. Plan a birthday party affiche une échéance orange, le décompte de checklist 3 / 5 et les tags family et home."
+ ],
+ "guide/inside-a-card/index.html": [
+  "La checklist de la carte Plan a birthday party, 3 / 5. Les éléments ouverts Buy decorations et Buy candles sont en haut. En dessous, un cercle entoure la ligne 3 done, puis viennent les éléments cochés Send invitations, Book the venue et Order the cake.",
+  "La section Activity de Plan a birthday party. Sous le champ What did you do?, les trois lignes les plus récentes avec leur date et leur heure : Venue confirmed for Saturday, 3 pm ; Asked Sam for the final guest list ; et Ticked: Order the cake. En dessous, Show all (5).",
+  "Le menu de la ligne du journal d’activité Venue confirmed for Saturday, 3 pm, ouvert en touchant la ligne en maintenant le doigt dessus. Il contient Edit et Delete."
+ ],
+ "guide/board-inside-a-card/index.html": [
+  "La carte projet Plan the garden. Sa ligne Status indique Doing, et en dessous, Set by its board. Plus bas, l’en-tête Board avec 2 / 4 et le tableau intérieur : Plant tomatoes dans la colonne « To Do » et Build raised beds dans la colonne « Doing ».",
+  "L’en-tête Board de la carte Plan the garden avec son menu ouvert : Open Full Board et Remove Board…. Un cercle entoure le bouton d’agrandissement, à l’extrémité droite de l’en-tête.",
+  "Le message This Card Has Open Work : « Move house » has 3 open cards on its board. Les boutons sont Complete Open Items, Archive Instead et Move to Done Anyway."
+ ],
+ "guide/due-dates-and-reminders/index.html": [
+  "La ligne Due de la carte Plan a birthday party, avec la date orange Dec 13, 2026 at 9:00 AM. En dessous, la ligne Reminders : Default (1 day before, At due time).",
+  "Des cartes sur My Board avec des échéances. Renew passport a une date grise, Dec 26, 2026. Plan a birthday party a une date orange, Dec 13, 2026, parce que son échéance tombe dans les 24 prochaines heures.",
+  "L’écran Today du samedi 12 décembre. Il indique All clear today : Nothing overdue, due today or forgotten. En dessous, Coming up 2 : Plan a birthday party le Sunday, Dec 13, et Build raised beds le Thursday, Dec 17."
+ ],
+ "guide/tags-and-filter/index.html": [
+  "La section Tags de la carte Plan a birthday party, avec les tags family et home. Le texte gar est saisi dans le champ Add tag. Sous le champ, la liste affiche le tag home/garden et la ligne Create « gar ».",
+  "My Board avec le menu Focus ouvert, 2 selected. Les tags errands et home sont cochés, family ne l’est pas, et home est déplié pour montrer son sous-tag garden, lui aussi coché. No Tags n’est pas coché. Derrière le menu, la puce Focus: errands, home et seulement les cartes correspondantes.",
+  "Le haut de My Board avec la puce Focus: errands, home sous l’en-tête. Un cercle entoure le × au bout de la puce. La colonne « To Do » et la colonne « Doing » n’affichent que les cartes correspondantes."
+ ],
+ "guide/archive-and-restore/index.html": [
+  "Le menu de la carte Renew passport, ouvert en touchant la carte en maintenant le doigt dessus. Il contient Open, Move to…, Move Up, Move Down, Tags, Archive et Delete.",
+  "La liste Archived de My Board avec deux cartes, Pay car tax et Buy a bike lock. Chaque ligne indique Was in « Done » et la date, et a un bouton Restore.",
+  "La carte archivée Buy a bike lock. En haut, le message This card is archived, Restore it to keep working on it, avec un bouton Restore."
+ ],
+ "guide/sync-and-backup/index.html": [
+  "La section iCloud Sync de Settings. L’interrupteur iCloud Sync est désactivé. En dessous, Reset iCloud Data… et l’état iCloud Sync: waiting for iCloud account. Takes effect after you reopen KanKan.",
+  "La feuille de partage sur iPhone après Export Backup…. Le fichier est KanKan-Backup-2026-12-12-152500, JSON, 1 KB. En dessous, More, Copy et Save to Files."
+ ],
+ "guide/free-limit-and-unlimited/index.html": [
+  "La section Subscription de Settings : Upgrade to KanKan Unlimited, et le texte Free: 10 unarchived cards across all boards.",
+  "L’écran KanKan Unlimited à la limite. Il indique Make room for your next project, explique ce qui compte dans la limite gratuite, et affiche Unarchived cards 10.",
+  "L’écran KanKan Unlimited après la première carte, avec Not now en haut à droite. Il indique Your first card is on the board et affiche Unarchived cards 1."
+ ],
+ "guide/siri-and-shortcuts/index.html": [],
+ "guide/mac/index.html": [],
+ "guide/settings/index.html": [
+  "Le haut de Settings sur iPhone, avec Done en haut à droite. Les sections sont Subscription, Default Reminders avec 1 day before et At due time, et Notifications avec Daily Task Summary activé, Send at 7:00 AM et Allow Notifications.",
+  "La partie basse de Settings sur iPhone : Tags, iCloud Sync avec Reset iCloud Data…, Backup avec Export Backup…, et Support avec Report a Problem…, Rate KanKan et Show Welcome Tour.",
+  "Le haut de l’écran Report a Problem. Il indique que le rapport contient des détails sur l’app et l’appareil, et jamais le texte de vos cartes, vos notes, vos checklists ni vos noms de tags. En dessous, le début du rapport."
+ ],
+ "guide/fix-a-problem/index.html": [
+  "La section Notifications de Settings après le refus des notifications. Permission indique Off, et le bouton Turn On in Settings est en dessous.",
+  "Le message This Card Has Open Work : « Move house » has 3 open cards on its board. Les boutons sont Complete Open Items, Archive Instead et Move to Done Anyway.",
+  "Le message Can't Do That : This is the Done column. Make another column the Done column first, then delete this one. Le seul bouton est OK.",
+  "Le haut de My Board avec la puce Focus: errands, home sous l’en-tête. Un cercle entoure le × au bout de la puce. La colonne « To Do » et la colonne « Doing » n’affichent que les cartes correspondantes."
+ ],
+ "guide/ai-agent-access-mac/index.html": [
+  "Une partie de la section Agent Access de Settings sur Mac, avant la création d’un jeton : Endpoint http://127.0.0.1:4741/mcp, How to connect, Name My assistant, Scope Read-only, le bouton Create Access Token…, Evidence log 0 / 350 et le bouton Export &amp; Clear Agent Audit Log….",
+  "La section Activity d’une carte après le travail d’un assistant IA sur cette carte. Chacune des trois lignes commence par le nom de l’assistant, Claude Code, par exemple Claude Code — Tag added: errands et Claude Code — Ticked: Take a new photo."
+ ]
+}

@@ -126,6 +126,7 @@
 <ul><li>智能体访问是可选功能。使用 KanKan 不需要它。</li><li>智能体访问只在 Mac 上 KanKan 的“Settings”中提供。</li><li>只有凭你创建的令牌，助手才有访问权限。没有令牌，就没有访问权限。</li><li>助手通过同一台 Mac 上的 MCP 客户端进行连接。</li><li>使用助手时，KanKan 必须在 Mac 上保持打开。</li><li>助手所做的更改会显示在卡片的活动日志中，并带有助手的名称。</li></ul>
 <h2 id="create-token">为助手授予访问权限</h2>
 <p class="before"><strong>开始之前：</strong>为每个助手分别创建一个令牌。</p>
+<figure class="guide-shot"><img src="/img/guide/ai-1.webp" width="880" height="674" loading="lazy" decoding="async" alt="Mac 上 Settings 中 Agent Access 部分的一部分，此时还没有令牌：Endpoint http://127.0.0.1:4741/mcp、How to connect、Name My assistant、Scope Read-only、Create Access Token… 按钮、Evidence log 0 / 350 和 Export &amp; Clear Agent Audit Log… 按钮。"></figure>
 <ol class="steps"><li>在 Mac 上，打开 KanKan 中的“Settings”。</li><li>找到位于“Settings”末尾的 <strong>Agent Access</strong> 部分。</li><li>在 <strong>Name</strong> 中，输入助手的名称。</li><li>在 <strong>Scope</strong> 中，选择 <strong>Read-only</strong> 或 <strong>Read &amp; write</strong>。</li><li>选择 <strong>Create Access Token…</strong>。</li><li>选择 <strong>Copy</strong>。令牌只显示这一次。</li><li>选择 <strong>Done</strong>。</li><li>在助手的 MCP 设置中，添加 KanKan 中的 <strong>Endpoint</strong>。</li><li>在同一位置添加令牌。</li></ol>
 <p class="result"><strong>结果：</strong>令牌会连同其名称和权限范围显示在列表中。如需了解更多详情，请打开同一部分中的 <strong>How to connect</strong>。</p>
 <h2 id="scope">选择助手能做什么</h2>
@@ -139,6 +140,7 @@
 <p class="result"><strong>结果：</strong>令牌显示“Revoked”。助手无法再使用它。</p>
 <p class="note"><strong>注意：</strong>此操作无法撤销。要再次授予访问权限，请创建新令牌。</p>
 <h2 id="check-activity">查看助手做了什么</h2>
+<figure class="guide-shot"><img src="/img/guide/ai-2.webp" width="1250" height="920" loading="lazy" decoding="async" alt="AI 助手处理过之后，卡片的 Activity 部分。三行都以助手名称 Claude Code 开头，例如 Claude Code — Tag added: errands 和 Claude Code — Ticked: Take a new photo。"></figure>
 <ul><li>在卡片的活动日志中，助手写入的行以助手的名称开头。例如：“My assistant — Ticked: Order the cake”。</li><li>在 <strong>Agent Access</strong> 中，<strong>Last rejected</strong> 行显示 KanKan 上次拒绝请求的时间和原因。</li><li><strong>Evidence log</strong> 行显示智能体审计日志已用了多少。日志已满时，KanKan 会拒绝助手的破坏性操作。</li></ul>
 <h2 id="export-audit">导出并清除智能体审计日志</h2>
 <ol class="steps"><li>在 Mac 上，打开 KanKan 中的“Settings”。</li><li>在 <strong>Agent Access</strong> 中，选择 <strong>Export &amp; Clear Agent Audit Log…</strong>。</li><li>选择一个文件夹。</li><li>存储文件。</li></ol>

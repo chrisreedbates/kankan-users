@@ -1,0 +1,72 @@
+{
+ "guide/index.html": [
+  "My Board 及其各列。“To Do”列包含 Move house、Renew passport 和 Book dentist。“Doing”列只有两张卡片：Plan the garden 和 Plan a birthday party。“Done”列从右边缘开始。"
+ ],
+ "guide/get-started/index.html": [
+  "欢迎导览的第一页，标题为 Keep To Do apart from Doing，配有一幅看板小图。右上角是 Skip，底部是 Next。",
+  "空的 My Board。“To Do”列和“Doing”列都显示 No cards。中间是 Welcome to KanKan 和 Add Your First Card 按钮。",
+  "My Board。“Doing”列只有两张卡片：Plan the garden 和 Plan a birthday party。“To Do”列包含 Move house、Renew passport 和 Book dentist。"
+ ],
+ "guide/boards-and-columns/index.html": [
+  "My Board 的顶部。左侧是带太阳符号的 Today 按钮和标题。右侧是 Focus 按钮、+ 按钮和 More 按钮。这些按钮用圆圈标出。下方是“To Do”列和“Doing”列及其卡片。",
+  "My Board 的 More 菜单中的项目：Today、Add Column、Archived、Rename Board 和 Settings。",
+  "“Doing”列的列菜单已打开。菜单包含 Rename、Move Left、Move Right、Make Done Column 和 Delete Column。",
+  "消息 Can't Do That：This is the Done column. Make another column the Done column first, then delete this one. 唯一的按钮是 OK。"
+ ],
+ "guide/cards/index.html": [
+  "两列的底部。“To Do”列中是 Add Card 行。“Doing”列中是 Card title 字段，其中输入了标题 Call the plumber。",
+  "Renew passport 的卡片菜单，通过按住卡片打开。菜单包含 Open、Move to…、Move Up、Move Down、Tags、Archive 和 Delete。",
+  "My Board 上的卡片。Move house 显示看板符号、0 / 3 和标签 home。Renew passport 显示灰色的截止日期。Plan the garden 显示看板符号、2 / 4 和两个标签。Plan a birthday party 显示橙色的截止日期、清单计数 3 / 5 以及标签 family 和 home。"
+ ],
+ "guide/inside-a-card/index.html": [
+  "卡片 Plan a birthday party 的清单，3 / 5。未完成的项 Buy decorations 和 Buy candles 在最上面。在它们下方，一个圆圈标出 3 done 这一行，再往下是已勾选的项 Send invitations、Book the venue 和 Order the cake。",
+  "Plan a birthday party 的 Activity 部分。在字段 What did you do? 下方是最新的三行，带有日期和时间：Venue confirmed for Saturday, 3 pm；Asked Sam for the final guest list；以及 Ticked: Order the cake。它们下方是 Show all (5)。",
+  "活动日志中 Venue confirmed for Saturday, 3 pm 这一行的菜单，通过按住这一行打开。菜单包含 Edit 和 Delete。"
+ ],
+ "guide/board-inside-a-card/index.html": [
+  "项目卡片 Plan the garden。它的 Status 行显示 Doing，下方是 Set by its board。再往下是 Board 标题栏，显示 2 / 4，以及内部看板：“To Do”列中的 Plant tomatoes 和“Doing”列中的 Build raised beds。",
+  "卡片 Plan the garden 的 Board 标题栏，菜单已打开：Open Full Board 和 Remove Board…。一个圆圈标出标题栏右端的展开按钮。",
+  "消息 This Card Has Open Work：&ldquo;Move house&rdquo; has 3 open cards on its board. 按钮是 Complete Open Items、Archive Instead 和 Move to Done Anyway。"
+ ],
+ "guide/due-dates-and-reminders/index.html": [
+  "卡片 Plan a birthday party 的 Due 行，橙色日期为 Dec 13, 2026 at 9:00 AM。下方是 Reminders 行：Default (1 day before, At due time)。",
+  "My Board 上带有截止日期的卡片。Renew passport 有一个灰色日期 Dec 26, 2026。Plan a birthday party 有一个橙色日期 Dec 13, 2026，因为它在接下来 24 小时内到期。",
+  "Saturday, December 12 的 Today 界面。上面写着 All clear today：Nothing overdue, due today or forgotten. 下方是 Coming up 2：Sunday, Dec 13 的 Plan a birthday party，以及 Thursday, Dec 17 的 Build raised beds。"
+ ],
+ "guide/tags-and-filter/index.html": [
+  "卡片 Plan a birthday party 的 Tags 部分，带有标签 family 和 home。在 Add tag 字段中输入了文字 gar。字段下方的列表显示标签 home/garden 和一行 Create &ldquo;gar&rdquo;。",
+  "My Board 上打开的 Focus 菜单，显示 2 selected。标签 errands 和 home 已勾选，family 未勾选，home 已展开，显示它的子标签 garden，也已勾选。No Tags 未勾选。菜单后面是标签条 Focus: errands, home，以及只显示匹配的卡片。",
+  "My Board 的顶部，标题下方是标签条 Focus: errands, home。一个圆圈标出标签条末尾的 ×。“To Do”列和“Doing”列只显示匹配的卡片。"
+ ],
+ "guide/archive-and-restore/index.html": [
+  "Renew passport 的卡片菜单，通过按住卡片打开。菜单包含 Open、Move to…、Move Up、Move Down、Tags、Archive 和 Delete。",
+  "My Board 的 Archived 列表，有两张卡片：Pay car tax 和 Buy a bike lock。每一行都写着 Was in &ldquo;Done&rdquo; 和日期，并带有 Restore 按钮。",
+  "已归档的卡片 Buy a bike lock。顶部是消息 This card is archived, Restore it to keep working on it，以及 Restore 按钮。"
+ ],
+ "guide/sync-and-backup/index.html": [
+  "Settings 中的 iCloud Sync 部分。iCloud Sync 开关是关闭的。下方是 Reset iCloud Data… 和状态 iCloud Sync: waiting for iCloud account. Takes effect after you reopen KanKan.",
+  "iPhone 上选择 Export Backup… 之后的共享面板。文件是 KanKan-Backup-2026-12-12-152500，JSON，1 KB。下方是 More、Copy 和 Save to Files。"
+ ],
+ "guide/free-limit-and-unlimited/index.html": [
+  "Settings 中的 Subscription 部分：Upgrade to KanKan Unlimited，以及文字 Free: 10 unarchived cards across all boards。",
+  "达到额度时的 KanKan Unlimited 界面。上面写着 Make room for your next project，说明哪些内容计入免费额度，并显示 Unarchived cards 10。",
+  "添加第一张卡片后的 KanKan Unlimited 界面，右上角是 Not now。上面写着 Your first card is on the board，并显示 Unarchived cards 1。"
+ ],
+ "guide/siri-and-shortcuts/index.html": [],
+ "guide/mac/index.html": [],
+ "guide/settings/index.html": [
+  "iPhone 上 Settings 的顶部，右上角是 Done。各部分是 Subscription、带有 1 day before 和 At due time 的 Default Reminders，以及 Notifications，其中 Daily Task Summary 已开启，Send at 7:00 AM 和 Allow Notifications。",
+  "iPhone 上 Settings 的下半部分：Tags、带有 Reset iCloud Data… 的 iCloud Sync、带有 Export Backup… 的 Backup，以及带有 Report a Problem…、Rate KanKan 和 Show Welcome Tour 的 Support。",
+  "Report a Problem 界面的顶部。上面说明，报告包含 App 和设备详细信息，绝不包含你的卡片文字、备注、清单或标签名称。下方是报告的开头。"
+ ],
+ "guide/fix-a-problem/index.html": [
+  "不允许通知之后 Settings 中的 Notifications 部分。Permission 显示 Off，下方是 Turn On in Settings 按钮。",
+  "消息 This Card Has Open Work：&ldquo;Move house&rdquo; has 3 open cards on its board. 按钮是 Complete Open Items、Archive Instead 和 Move to Done Anyway。",
+  "消息 Can't Do That：This is the Done column. Make another column the Done column first, then delete this one. 唯一的按钮是 OK。",
+  "My Board 的顶部，标题下方是标签条 Focus: errands, home。一个圆圈标出标签条末尾的 ×。“To Do”列和“Doing”列只显示匹配的卡片。"
+ ],
+ "guide/ai-agent-access-mac/index.html": [
+  "Mac 上 Settings 中 Agent Access 部分的一部分，此时还没有令牌：Endpoint http://127.0.0.1:4741/mcp、How to connect、Name My assistant、Scope Read-only、Create Access Token… 按钮、Evidence log 0 / 350 和 Export &amp; Clear Agent Audit Log… 按钮。",
+  "AI 助手处理过之后，卡片的 Activity 部分。三行都以助手名称 Claude Code 开头，例如 Claude Code — Tag added: errands 和 Claude Code — Ticked: Take a new photo。"
+ ]
+}

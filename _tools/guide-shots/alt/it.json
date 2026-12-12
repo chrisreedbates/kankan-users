@@ -1,0 +1,72 @@
+{
+ "guide/index.html": [
+  "My Board con le sue colonne. La colonna To Do contiene Move house, Renew passport e Book dentist. La colonna Doing contiene solo due schede: Plan the garden e Plan a birthday party. La colonna Done inizia al bordo destro."
+ ],
+ "guide/get-started/index.html": [
+  "La prima pagina del tour di benvenuto, Keep To Do apart from Doing, con una piccola immagine di una bacheca. Skip è in alto a destra e Next è in basso.",
+  "My Board vuota. La colonna To Do e la colonna Doing dicono No cards. Al centro ci sono Welcome to KanKan e il pulsante Add Your First Card.",
+  "My Board. La colonna Doing contiene solo due schede: Plan the garden e Plan a birthday party. La colonna To Do contiene Move house, Renew passport e Book dentist."
+ ],
+ "guide/boards-and-columns/index.html": [
+  "La parte alta di My Board. A sinistra, il pulsante Today con il simbolo del sole e il titolo. A destra, il pulsante Focus, il pulsante + e il pulsante More. Dei cerchi segnano questi pulsanti. Sotto, la colonna To Do e la colonna Doing con le loro schede.",
+  "Le voci del menu More di My Board: Today, Add Column, Archived, Rename Board e Settings.",
+  "Il menu della colonna Doing è aperto. Contiene Rename, Move Left, Move Right, Make Done Column e Delete Column.",
+  "Il messaggio Can't Do That: This is the Done column. Make another column the Done column first, then delete this one. L'unico pulsante è OK."
+ ],
+ "guide/cards/index.html": [
+  "La parte bassa di due colonne. Nella colonna To Do, la riga Add Card. Nella colonna Doing, il campo Card title con il titolo Call the plumber digitato.",
+  "Il menu della scheda Renew passport, aperto toccando e tenendo premuto. Contiene Open, Move to…, Move Up, Move Down, Tags, Archive e Delete.",
+  "Schede su My Board. Move house mostra un simbolo di bacheca, 0 / 3 e il tag home. Renew passport mostra una scadenza grigia. Plan the garden mostra un simbolo di bacheca, 2 / 4 e due tag. Plan a birthday party mostra una scadenza arancione, il conteggio della checklist 3 / 5 e i tag family e home."
+ ],
+ "guide/inside-a-card/index.html": [
+  "La checklist della scheda Plan a birthday party, 3 / 5. Le voci aperte Buy decorations e Buy candles sono in alto. Sotto, un cerchio segna la riga 3 done, e poi le voci spuntate Send invitations, Book the venue e Order the cake.",
+  "La sezione Activity di Plan a birthday party. Sotto il campo What did you do?, le tre righe più recenti con data e ora: Venue confirmed for Saturday, 3 pm; Asked Sam for the final guest list; e Ticked: Order the cake. Sotto, Show all (5).",
+  "Il menu della riga del registro attività Venue confirmed for Saturday, 3 pm, aperto toccando e tenendo premuto. Contiene Edit e Delete."
+ ],
+ "guide/board-inside-a-card/index.html": [
+  "La scheda progetto Plan the garden. La sua riga Status dice Doing e, sotto, Set by its board. Sotto, l'intestazione Board con 2 / 4 e la bacheca interna: Plant tomatoes nella colonna To Do e Build raised beds nella colonna Doing.",
+  "L'intestazione Board della scheda Plan the garden con il suo menu aperto: Open Full Board e Remove Board…. Un cerchio segna il pulsante di espansione all'estremità destra dell'intestazione.",
+  "Il messaggio This Card Has Open Work: &ldquo;Move house&rdquo; has 3 open cards on its board. I pulsanti sono Complete Open Items, Archive Instead e Move to Done Anyway."
+ ],
+ "guide/due-dates-and-reminders/index.html": [
+  "La riga Due della scheda Plan a birthday party, con la data arancione Dec 13, 2026 at 9:00 AM. Sotto, la riga Reminders: Default (1 day before, At due time).",
+  "Schede su My Board con scadenze. Renew passport ha una data grigia, Dec 26, 2026. Plan a birthday party ha una data arancione, Dec 13, 2026, perché scade nelle prossime 24 ore.",
+  "La schermata Today di Saturday, December 12. Dice All clear today: Nothing overdue, due today or forgotten. Sotto, Coming up 2: Plan a birthday party su Sunday, Dec 13, e Build raised beds su Thursday, Dec 17."
+ ],
+ "guide/tags-and-filter/index.html": [
+  "La sezione Tags della scheda Plan a birthday party, con i tag family e home. Nel campo Add tag è digitato il testo gar. Sotto il campo, l'elenco mostra il tag home/garden e la riga Create &ldquo;gar&rdquo;.",
+  "My Board con il menu Focus aperto, 2 selected. I tag errands e home sono spuntati, family no, e home è aperto per mostrare il suo sottotag garden, anch'esso spuntato. No Tags non è spuntato. Dietro il menu, l'etichetta Focus: errands, home e solo le schede corrispondenti.",
+  "La parte alta di My Board con l'etichetta Focus: errands, home sotto l'intestazione. Un cerchio segna la × alla fine dell'etichetta. La colonna To Do e la colonna Doing mostrano solo le schede corrispondenti."
+ ],
+ "guide/archive-and-restore/index.html": [
+  "Il menu della scheda Renew passport, aperto toccando e tenendo premuto. Contiene Open, Move to…, Move Up, Move Down, Tags, Archive e Delete.",
+  "L'elenco Archived di My Board con due schede, Pay car tax e Buy a bike lock. Ogni riga dice Was in &ldquo;Done&rdquo; e la data, e ha un pulsante Restore.",
+  "La scheda archiviata Buy a bike lock. In alto, il messaggio This card is archived, Restore it to keep working on it, con un pulsante Restore."
+ ],
+ "guide/sync-and-backup/index.html": [
+  "La sezione iCloud Sync di Settings. L'interruttore iCloud Sync è disattivato. Sotto, Reset iCloud Data… e lo stato iCloud Sync: waiting for iCloud account. Takes effect after you reopen KanKan.",
+  "Il foglio di condivisione su iPhone dopo Export Backup…. Il file è KanKan-Backup-2026-12-12-152500, JSON, 1 KB. Sotto, More, Copy e Save to Files."
+ ],
+ "guide/free-limit-and-unlimited/index.html": [
+  "La sezione Subscription di Settings: Upgrade to KanKan Unlimited, e il testo Free: 10 unarchived cards across all boards.",
+  "La schermata KanKan Unlimited al limite. Dice Make room for your next project, spiega cosa conta per il limite gratuito e mostra Unarchived cards 10.",
+  "La schermata KanKan Unlimited dopo la prima scheda, con Not now in alto a destra. Dice Your first card is on the board e mostra Unarchived cards 1."
+ ],
+ "guide/siri-and-shortcuts/index.html": [],
+ "guide/mac/index.html": [],
+ "guide/settings/index.html": [
+  "La parte alta di Settings su iPhone, con Done in alto a destra. Le sezioni sono Subscription, Default Reminders con 1 day before e At due time, e Notifications con Daily Task Summary attivo, Send at 7:00 AM e Allow Notifications.",
+  "La parte bassa di Settings su iPhone: Tags, iCloud Sync con Reset iCloud Data…, Backup con Export Backup… e Support con Report a Problem…, Rate KanKan e Show Welcome Tour.",
+  "La parte alta della schermata Report a Problem. Dice che il report contiene dettagli dell'app e del dispositivo e mai il testo delle tue schede, le note, le checklist o i nomi dei tag. Sotto, l'inizio del report."
+ ],
+ "guide/fix-a-problem/index.html": [
+  "La sezione Notifications di Settings dopo che le notifiche non sono state consentite. Permission dice Off e, sotto, c'è il pulsante Turn On in Settings.",
+  "Il messaggio This Card Has Open Work: &ldquo;Move house&rdquo; has 3 open cards on its board. I pulsanti sono Complete Open Items, Archive Instead e Move to Done Anyway.",
+  "Il messaggio Can't Do That: This is the Done column. Make another column the Done column first, then delete this one. L'unico pulsante è OK.",
+  "La parte alta di My Board con l'etichetta Focus: errands, home sotto l'intestazione. Un cerchio segna la × alla fine dell'etichetta. La colonna To Do e la colonna Doing mostrano solo le schede corrispondenti."
+ ],
+ "guide/ai-agent-access-mac/index.html": [
+  "Una parte della sezione Agent Access di Settings su Mac, prima che esista un token: Endpoint http://127.0.0.1:4741/mcp, How to connect, Name My assistant, Scope Read-only, il pulsante Create Access Token…, Evidence log 0 / 350 e il pulsante Export &amp; Clear Agent Audit Log….",
+  "La sezione Activity di una scheda dopo che un assistente IA ci ha lavorato. Ognuna delle tre righe inizia con il nome dell'assistente Claude Code, per esempio Claude Code — Tag added: errands e Claude Code — Ticked: Take a new photo."
+ ]
+}

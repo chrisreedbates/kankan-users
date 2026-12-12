@@ -122,6 +122,7 @@
 <nav class="guide-onpage" aria-labelledby="onpage-title"><p class="guide-label" id="onpage-title">このページの内容</p><ul><li><a href="#add-tag">カードにタグを追加する</a></li><li><a href="#remove-tag">カードからタグを外す</a></li><li><a href="#nested-tags">タグを別のタグの中に入れる</a></li><li><a href="#filter">ボードをタグで絞り込む</a></li><li><a href="#filter-rules">絞り込みのしくみ</a></li><li><a href="#clear-filter">すべてのカードをもう一度表示する</a></li><li><a href="#manage-tags">タグの名前を変更する・移動する・削除する</a></li><li><a href="#related">関連情報</a></li></ul></nav>
 <h2 id="add-tag">カードにタグを追加する</h2>
 <h3>カードから追加する</h3>
+<figure class="guide-shot"><img src="/img/guide/tags-1.webp" width="1320" height="790" loading="lazy" decoding="async" alt="カードPlan a birthday partyのTagsセクション。タグfamilyとhomeがあります。Add tag欄に、テキストgarが入力されています。欄の下のリストには、タグhome/gardenと、Create &ldquo;gar&rdquo;の行があります。"></figure>
 <ol class="steps"><li>カードを開きます。</li><li><strong>Tags</strong>セクションで、<strong>Add tag…</strong>を選択します。</li><li>タグの名前を入力します。</li><li>リストでタグを選択します。そのタグがない場合は、新しい名前のついた<strong>Create</strong>を選択します。</li></ol>
 <p>Returnキーを押してタグを追加することもできます。</p>
 <h3>ボードから追加する</h3>
@@ -138,6 +139,7 @@
 <ul><li>タグは4階層まで作れます。</li><li>タグの名前は1〜60文字で、スラッシュや改行は使えません。</li><li>同じ階層にある2つのタグに、同じ名前は付けられません。</li></ul>
 <h2 id="filter">ボードをタグで絞り込む</h2>
 <p><strong>Focus</strong>メニューを使うと、選んだタグが付いたカードだけを表示できます。</p>
+<figure class="guide-shot guide-shot--phone"><img src="/img/guide/tags-2.webp" width="1188" height="2446" loading="lazy" decoding="async" alt="Focusメニューが開いたMy Board。2 selectedと表示されています。タグerrandsとhomeにチェックがあり、familyにはありません。homeは開いていて、サブタグgardenが見え、これにもチェックがあります。No Tagsにはチェックがありません。メニューの後ろに、ラベルFocus: errands, homeと、一致するカードだけが見えます。"></figure>
 <ol class="steps"><li>ボード上部の<strong>Focus</strong>ボタンを選択します。</li><li>見たいタグにチェックを付けます。</li><li>タグのないカードも表示するには、<strong>No Tags</strong>にチェックを付けます。</li></ol>
 <p>すべてのタグにチェックを付けるには、<strong>Select All</strong>を選択します。メニューには、チェックを付けたタグの数が表示されます。たとえば「2 selected」です。タグのサブタグを見るには、そのタグを展開します。</p>
 <h3 class="platform">iPhoneの場合</h3>
@@ -146,11 +148,11 @@
 <ol class="steps"><li>Escキーを押します。</li></ol>
 <p class="result"><strong>結果：</strong>どのボードにも、チェックを付けたタグのあるカードだけが表示されます。ヘッダーの下のFocusラベルにタグが表示されます。たとえば「Focus: 用事, 家」です。</p>
 <p><strong>Focus</strong>メニューをもう一度開くには、Focusラベルを選択します。</p>
-<figure class="mini-phone qa-shot"><picture><source srcset="/img/app/focus-dark.png" media="(prefers-color-scheme: dark)"><img src="/img/app/focus.png" width="1320" height="2868" loading="lazy" decoding="async" alt="「My Board」でFocusシートが開いていて、「2 selected」と表示されています。タグ「errands」と「home」にチェックが付いていて、「family」には付いていません。「home」は展開されていて、サブタグ「garden」にも一緒にチェックが付いています。「No Tags」にはチェックが付いていません。シートの後ろには「Focus: errands, home」というラベルと、条件に合うカードだけが見えます：「To Do」列に「Move house」「Renew passport」「Book dentist」、「Doing」列に「Plan the garden」と「Plan a birthday party」。"></picture></figure>
 <h2 id="filter-rules">絞り込みのしくみ</h2>
 <ul><li>チェックを付けたタグが1つもないカードは、絞り込みで隠れます。隠れるのは画面上だけです。KanKanはカードを削除も変更もしません。</li><li>チェックを付けたタグには、そのすべてのサブタグが含まれます。</li><li>中のボード（カードの中のボード）のカードは、プロジェクトカードのタグも付いているものとして扱われます。プロジェクトカードとは、中のボードを含むカードです。たとえば、プロジェクトカード「家を塗装する」にタグ「家」が付いているとします。「家」にチェックを付けると、その中のボードのカードはすべて画面に残ります。</li><li>絞り込みは、すべてのボードと、カードの中のボードに適用されます。</li><li>絞り込みは、進み具合の数、プロジェクトカードのステータス、リマインダーを変えません。これらには、隠れたカードも含めてすべてのカードが使われます。</li><li>列のヘッダーの数は、表示されているカードだけを数えます。</li><li>アーカイブしたカードの中のボードは、絞り込まれることはありません。</li><li>KanKanを閉じても、絞り込みはこのデバイスで有効なままです。同期はされません。</li></ul>
 <p class="note"><strong>注：</strong>タグに1つだけチェックを付けているときは、新しく追加するカードにそのタグが付きます。</p>
 <h2 id="clear-filter">すべてのカードをもう一度表示する</h2>
+<figure class="guide-shot"><img src="/img/guide/tags-3.webp" width="1320" height="1000" loading="lazy" decoding="async" alt="My Boardの上部。ヘッダーの下に、ラベルFocus: errands, homeがあります。ラベルの端にある×は輪で囲んであります。「To Do」列と「Doing」列には、一致するカードだけが表示されています。"></figure>
 <ol class="steps"><li>ヘッダーの下にあるFocusラベルの<strong>×</strong>を選択します。</li></ol>
 <p><strong>Focus</strong>メニューを開いて、<strong>Unselect All</strong>を選択することもできます。</p>
 <p class="result"><strong>結果：</strong>どのボードにも、またすべてのカードが表示されます。</p>
