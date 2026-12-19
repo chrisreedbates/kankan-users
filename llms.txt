@@ -1,0 +1,38 @@
+# KanKan
+
+> KanKan is a personal project manager on a Kanban board, for iPhone and Mac. Every card can hold its own board, and each card keeps a dated activity log of what you did; on Mac, Agent Access lets AI apps on the same Mac that support MCP over HTTP, such as Claude Code, work on the board.
+
+KanKan needs no account. It is free for up to 10 cards that are not archived; then a subscription, price shown in the App Store. One subscription works on iPhone and Mac. AI is optional: Agent Access works only on a Mac, and only after you create a token for an assistant in KanKan's Settings.
+
+## Main pages
+
+- [Home](https://getkankan.com/): What KanKan is, how the To Do, Doing and Done columns work, and the explainer video.
+- [Guide](https://getkankan.com/guide/): How to use KanKan on iPhone and Mac: columns, cards, boards inside cards, checklists, due dates, tags and the activity log.
+- [Questions](https://getkankan.com/questions/): Short answers about KanKan, personal Kanban, price, sync and AI assistants.
+- [Get KanKan on the App Store](https://apps.apple.com/app/apple-store/id6819729136?pt=129349492&ct=llms&mt=8): Download page for iPhone and Mac.
+
+## Questions
+
+- [Best Kanban app for iPhone and Mac](https://getkankan.com/questions/best-kanban-app-for-iphone-and-mac/): Kanban apps for one person on iPhone and Mac, compared from their official pages.
+- [Personal Kanban app for iPhone and Mac with no account](https://getkankan.com/questions/personal-kanban-app-iphone-mac/): What KanKan is and what it does without an account.
+- [What is personal Kanban?](https://getkankan.com/questions/what-is-personal-kanban/): Which columns to start with, a limit on the Doing column, and example boards.
+- [Nested Kanban board: can a card have its own board?](https://getkankan.com/questions/kanban-board-inside-a-card/): How a card holds its own board and shows that board's progress.
+- [How do I pick up a project where I left off?](https://getkankan.com/questions/pick-up-a-project-where-you-left-off/): How the dated log, the checklist and the Today screen help you restart.
+- [Is there a work log app for Mac and iPhone?](https://getkankan.com/questions/work-log-app-for-mac/): The activity log on every card.
+- [Is KanKan free?](https://getkankan.com/questions/is-kankan-free/): The 10-card free plan and the KanKan Unlimited subscription.
+- [Do I need an account?](https://getkankan.com/questions/do-i-need-an-account/): KanKan has no account and no sign-up.
+- [How do I sync KanKan between iPhone and Mac?](https://getkankan.com/questions/sync-kankan-between-iphone-and-mac/): iCloud Sync steps and fixes.
+- [Do I need to use AI to use KanKan?](https://getkankan.com/questions/do-i-need-ai-to-use-kankan/): KanKan works without AI; Agent Access is optional and Mac only.
+- [Can Claude manage my to-do list?](https://getkankan.com/questions/let-claude-manage-my-to-do-list/): How Claude Code works on KanKan boards on a Mac with Agent Access.
+- [Does Apple Reminders have a Kanban view?](https://getkankan.com/questions/apple-reminders-kanban-view-or-a-kanban-app/): What Reminders' column view does and what a Kanban app adds.
+
+## Updates
+
+- [Devlog](https://getkankan.com/updates/): Release notes for each KanKan version, newest first.
+- [A Kanban board Claude Code can work on, through MCP](https://getkankan.com/updates/kanban-board-for-claude-code-mcp/): How Claude Code works on a KanKan board, and how its changes show in each card's activity log.
+
+## About and support
+
+- [Support](https://getkankan.com/support.html): Help with sync, the subscription, the card limit, Siri and Shortcuts, Agent Access and data export.
+- [Privacy policy](https://getkankan.com/privacy.html): How KanKan handles your data.
+- [About](https://getkankan.com/about/): Who makes KanKan, who writes this site, and how we check facts about other apps.
